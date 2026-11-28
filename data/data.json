@@ -27601,6 +27601,187 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-11-Fecha24-P1",
+      "anio": 2026,
+      "mes": "11",
+      "jornada": "Fecha 24",
+      "numeroPartida": 1,
+      "duracionSeg": 2460,
+      "jugadores": [
+        {
+          "nombre": "P@K()",
+          "resultado": "victoria",
+          "civ": "Polacos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 13,
+          "edificiosArrasados": 70239,
+          "bonos": [
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "victoria",
+          "civ": "Borgoñeses",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 1005,
+          "edificiosArrasados": 63002,
+          "bonos": []
+        },
+        {
+          "nombre": "robincule",
+          "resultado": "victoria",
+          "civ": "Mongoles",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 1266,
+          "edificiosArrasados": 77267,
+          "bonos": []
+        },
+        {
+          "nombre": "GGINDU",
+          "resultado": "victoria",
+          "civ": "Persas",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2075,
+          "edificiosArrasados": 100052,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "I_ALMIGHTY_I",
+          "resultado": "derrota",
+          "civ": "Polacos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 627,
+          "edificiosArrasados": 50872,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm] Gerard",
+          "resultado": "derrota",
+          "civ": "Borgoñeses",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 1106,
+          "edificiosArrasados": 57176,
+          "bonos": []
+        },
+        {
+          "nombre": "LeAsH",
+          "resultado": "derrota",
+          "civ": "Mongoles",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 1055,
+          "edificiosArrasados": 67008,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "[cLm] diego.leal5",
+          "resultado": "derrota",
+          "civ": "Persas",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 644,
+          "edificiosArrasados": 57007,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-11-Fecha24-P2",
+      "anio": 2026,
+      "mes": "11",
+      "jornada": "Fecha 24",
+      "numeroPartida": 2,
+      "duracionSeg": 7157,
+      "jugadores": [
+        {
+          "nombre": "P@K()",
+          "resultado": "victoria",
+          "civ": "Españoles",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 4100,
+          "edificiosArrasados": 166029,
+          "bonos": []
+        },
+        {
+          "nombre": "Cocardo",
+          "resultado": "victoria",
+          "civ": "Británicos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 219,
+          "edificiosArrasados": 181777,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "victoria",
+          "civ": "Persas",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 11839,
+          "edificiosArrasados": 461736,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "GGINDU",
+          "resultado": "victoria",
+          "civ": "Shu",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2929,
+          "edificiosArrasados": 120232,
+          "bonos": []
+        },
+        {
+          "nombre": "BioTiNe",
+          "resultado": "derrota",
+          "civ": "Británicos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 7912,
+          "edificiosArrasados": 247449,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm] diego.leal5",
+          "resultado": "derrota",
+          "civ": "Españoles",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 3027,
+          "edificiosArrasados": 195668,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "derrota",
+          "civ": "Persas",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 7220,
+          "edificiosArrasados": 314010,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "[cLm] Gerard",
+          "resultado": "derrota",
+          "civ": "Shu",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 1179,
+          "edificiosArrasados": 142262,
+          "bonos": []
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
@@ -29459,6 +29640,14 @@
       "jornada": "Fecha 23",
       "evaluacion": "imagenes/candidatos_2026-11_fecha23.png",
       "galardon": "imagenes/galardon_2026-11_fecha23.png"
+    },
+    {
+      "id": "2026-11-Fecha24",
+      "anio": 2026,
+      "mes": "11",
+      "jornada": "Fecha 24",
+      "evaluacion": "imagenes/candidatos_2026-11_fecha24.png",
+      "galardon": "imagenes/galardon_2026-11_fecha24.png"
     }
   ],
   "cuadroHonor": [
@@ -31121,6 +31310,14 @@
       "jornada": "Fecha 23",
       "jugador": "[cLm] Renjifo",
       "civ": "Georgianos"
+    },
+    {
+      "id": "2026-11-Fecha24",
+      "anio": 2026,
+      "mes": "11",
+      "jornada": "Fecha 24",
+      "jugador": "GGINDU",
+      "civ": "Persas"
     }
   ]
 }
