@@ -27782,6 +27782,78 @@
           "bonos": []
         }
       ]
+    },
+    {
+      "id": "2026-11-Fecha25-P1",
+      "anio": 2026,
+      "mes": "11",
+      "jornada": "Fecha 25",
+      "numeroPartida": 1,
+      "duracionSeg": 7784,
+      "jugadores": [
+        {
+          "nombre": "[cLm] KFICHO",
+          "resultado": "victoria",
+          "civ": "Bengalíes",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 5753,
+          "edificiosArrasados": 238524,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm] diego.leal5",
+          "resultado": "victoria",
+          "civ": "Romanos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 6594,
+          "edificiosArrasados": 194964,
+          "bonos": []
+        },
+        {
+          "nombre": "Milan <3",
+          "resultado": "victoria",
+          "civ": "Bereberes",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 9862,
+          "edificiosArrasados": 245432,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "ErikThaBarbaro",
+          "resultado": "derrota",
+          "civ": "Bengalíes",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 6624,
+          "edificiosArrasados": 224830,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "DryPowder123",
+          "resultado": "derrota",
+          "civ": "Romanos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 8569,
+          "edificiosArrasados": 218430,
+          "bonos": []
+        },
+        {
+          "nombre": "LordPony6706",
+          "resultado": "derrota",
+          "civ": "Bereberes",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 6389,
+          "edificiosArrasados": 235060,
+          "bonos": [
+            "R",
+            "O"
+          ]
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
@@ -29648,6 +29720,14 @@
       "jornada": "Fecha 24",
       "evaluacion": "imagenes/candidatos_2026-11_fecha24.png",
       "galardon": "imagenes/galardon_2026-11_fecha24.png"
+    },
+    {
+      "id": "2026-11-Fecha25",
+      "anio": 2026,
+      "mes": "11",
+      "jornada": "Fecha 25",
+      "evaluacion": "imagenes/candidatos_2026-11_fecha25.png",
+      "galardon": "imagenes/galardon_2026-11_fecha25.png"
     }
   ],
   "cuadroHonor": [
@@ -31318,6 +31398,14 @@
       "jornada": "Fecha 24",
       "jugador": "GGINDU",
       "civ": "Persas"
+    },
+    {
+      "id": "2026-11-Fecha25",
+      "anio": 2026,
+      "mes": "11",
+      "jornada": "Fecha 25",
+      "jugador": "Milan <3",
+      "civ": "Bereberes"
     }
   ]
 }
