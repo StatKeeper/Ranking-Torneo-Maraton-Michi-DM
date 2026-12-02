@@ -27854,6 +27854,149 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-12-Fecha01-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 01",
+      "numeroPartida": 1,
+      "duracionSeg": 7300,
+      "jugadores": [
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "victoria",
+          "civ": "Bizantinos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 7773,
+          "edificiosArrasados": 222009,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "[cLm] diego.leal5",
+          "resultado": "victoria",
+          "civ": "Shu",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 4708,
+          "edificiosArrasados": 137512,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "ErikThaBarbaro",
+          "resultado": "victoria",
+          "civ": "Teutones",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 5799,
+          "edificiosArrasados": 170297,
+          "bonos": []
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Bizantinos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 10706,
+          "edificiosArrasados": 275813,
+          "bonos": [
+            "R",
+            "M",
+            "O"
+          ]
+        },
+        {
+          "nombre": "Gato :3",
+          "resultado": "derrota",
+          "civ": "Teutones",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 5128,
+          "edificiosArrasados": 196149,
+          "bonos": []
+        },
+        {
+          "nombre": "LOWB",
+          "resultado": "derrota",
+          "civ": "Shu",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 5535,
+          "edificiosArrasados": 170932,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha01-P2",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 01",
+      "numeroPartida": 2,
+      "duracionSeg": 5757,
+      "jugadores": [
+        {
+          "nombre": "BioTiNe",
+          "resultado": "victoria",
+          "civ": "Mayas",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 6652,
+          "edificiosArrasados": 195632,
+          "bonos": [
+            "E",
+            "O"
+          ]
+        },
+        {
+          "nombre": "[cLm] diego.leal5",
+          "resultado": "victoria",
+          "civ": "Francos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 6545,
+          "edificiosArrasados": 151899,
+          "bonos": []
+        },
+        {
+          "nombre": "GGINDU",
+          "resultado": "victoria",
+          "civ": "Aztecas",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 4959,
+          "edificiosArrasados": 138506,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm] KFICHO",
+          "resultado": "derrota",
+          "civ": "Mayas",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 5798,
+          "edificiosArrasados": 177305,
+          "bonos": []
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Francos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 8489,
+          "edificiosArrasados": 170846,
+          "bonos": [
+            "R",
+            "M",
+            "S"
+          ]
+        },
+        {
+          "nombre": "St Johns Noob",
+          "resultado": "derrota",
+          "civ": "Aztecas",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 6758,
+          "edificiosArrasados": 159397,
+          "bonos": []
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
@@ -29728,6 +29871,14 @@
       "jornada": "Fecha 25",
       "evaluacion": "imagenes/candidatos_2026-11_fecha25.png",
       "galardon": "imagenes/galardon_2026-11_fecha25.png"
+    },
+    {
+      "id": "2026-12-Fecha01",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 01",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha01.png",
+      "galardon": "imagenes/galardon_2026-12_fecha01.png"
     }
   ],
   "cuadroHonor": [
@@ -31406,6 +31557,14 @@
       "jornada": "Fecha 25",
       "jugador": "Milan <3",
       "civ": "Bereberes"
+    },
+    {
+      "id": "2026-12-Fecha01",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 01",
+      "jugador": "[cLm]diego.leal5",
+      "civ": "Francos"
     }
   ]
 }
