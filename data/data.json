@@ -27997,6 +27997,167 @@
           "bonos": []
         }
       ]
+    },
+    {
+      "id": "2026-12-Fecha02-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 02",
+      "numeroPartida": 1,
+      "duracionSeg": 3295,
+      "jugadores": [
+        {
+          "nombre": "Elraf",
+          "resultado": "victoria",
+          "civ": "Portugueses",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2091,
+          "edificiosArrasados": 79857,
+          "bonos": []
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "victoria",
+          "civ": "Bizantinos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 4504,
+          "edificiosArrasados": 125598,
+          "bonos": [
+            "E",
+            "M",
+            "O"
+          ]
+        },
+        {
+          "nombre": "Gato :3",
+          "resultado": "victoria",
+          "civ": "Eslavos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 1997,
+          "edificiosArrasados": 79463,
+          "bonos": []
+        },
+        {
+          "nombre": "ErikThaBarbaro",
+          "resultado": "derrota",
+          "civ": "Bizantinos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 1669,
+          "edificiosArrasados": 69223,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm] diego.leal5",
+          "resultado": "derrota",
+          "civ": "Eslavos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 3026,
+          "edificiosArrasados": 115178,
+          "bonos": [
+            "R",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "derrota",
+          "civ": "Portugueses",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 2192,
+          "edificiosArrasados": 82185,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha02-P2",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 02",
+      "numeroPartida": 2,
+      "duracionSeg": 10539,
+      "jugadores": [
+        {
+          "nombre": "GJ Euphory",
+          "resultado": "victoria",
+          "civ": "Hunos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 11923,
+          "edificiosArrasados": 308410,
+          "bonos": []
+        },
+        {
+          "nombre": "Astro23",
+          "resultado": "victoria",
+          "civ": "Bizantinos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 7962,
+          "edificiosArrasados": 262527,
+          "bonos": []
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "victoria",
+          "civ": "Bengalíes",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 15618,
+          "edificiosArrasados": 382490,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "ErikThaBarbaro",
+          "resultado": "victoria",
+          "civ": "Godos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 7314,
+          "edificiosArrasados": 256512,
+          "bonos": []
+        },
+        {
+          "nombre": "BioTiNe",
+          "resultado": "derrota",
+          "civ": "Bizantinos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 6881,
+          "edificiosArrasados": 320302,
+          "bonos": [
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Hunos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 8937,
+          "edificiosArrasados": 244507,
+          "bonos": []
+        },
+        {
+          "nombre": "Tailfeather28",
+          "resultado": "derrota",
+          "civ": "Bengalíes",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 17740,
+          "edificiosArrasados": 436805,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        },
+        {
+          "nombre": "[cLm] diego.leal5",
+          "resultado": "derrota",
+          "civ": "Godos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 2377,
+          "edificiosArrasados": 172723,
+          "bonos": []
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
@@ -29879,6 +30040,14 @@
       "jornada": "Fecha 01",
       "evaluacion": "imagenes/candidatos_2026-12_fecha01.png",
       "galardon": "imagenes/galardon_2026-12_fecha01.png"
+    },
+    {
+      "id": "2026-12-Fecha02",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 02",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha02.png",
+      "galardon": "imagenes/galardon_2026-12_fecha02.png"
     }
   ],
   "cuadroHonor": [
@@ -31565,6 +31734,14 @@
       "jornada": "Fecha 01",
       "jugador": "[cLm]diego.leal5",
       "civ": "Francos"
+    },
+    {
+      "id": "2026-12-Fecha02",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 02",
+      "jugador": "Elraf",
+      "civ": "Bengalies"
     }
   ]
 }
