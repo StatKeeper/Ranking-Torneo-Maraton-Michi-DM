@@ -28158,6 +28158,188 @@
           "bonos": []
         }
       ]
+    },
+    {
+      "id": "2026-12-Fecha03-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 03",
+      "numeroPartida": 1,
+      "duracionSeg": 2022,
+      "jugadores": [
+        {
+          "nombre": "GJ Euphory",
+          "resultado": "victoria",
+          "civ": "Malíes",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 425,
+          "edificiosArrasados": 52377,
+          "bonos": []
+        },
+        {
+          "nombre": "Tailfeather28",
+          "resultado": "victoria",
+          "civ": "Jurchen",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 568,
+          "edificiosArrasados": 52770,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "victoria",
+          "civ": "Bengalíes",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 386,
+          "edificiosArrasados": 54763,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm] Gerard",
+          "resultado": "victoria",
+          "civ": "Armenios",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 160,
+          "edificiosArrasados": 45517,
+          "bonos": []
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Malíes",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 608,
+          "edificiosArrasados": 55626,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "LeAsH",
+          "resultado": "derrota",
+          "civ": "Jurchen",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 878,
+          "edificiosArrasados": 68907,
+          "bonos": []
+        },
+        {
+          "nombre": "robincule",
+          "resultado": "derrota",
+          "civ": "Bengalíes",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 1082,
+          "edificiosArrasados": 87088,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Cocardo",
+          "resultado": "derrota",
+          "civ": "Armenios",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 14,
+          "edificiosArrasados": 48015,
+          "bonos": [
+            "O"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha03-P2",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 03",
+      "numeroPartida": 2,
+      "duracionSeg": 12973,
+      "jugadores": [
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "victoria",
+          "civ": "Bereberes",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 15155,
+          "edificiosArrasados": 366879,
+          "bonos": []
+        },
+        {
+          "nombre": "Dirty_rat",
+          "resultado": "victoria",
+          "civ": "Muiscas",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 16254,
+          "edificiosArrasados": 343860,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "victoria",
+          "civ": "Mayas",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 11771,
+          "edificiosArrasados": 257765,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Cocardo",
+          "resultado": "victoria",
+          "civ": "Polacos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 12952,
+          "edificiosArrasados": 281302,
+          "bonos": []
+        },
+        {
+          "nombre": "GJ Euphory",
+          "resultado": "derrota",
+          "civ": "Mayas",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 12856,
+          "edificiosArrasados": 246947,
+          "bonos": []
+        },
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "derrota",
+          "civ": "Bereberes",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 15409,
+          "edificiosArrasados": 329653,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Gato :3",
+          "resultado": "derrota",
+          "civ": "Polacos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 9203,
+          "edificiosArrasados": 203053,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm] Gerard",
+          "resultado": "derrota",
+          "civ": "Muiscas",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 9152,
+          "edificiosArrasados": 234908,
+          "bonos": [
+            "S"
+          ]
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
@@ -30048,6 +30230,14 @@
       "jornada": "Fecha 02",
       "evaluacion": "imagenes/candidatos_2026-12_fecha02.png",
       "galardon": "imagenes/galardon_2026-12_fecha02.png"
+    },
+    {
+      "id": "2026-12-Fecha03",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 03",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha03.png",
+      "galardon": "imagenes/galardon_2026-12_fecha03.png"
     }
   ],
   "cuadroHonor": [
@@ -31742,6 +31932,14 @@
       "jornada": "Fecha 02",
       "jugador": "Elraf",
       "civ": "Bengalies"
+    },
+    {
+      "id": "2026-12-Fecha03",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 03",
+      "jugador": "Saul Goodman",
+      "civ": "Bereberes"
     }
   ]
 }
