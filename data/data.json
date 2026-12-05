@@ -28340,6 +28340,96 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-12-Fecha04-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 04",
+      "numeroPartida": 1,
+      "duracionSeg": 2137,
+      "jugadores": [
+        {
+          "nombre": "BioTiNe",
+          "resultado": "victoria",
+          "civ": "Sarracenos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 1887,
+          "edificiosArrasados": 75874,
+          "bonos": [
+            "E",
+            "M",
+            "O"
+          ]
+        },
+        {
+          "nombre": "sE.",
+          "resultado": "victoria",
+          "civ": "Magiares",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 235,
+          "edificiosArrasados": 45993,
+          "bonos": []
+        },
+        {
+          "nombre": "[B] AZAR300",
+          "resultado": "victoria",
+          "civ": "Japoneses",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 1135,
+          "edificiosArrasados": 57267,
+          "bonos": []
+        },
+        {
+          "nombre": "Gato :3",
+          "resultado": "victoria",
+          "civ": "Dravídicos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 849,
+          "edificiosArrasados": 45208,
+          "bonos": []
+        },
+        {
+          "nombre": "Cocardo",
+          "resultado": "derrota",
+          "civ": "Sarracenos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 582,
+          "edificiosArrasados": 51226,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "derrota",
+          "civ": "Magiares",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 1070,
+          "edificiosArrasados": 43756,
+          "bonos": []
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Japoneses",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 610,
+          "edificiosArrasados": 47659,
+          "bonos": []
+        },
+        {
+          "nombre": "Astro23",
+          "resultado": "derrota",
+          "civ": "Dravídicos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 1689,
+          "edificiosArrasados": 58786,
+          "bonos": [
+            "R"
+          ]
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
@@ -30238,6 +30328,14 @@
       "jornada": "Fecha 03",
       "evaluacion": "imagenes/candidatos_2026-12_fecha03.png",
       "galardon": "imagenes/galardon_2026-12_fecha03.png"
+    },
+    {
+      "id": "2026-12-Fecha04",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 04",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha04.png",
+      "galardon": "imagenes/galardon_2026-12_fecha04.png"
     }
   ],
   "cuadroHonor": [
@@ -31940,6 +32038,14 @@
       "jornada": "Fecha 03",
       "jugador": "Saul Goodman",
       "civ": "Bereberes"
+    },
+    {
+      "id": "2026-12-Fecha44",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 44",
+      "jugador": "BioTiNe",
+      "civ": "Sarracenos"
     }
   ]
 }
