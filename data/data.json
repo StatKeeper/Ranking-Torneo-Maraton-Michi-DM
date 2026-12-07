@@ -30737,14 +30737,6 @@
       "galardon": "imagenes/galardon_2026-12_fecha03.png"
     },
     {
-      "id": "2026-12-Fecha04",
-      "anio": 2026,
-      "mes": "12",
-      "jornada": "Fecha 04",
-      "evaluacion": "imagenes/candidatos_2026-12_fecha04.png",
-      "galardon": "imagenes/galardon_2026-12_fecha04.png"
-    },
-    {
       "id": "2026-12-Fecha05",
       "anio": 2026,
       "mes": "12",
@@ -30759,6 +30751,14 @@
       "jornada": "Fecha 06",
       "evaluacion": "imagenes/candidatos_2026-12_fecha06.png",
       "galardon": "imagenes/galardon_2026-12_fecha06.png"
+    },
+    {
+      "id": "2026-12-Fecha04",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 04",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha04.png",
+      "galardon": "imagenes/galardon_2026-12_fecha04.png"
     }
   ],
   "cuadroHonor": [
@@ -32463,14 +32463,6 @@
       "civ": "Bereberes"
     },
     {
-      "id": "2026-12-Fecha44",
-      "anio": 2026,
-      "mes": "12",
-      "jornada": "Fecha 44",
-      "jugador": "BioTiNe",
-      "civ": "Sarracenos"
-    },
-    {
       "id": "2026-12-Fecha05",
       "anio": 2026,
       "mes": "12",
@@ -32485,6 +32477,14 @@
       "jornada": "Fecha 06",
       "jugador": "BioTiNe",
       "civ": "Cumanos"
+    },
+    {
+      "id": "2026-12-Fecha04",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 04",
+      "jugador": "BioTiNe",
+      "civ": "Sarracenos"
     }
   ]
 }
