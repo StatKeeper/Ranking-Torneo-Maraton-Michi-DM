@@ -28693,6 +28693,150 @@
           "bonos": []
         }
       ]
+    },
+    {
+      "id": "2026-12-Fecha06-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 06",
+      "numeroPartida": 1,
+      "duracionSeg": 2718,
+      "jugadores": [
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "victoria",
+          "civ": "Turcos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2383,
+          "edificiosArrasados": 90083,
+          "bonos": []
+        },
+        {
+          "nombre": "BioTiNe",
+          "resultado": "victoria",
+          "civ": "Cumanos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2720,
+          "edificiosArrasados": 94260,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Mr.Magic",
+          "resultado": "victoria",
+          "civ": "Indostanos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2708,
+          "edificiosArrasados": 76567,
+          "bonos": []
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Turcos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 2201,
+          "edificiosArrasados": 82309,
+          "bonos": [
+            "R",
+            "O"
+          ]
+        },
+        {
+          "nombre": "GJ Euphory",
+          "resultado": "derrota",
+          "civ": "Cumanos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 2464,
+          "edificiosArrasados": 90212,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "exxpecialista",
+          "resultado": "derrota",
+          "civ": "Indostanos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 1603,
+          "edificiosArrasados": 62916,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha06-P2",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 06",
+      "numeroPartida": 2,
+      "duracionSeg": 12960,
+      "jugadores": [
+        {
+          "nombre": "GJ Euphory",
+          "resultado": "victoria",
+          "civ": "Españoles",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 14046,
+          "edificiosArrasados": 479601,
+          "bonos": []
+        },
+        {
+          "nombre": "Dirty_rat",
+          "resultado": "victoria",
+          "civ": "Indostanos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 20820,
+          "edificiosArrasados": 526276,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "victoria",
+          "civ": "Vietnamitas",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 9680,
+          "edificiosArrasados": 342199,
+          "bonos": []
+        },
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "derrota",
+          "civ": "Españoles",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 12451,
+          "edificiosArrasados": 479805,
+          "bonos": [
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "ErikThaBarbaro",
+          "resultado": "derrota",
+          "civ": "Vietnamitas",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 9754,
+          "edificiosArrasados": 362160,
+          "bonos": []
+        },
+        {
+          "nombre": "Ustukhuddus",
+          "resultado": "derrota",
+          "civ": "Indostanos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 21224,
+          "edificiosArrasados": 522986,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
