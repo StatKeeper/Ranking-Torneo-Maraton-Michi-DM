@@ -28837,6 +28837,170 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-12-Fecha07-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 07",
+      "numeroPartida": 1,
+      "duracionSeg": 5663,
+      "jugadores": [
+        {
+          "nombre": "BioTiNe",
+          "resultado": "victoria",
+          "civ": "Dravídicos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 8389,
+          "edificiosArrasados": 254671,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "GGINDU",
+          "resultado": "victoria",
+          "civ": "Bereberes",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2066,
+          "edificiosArrasados": 130442,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "victoria",
+          "civ": "Vikingos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 7824,
+          "edificiosArrasados": 225867,
+          "bonos": []
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Dravídicos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 6092,
+          "edificiosArrasados": 191622,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Knar",
+          "resultado": "derrota",
+          "civ": "Vikingos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 4407,
+          "edificiosArrasados": 178690,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "[cLm] diego.leal5",
+          "resultado": "derrota",
+          "civ": "Bereberes",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 4386,
+          "edificiosArrasados": 126551,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha07-P2",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 07",
+      "numeroPartida": 2,
+      "duracionSeg": 3905,
+      "jugadores": [
+        {
+          "nombre": "Knar",
+          "resultado": "victoria",
+          "civ": "Godos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 3723,
+          "edificiosArrasados": 128739,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "[cLm] diego.leal5",
+          "resultado": "victoria",
+          "civ": "Italianos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 3295,
+          "edificiosArrasados": 109364,
+          "bonos": []
+        },
+        {
+          "nombre": "Yaroslav",
+          "resultado": "victoria",
+          "civ": "Vietnamitas",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 3305,
+          "edificiosArrasados": 148178,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "[cLm] Gerard",
+          "resultado": "victoria",
+          "civ": "Vikingos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 1962,
+          "edificiosArrasados": 90979,
+          "bonos": []
+        },
+        {
+          "nombre": "BioTiNe",
+          "resultado": "derrota",
+          "civ": "Vietnamitas",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 5416,
+          "edificiosArrasados": 169576,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "derrota",
+          "civ": "Vikingos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 1687,
+          "edificiosArrasados": 66854,
+          "bonos": []
+        },
+        {
+          "nombre": "GGINDU",
+          "resultado": "derrota",
+          "civ": "Godos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 363,
+          "edificiosArrasados": 89741,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Italianos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 4193,
+          "edificiosArrasados": 103870,
+          "bonos": []
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
@@ -30759,6 +30923,14 @@
       "jornada": "Fecha 04",
       "evaluacion": "imagenes/candidatos_2026-12_fecha04.png",
       "galardon": "imagenes/galardon_2026-12_fecha04.png"
+    },
+    {
+      "id": "2026-12-Fecha07",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 07",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha07.png",
+      "galardon": "imagenes/galardon_2026-12_fecha07.png"
     }
   ],
   "cuadroHonor": [
@@ -32485,6 +32657,14 @@
       "jornada": "Fecha 04",
       "jugador": "BioTiNe",
       "civ": "Sarracenos"
+    },
+    {
+      "id": "2026-12-Fecha07",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 07",
+      "jugador": "BioTiNe",
+      "civ": "Dravidicos"
     }
   ]
 }
