@@ -27999,77 +27999,6 @@
       ]
     },
     {
-      "id": "2026-12-Fecha02-P1",
-      "anio": 2026,
-      "mes": "12",
-      "jornada": "Fecha 02",
-      "numeroPartida": 1,
-      "duracionSeg": 3295,
-      "jugadores": [
-        {
-          "nombre": "Elraf",
-          "resultado": "victoria",
-          "civ": "Portugueses",
-          "equipo": "Equipo 1",
-          "unidadesAsesinadas": 2091,
-          "edificiosArrasados": 79857,
-          "bonos": []
-        },
-        {
-          "nombre": "P@K()",
-          "resultado": "victoria",
-          "civ": "Bizantinos",
-          "equipo": "Equipo 1",
-          "unidadesAsesinadas": 4504,
-          "edificiosArrasados": 125598,
-          "bonos": [
-            "E",
-            "M",
-            "O"
-          ]
-        },
-        {
-          "nombre": "Gato :3",
-          "resultado": "victoria",
-          "civ": "Eslavos",
-          "equipo": "Equipo 1",
-          "unidadesAsesinadas": 1997,
-          "edificiosArrasados": 79463,
-          "bonos": []
-        },
-        {
-          "nombre": "ErikThaBarbaro",
-          "resultado": "derrota",
-          "civ": "Bizantinos",
-          "equipo": "Equipo 2",
-          "unidadesAsesinadas": 1669,
-          "edificiosArrasados": 69223,
-          "bonos": []
-        },
-        {
-          "nombre": "[cLm] diego.leal5",
-          "resultado": "derrota",
-          "civ": "Eslavos",
-          "equipo": "Equipo 2",
-          "unidadesAsesinadas": 3026,
-          "edificiosArrasados": 115178,
-          "bonos": [
-            "R",
-            "S"
-          ]
-        },
-        {
-          "nombre": "Papita Huayro",
-          "resultado": "derrota",
-          "civ": "Portugueses",
-          "equipo": "Equipo 2",
-          "unidadesAsesinadas": 2192,
-          "edificiosArrasados": 82185,
-          "bonos": []
-        }
-      ]
-    },
-    {
       "id": "2026-12-Fecha02-P2",
       "anio": 2026,
       "mes": "12",
@@ -29258,6 +29187,57 @@
           "bonos": [
             "R"
           ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha02-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 02",
+      "numeroPartida": 1,
+      "duracionSeg": 7132,
+      "jugadores": [
+        {
+          "nombre": "[cLm] KFICHO",
+          "resultado": "victoria",
+          "civ": "Aztecas",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 4148,
+          "edificiosArrasados": 150547,
+          "bonos": []
+        },
+        {
+          "nombre": "BioTiNe",
+          "resultado": "victoria",
+          "civ": "Etiopes",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 14856,
+          "edificiosArrasados": 306323,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Aztecas",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 6664,
+          "edificiosArrasados": 202661,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Cocardo",
+          "resultado": "derrota",
+          "civ": "Etiopes",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 8356,
+          "edificiosArrasados": 195070,
+          "bonos": []
         }
       ]
     }
