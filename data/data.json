@@ -29240,6 +29240,187 @@
           "bonos": []
         }
       ]
+    },
+    {
+      "id": "2026-12-Fecha09-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 09",
+      "numeroPartida": 1,
+      "duracionSeg": 6558,
+      "jugadores": [
+        {
+          "nombre": "P@K()",
+          "resultado": "victoria",
+          "civ": "Chinos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 4494,
+          "edificiosArrasados": 146951,
+          "bonos": []
+        },
+        {
+          "nombre": "Knar",
+          "resultado": "victoria",
+          "civ": "Malíes",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 11923,
+          "edificiosArrasados": 298241,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "RedMESC",
+          "resultado": "victoria",
+          "civ": "Cumanos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 3383,
+          "edificiosArrasados": 111315,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "[cLm] Gerard",
+          "resultado": "victoria",
+          "civ": "Birmanos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 5355,
+          "edificiosArrasados": 223213,
+          "bonos": []
+        },
+        {
+          "nombre": "GJ Euphory",
+          "resultado": "derrota",
+          "civ": "Chinos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 6585,
+          "edificiosArrasados": 225221,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Dirty_rat",
+          "resultado": "derrota",
+          "civ": "Malíes",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 10341,
+          "edificiosArrasados": 281083,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "derrota",
+          "civ": "Cumanos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 5045,
+          "edificiosArrasados": 143079,
+          "bonos": []
+        },
+        {
+          "nombre": "ErikThaBarbaro",
+          "resultado": "derrota",
+          "civ": "Birmanos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 4056,
+          "edificiosArrasados": 166493,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha09-P2",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 09",
+      "numeroPartida": 2,
+      "duracionSeg": 6665,
+      "jugadores": [
+        {
+          "nombre": "Dirty_rat",
+          "resultado": "victoria",
+          "civ": "Bengalíes",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 9424,
+          "edificiosArrasados": 270070,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "[cLm] diego.leal5",
+          "resultado": "victoria",
+          "civ": "Mapuches",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 5780,
+          "edificiosArrasados": 202961,
+          "bonos": []
+        },
+        {
+          "nombre": "robincule",
+          "resultado": "victoria",
+          "civ": "Magiares",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 6353,
+          "edificiosArrasados": 212045,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm] Gerard",
+          "resultado": "victoria",
+          "civ": "Británicos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 1596,
+          "edificiosArrasados": 120440,
+          "bonos": []
+        },
+        {
+          "nombre": "GJ Euphory",
+          "resultado": "derrota",
+          "civ": "Mapuches",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 2255,
+          "edificiosArrasados": 170729,
+          "bonos": [
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Bengalíes",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 9980,
+          "edificiosArrasados": 254553,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        },
+        {
+          "nombre": "ErikThaBarbaro",
+          "resultado": "derrota",
+          "civ": "Británicos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 3926,
+          "edificiosArrasados": 133290,
+          "bonos": []
+        },
+        {
+          "nombre": "llamall",
+          "resultado": "derrota",
+          "civ": "Magiares",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 5722,
+          "edificiosArrasados": 206084,
+          "bonos": []
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
@@ -31178,6 +31359,14 @@
       "jornada": "Fecha 08",
       "evaluacion": "imagenes/candidatos_2026-12_fecha08.png",
       "galardon": "imagenes/galardon_2026-12_fecha08.png"
+    },
+    {
+      "id": "2026-12-Fecha09",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 09",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha09.png",
+      "galardon": "imagenes/galardon_2026-12_fecha09.png"
     }
   ],
   "cuadroHonor": [
@@ -32920,6 +33109,14 @@
       "jornada": "Fecha 08",
       "jugador": "BioTiNe",
       "civ": "Jemeres"
+    },
+    {
+      "id": "2026-12-Fecha09",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 09",
+      "jugador": "[cLm] Gerard",
+      "civ": "Britanicos"
     }
   ]
 }
