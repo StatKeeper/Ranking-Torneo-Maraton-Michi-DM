@@ -33733,6 +33733,187 @@
           "bonos": []
         }
       ]
+    },
+    {
+      "id": "2026-12-Fecha10-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 10",
+      "numeroPartida": 1,
+      "duracionSeg": 3463,
+      "jugadores": [
+        {
+          "nombre": "Knar",
+          "resultado": "victoria",
+          "civ": "Magiares",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 4360,
+          "edificiosArrasados": 136464,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "robincule",
+          "resultado": "victoria",
+          "civ": "Aztecas",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 2863,
+          "edificiosArrasados": 128216,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "BioTiNe",
+          "resultado": "victoria",
+          "civ": "Malayos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 3314,
+          "edificiosArrasados": 108518,
+          "bonos": []
+        },
+        {
+          "nombre": "Levi",
+          "resultado": "victoria",
+          "civ": "Italianos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 2054,
+          "edificiosArrasados": 81237,
+          "bonos": []
+        },
+        {
+          "nombre": "truc.itsm",
+          "resultado": "derrota",
+          "civ": "Aztecas",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 3535,
+          "edificiosArrasados": 117893,
+          "bonos": []
+        },
+        {
+          "nombre": "GJ Euphory",
+          "resultado": "derrota",
+          "civ": "Malayos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 3240,
+          "edificiosArrasados": 114269,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "[cLm] KFICHO",
+          "resultado": "derrota",
+          "civ": "Magiares",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2916,
+          "edificiosArrasados": 101874,
+          "bonos": []
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Italianos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 1597,
+          "edificiosArrasados": 94361,
+          "bonos": [
+            "O"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha10-P2",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 10",
+      "numeroPartida": 2,
+      "duracionSeg": 6762,
+      "jugadores": [
+        {
+          "nombre": "Knar",
+          "resultado": "victoria",
+          "civ": "Borgoñeses",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 9615,
+          "edificiosArrasados": 294738,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "GJ Euphory",
+          "resultado": "victoria",
+          "civ": "Malíes",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 8267,
+          "edificiosArrasados": 231406,
+          "bonos": []
+        },
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "victoria",
+          "civ": "Turcos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 6707,
+          "edificiosArrasados": 197487,
+          "bonos": []
+        },
+        {
+          "nombre": "BioTiNe",
+          "resultado": "victoria",
+          "civ": "Japoneses",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 1142,
+          "edificiosArrasados": 194791,
+          "bonos": [
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "robincule",
+          "resultado": "derrota",
+          "civ": "Turcos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 11179,
+          "edificiosArrasados": 280501,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Ustukhuddus",
+          "resultado": "derrota",
+          "civ": "Borgoñeses",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 6439,
+          "edificiosArrasados": 192850,
+          "bonos": []
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Malíes",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 7386,
+          "edificiosArrasados": 188120,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm] KFICHO",
+          "resultado": "derrota",
+          "civ": "Japoneses",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 1417,
+          "edificiosArrasados": 124080,
+          "bonos": []
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
@@ -35679,6 +35860,14 @@
       "jornada": "Fecha 09",
       "evaluacion": "imagenes/candidatos_2026-12_fecha09.png",
       "galardon": "imagenes/galardon_2026-12_fecha09.png"
+    },
+    {
+      "id": "2026-12-Fecha10",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 10",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha10.png",
+      "galardon": "imagenes/galardon_2026-12_fecha10.png"
     }
   ],
   "cuadroHonor": [
@@ -37429,6 +37618,14 @@
       "jornada": "Fecha 09",
       "jugador": "[cLm] Gerard",
       "civ": "Britanicos"
+    },
+    {
+      "id": "2026-12-Fecha10",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 10",
+      "jugador": "Knar",
+      "civ": "Magiares"
     }
   ]
 }
