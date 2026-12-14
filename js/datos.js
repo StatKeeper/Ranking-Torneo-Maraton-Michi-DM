@@ -9,6 +9,12 @@ const PUNTOS_GP_TABLA = {
   6: 45,  7: 40, 8: 35, 9: 30, 10: 25
 };
 
+function esPartidaPuntuableLiga(partida) {
+  if (!partida) return false;
+  if (partida.puntuaLiga === false || partida.soloHistorial === true) return false;
+  return true;
+}
+
 async function cargarDatos() {
   try {
     const resp = await fetch(`data/data.json?t=${Date.now()}`, { cache: "no-store" });
@@ -29,7 +35,7 @@ function resolverNombreOficial(nombre, equivalencias = []) {
 function resolverCivOficial(civ, civEquivalencias = []) {
   if (!civ) return "";
   const civTrim = civ.trim();
-  
+
   // Función auxiliar para normalizar texto (remueve tildes y pasa a minúsculas para comparar con seguridad)
   const normalizar = (str) => str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 
@@ -38,7 +44,6 @@ function resolverCivOficial(civ, civEquivalencias = []) {
   if (match) return match.oficial;
 
   // 2. Si no está en el panel de administración, aplicar formato estándar automático:
-  // - Elimina tildes para uniformizar ortografía si se desea, o respeta la capitalización con primera letra en mayúscula.
   // Aquí aseguramos que la primera letra siempre sea mayúscula:
   return civTrim.charAt(0).toUpperCase() + civTrim.slice(1);
 }
@@ -96,7 +101,8 @@ function listaDeNombresOficiales(partidas, equivalencias) {
 function calcularEstadisticasJugadores(partidas, equivalencias) {
   const stats = {};
   const conteoPorJornada = {};
-  const ordenadas = [...partidas].sort((a, b) => claveOrden(a) - claveOrden(b));
+  const puntuables = partidas.filter(esPartidaPuntuableLiga);
+  const ordenadas = [...puntuables].sort((a, b) => claveOrden(a) - claveOrden(b));
 
   ordenadas.forEach(p => {
     const claveJor = claveJornada(p.anio, p.mes, p.jornada);
@@ -177,6 +183,7 @@ function calcularVarPorPartida(partidas, equivalencias) {
     });
 
     const esPrimeraPartidaMes = idxPartidaGlobal === 0 || !ordenadas.slice(0, idxPartidaGlobal).some(prev => `${prev.anio}-${String(prev.mes).padStart(2, "0")}` === claveMes);
+    const sumaEnLiga = esPartidaPuntuableLiga(p);
 
     let totalJugadoresPrevios = Object.keys(mapJugadores).length;
 
@@ -184,16 +191,16 @@ function calcularVarPorPartida(partidas, equivalencias) {
       const esNuevoEnMes = !mapJugadores[nombre];
       if (esNuevoEnMes) {
         totalJugadoresPrevios++;
-        mapJugadores[nombre] = { 
-          nombre, 
-          puntos: 0, 
-          partidas: 0, 
+        mapJugadores[nombre] = {
+          nombre,
+          puntos: 0,
+          partidas: 0,
           victorias: 0,
           posicionReferenciaAnterior: totalJugadoresPrevios
         };
       }
       const f = mapJugadores[nombre];
-      
+
       let posPrevia;
       if (esNuevoEnMes) {
         posPrevia = f.posicionReferenciaAnterior;
@@ -201,7 +208,7 @@ function calcularVarPorPartida(partidas, equivalencias) {
         posPrevia = posPreviaMap[nombre] || 1;
       }
 
-      if (numPartidaEnJornada <= 3) {
+      if (sumaEnLiga && numPartidaEnJornada <= 3) {
         f.partidas++;
         let gano = j.resultado === "victoria";
         let pts = gano ? 3 : 0;
@@ -216,7 +223,7 @@ function calcularVarPorPartida(partidas, equivalencias) {
 
       const listaActual = Object.values(mapJugadores).sort((a, b) => b.puntos - a.puntos || b.victorias - a.victorias);
       const posActual = listaActual.findIndex(item => item.nombre === nombre) + 1;
-      
+
       const varCalculada = esPrimeraPartidaMes ? 0 : (posPrevia - posActual);
 
       varsPorPartida[p.id][nombre] = varCalculada;
@@ -231,7 +238,7 @@ function calcularTablaClasificacion(partidas, equivalencias, anio, mes, hastaJor
   if (filtradas.length === 0) return { filas: [], jornadaMostrada: "", ultimaPartida: null };
 
   const ordenadas = [...filtradas].sort((a, b) => claveOrden(a) - claveOrden(b));
-  
+
   let limiteIdx = ordenadas.length;
   if (hastaJornada) {
     const numHastaJor = numeroDeJornada(hastaJornada);
@@ -260,19 +267,22 @@ function calcularTablaClasificacion(partidas, equivalencias, anio, mes, hastaJor
     const claveJor = claveJornada(p.anio, p.mes, p.jornada);
     if (!conteoPorJornada[claveJor]) conteoPorJornada[claveJor] = {};
     const numJor = numeroDeJornada(p.jornada);
+    const sumaEnLiga = esPartidaPuntuableLiga(p);
 
     const listaPrevia = Object.values(mapJugadores).sort((a, b) => b.puntos - a.puntos || b.victorias - a.victorias);
     const posPreviaMap = {};
     listaPrevia.forEach((item, index) => { posPreviaMap[item.nombre] = index + 1; });
 
-    Object.keys(mapJugadores).forEach(nombre => {
-      const f = mapJugadores[nombre];
-      if (f.conteoRacha && f.conteoRacha > 0) {
-        f.ultimoSuceso = `Sin participación (Rch <span style="color:#2563eb; font-weight:700;">x${f.conteoRacha}</span>)`;
-      } else {
-        f.ultimoSuceso = "Sin participación";
-      }
-    });
+    if (sumaEnLiga) {
+      Object.keys(mapJugadores).forEach(nombre => {
+        const f = mapJugadores[nombre];
+        if (f.conteoRacha && f.conteoRacha > 0) {
+          f.ultimoSuceso = `Sin participación (Rch <span style="color:#2563eb; font-weight:700;">x${f.conteoRacha}</span>)`;
+        } else {
+          f.ultimoSuceso = "Sin participación";
+        }
+      });
+    }
 
     const jugadoresEnPartida = (p.jugadores || []).map(j => {
       const nombre = resolverNombreOficial(j.nombre, equivalencias);
@@ -289,12 +299,14 @@ function calcularTablaClasificacion(partidas, equivalencias, anio, mes, hastaJor
         mapJugadores[nombre] = {
           nombre, puntos: 0, partidas: 0, victorias: 0,
           ultimoSuceso: "Sin participación", vd: "0",
-          bonos: { E:0, R:0, M:0, O:0, S:0, Rch:0, MG:0, RLP:0 },
+          bonos: { E: 0, R: 0, M: 0, O: 0, S: 0, Rch: 0, MG: 0, RLP: 0 },
           tb: 0, variacion: 0,
-          conteoRacha: 0, // Seguimiento de cuantas rachas consecutivas lleva
+          conteoRacha: 0,
           posicionReferenciaAnterior: totalJugadoresPrevios
         };
       }
+
+      if (!sumaEnLiga) return;
 
       const f = mapJugadores[nombre];
       let posPrevia;
@@ -315,9 +327,9 @@ function calcularTablaClasificacion(partidas, equivalencias, anio, mes, hastaJor
       const listaSucesos = [gano ? "Victoria" : "Derrota"];
 
       if (gano) { f.victorias++; f.vd = "1"; puntosEstaPartida += 3; }
-      else { 
-        f.vd = "0"; 
-        f.conteoRacha = 0; // Se rompe la racha si hay derrota
+      else {
+        f.vd = "0";
+        f.conteoRacha = 0;
       }
 
       (j.bonos || []).forEach(b => {
@@ -327,20 +339,18 @@ function calcularTablaClasificacion(partidas, equivalencias, anio, mes, hastaJor
       });
 
       if (gano && ultimasVictorias[nombre]) {
-        f.bonos.Rch++; 
-        f.tb++; 
-        puntosEstaPartida += 1; 
-        f.conteoRacha = (f.conteoRacha || 1) + 1; // Incrementa el acumulador de racha
-        
-        // Formato con 'x3' en color azul para el indicador numérico de racha
+        f.bonos.Rch++;
+        f.tb++;
+        puntosEstaPartida += 1;
+        f.conteoRacha = (f.conteoRacha || 1) + 1;
+
         listaSucesos.push(`Rch <span style="color:#2563eb; font-weight:700;">x${f.conteoRacha}</span>`);
       } else if (gano) {
-        // Primera victoria de la cadena (racha inicial x1 o sin acumulado previo)
         f.conteoRacha = 1;
       }
 
       if (gano && numJor >= 6 && posPrevia >= 6) {
-        let rivalesEnTop5 = jugadoresEnPartida.filter(o => 
+        let rivalesEnTop5 = jugadoresEnPartida.filter(o =>
           o.nombre !== nombre && o.j.equipo !== j.equipo && (posPreviaMap[o.nombre] || 11) <= 5
         );
         if (rivalesEnTop5.length > 0) {
@@ -378,8 +388,9 @@ function calcularTablaClasificacion(partidas, equivalencias, anio, mes, hastaJor
 }
 
 function calcularGrandPrixAnual(partidas, equivalencias, anio) {
+  const partidasPuntuables = partidas.filter(esPartidaPuntuableLiga);
   const mesesDelAnio = [...new Set(
-    partidas.filter(p => p.anio == anio).map(p => String(p.mes).padStart(2, "0"))
+    partidasPuntuables.filter(p => p.anio == anio).map(p => String(p.mes).padStart(2, "0"))
   )].sort();
 
   if (mesesDelAnio.length === 0) return { meses: [], rankingGP: [] };
@@ -388,7 +399,7 @@ function calcularGrandPrixAnual(partidas, equivalencias, anio) {
   let rankingMesAnteriorMap = {};
 
   mesesDelAnio.forEach((m) => {
-    const { filas } = calcularTablaClasificacion(partidas, equivalencias, anio, m, null, null);
+    const { filas } = calcularTablaClasificacion(partidasPuntuables, equivalencias, anio, m, null, null);
     const rankingMesActualMap = {};
 
     filas.forEach((f, index) => {
@@ -417,7 +428,7 @@ function calcularGrandPrixAnual(partidas, equivalencias, anio) {
   rankingGP.forEach((item, index) => {
     const posActual = index + 1;
     item.posAct = posActual;
-    
+
     const posAnt = rankingMesAnteriorMap[item.nombre] || posActual;
     item.variacion = posAnt - posActual;
   });
@@ -435,8 +446,9 @@ function compararJugadores(nombres, partidas, equivalencias) {
 
 function calcularSinergia(nombres, partidas, equivalencias) {
   let partidasJuntos = 0, victorias = 0, derrotas = 0;
+  const partidasPuntuables = partidas.filter(esPartidaPuntuableLiga);
 
-  partidas.forEach(p => {
+  partidasPuntuables.forEach(p => {
     const jugMap = {};
     (p.jugadores || []).forEach(j => {
       const nombreOf = resolverNombreOficial(j.nombre, equivalencias);
@@ -465,7 +477,8 @@ function calcularCompanerosYRivales(nombreJugador, partidas, equivalencias) {
   const aliados = {};
   const adversarios = {};
   const conteoPorJornada = {};
-  const ordenadas = [...partidas].sort((a, b) => claveOrden(a) - claveOrden(b));
+  const partidasPuntuables = partidas.filter(esPartidaPuntuableLiga);
+  const ordenadas = [...partidasPuntuables].sort((a, b) => claveOrden(a) - claveOrden(b));
 
   ordenadas.forEach(p => {
     const claveJor = claveJornada(p.anio, p.mes, p.jornada);
@@ -521,8 +534,8 @@ function descargarElementoComoImagen(elemento, nombreArchivo = "captura.png", co
     alert("La librería de descarga de imagen no se pudo cargar.");
     return Promise.reject("html2canvas no disponible");
   }
-  return html2canvas(elemento, { 
-    backgroundColor: colorFondo, 
+  return html2canvas(elemento, {
+    backgroundColor: colorFondo,
     scale: 2,
     useCORS: true,
     windowWidth: elemento.scrollWidth + 100,
