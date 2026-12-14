@@ -44,6 +44,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   table.tabla-match tr:last-child td { border-bottom: none; }
   .resultado-icono { font-size: 0.95rem; margin-right: 6px; }
   .tag-invalida { display: inline-block; font-size: 0.7rem; color: var(--loss); font-weight: 600; margin-left: 6px; background: rgba(176,85,79,0.15); padding: 2px 6px; border-radius: 4px; }
+  .tag-2v2-liga { display: inline-block; font-size: 0.7rem; color: var(--gold); font-weight: 600; margin-left: 8px; background: rgba(212,175,55,0.14); padding: 2px 6px; border-radius: 4px; }
 .modo-tabs { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
   .modo-btn {
     background: var(--panel-raised); color: var(--text-dim); border: 1px solid var(--line);
@@ -102,11 +103,29 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 let PARTIDAS = [], EQUIVALENCIAS = [], CIV_EQUIVALENCIAS = [];
 let modoHistorialActual = "liga"; // "liga", "2v2" o "1v1"
 
+function esPartida2v2(p) {
+  if (!p) return false;
+  if (p.formato === "2v2") return true;
+  const totalJug = Array.isArray(p.jugadores) ? p.jugadores.length : 0;
+  return totalJug === 4;
+}
+
 function modoDePartida(p) {
   const totalJug = Array.isArray(p.jugadores) ? p.jugadores.length : 0;
-  if (totalJug === 2) return "1v1";
-  if (totalJug === 4) return "2v2";
+  if (totalJug === 2 || p.formato === "1v1") return "1v1";
+  if (esPartida2v2(p)) {
+    // Las partidas 2v2 históricas no puntuables quedan en "2v2"; las puntuables entran a "liga"
+    return esPartidaPuntuableLiga(p) ? "liga" : "2v2";
+  }
   return "liga";
+}
+
+function partidaPerteneceAModoHistorial(p, modo) {
+  if (modo === "2v2") {
+    // Muestra tanto 2v2 históricos como 2v2 puntuables de Liga (sin duplicar en datos)
+    return esPartida2v2(p);
+  }
+  return modoDePartida(p) === modo;
 }
 
 function cambiarModoHistorial(modo) {
@@ -116,6 +135,7 @@ function cambiarModoHistorial(modo) {
   });
   render();
 }
+
 function poblarFiltros() {
   const anios = [...new Set(PARTIDAS.map(p => p.anio))].sort((a, b) => b - a);
   const selAnio = document.getElementById("filtro-anio");
@@ -129,11 +149,11 @@ function poblarFiltros() {
 function poblarMeses() {
   const selMes = document.getElementById("filtro-mes");
   const mesesDelAno = ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12"];
-  
+
   selMes.innerHTML = mesesDelAno
     .reverse()
     .map(m => `<option value="${m}">${NOMBRES_MES[m] || m}</option>`).join("");
-    
+
   poblarJornadas();
 }
 
@@ -188,14 +208,14 @@ function render() {
   const mapaInvalidas = obtenerMapaPartidasInvalidas(partidasLigaPeriodo);
   const varsPorPartida = calcularVarPorPartida(partidasLigaPeriodo, EQUIVALENCIAS);
 
-  const delModo = delPeriodo.filter(p => modoDePartida(p) === modoHistorialActual);
+  const delModo = delPeriodo.filter(p => partidaPerteneceAModoHistorial(p, modoHistorialActual));
   let filtradas = jornadaFiltro ? delModo.filter(p => p.jornada === jornadaFiltro) : delModo;
   filtradas = [...filtradas].sort((a, b) => claveOrden(b) - claveOrden(a));
 
   const etiquetaModo = modoHistorialActual === "liga"
     ? "Liga (Michi DM)"
     : modoHistorialActual === "2v2"
-      ? "2v2 (solo historial/estadística)"
+      ? "2v2 (histórico — sin duplicar puntos)"
       : "1v1 (solo historial/estadística)";
 
   nota.textContent = `Mostrando partidas de ${etiquetaModo} en ${NOMBRES_MES[mes]} ${anio} (${filtradas.length} en total).`;
@@ -210,11 +230,14 @@ function render() {
   cont.innerHTML = filtradas.map(p => {
     const varsDeEsta = esLiga ? (varsPorPartida[p.id] || {}) : {};
     const invalidasEstaPartida = esLiga ? (mapaInvalidas[p.id] || {}) : {};
+    const badge2v2Liga = (!esLiga && esPartida2v2(p) && esPartidaPuntuableLiga(p))
+      ? `<span class="tag-2v2-liga">Suma en Liga</span>`
+      : "";
 
     return `
     <div class="match-card" id="card-${p.id}">
       <div class="cabecera">
-        <span class="titulo">${etiquetaPartida(p)}</span>
+        <span class="titulo">${etiquetaPartida(p)}${badge2v2Liga}</span>
         <div class="acciones">
           <span class="dur">⏱ ${formatearDuracion(p.duracionSeg)}</span>
           <button onclick="descargarImagenPartida('${p.id}')">📷 Descargar</button>
