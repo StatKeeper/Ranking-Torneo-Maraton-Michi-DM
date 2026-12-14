@@ -67,6 +67,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     font-size: 0.9rem;
     margin-bottom: 14px;
   }
+  .badge-formato {
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    background: var(--panel-raised);
+    border: 1px solid var(--line);
+    color: var(--gold);
+    margin-right: 6px;
+  }
 </style>
 </head>
 <body>
@@ -105,7 +116,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       Cabecera flexible (con o sin ":"): <code>año 2026</code>, <code>mes 08</code>,
       <code>jornada Fecha 1</code>, <code>partida 1 01:07:08</code> (número y duración juntos,
       o por separado con <code>duracion: HH:MM:SS</code>).<br>
-      Luego una línea por jugador con tus columnas de siempre:<br>
+      Luego una línea por jugador con tus columnas de siempre (soporta <strong>2v2, 3v3 y 4v4</strong>; todas puntúan en la Liga):<br>
       <code>Jugador | Pts | E | R | M | O | S | Rch | MG | RLP | UnidAsesinadas | EdifArrasados | Equipo | Civilización</code><br>
       <strong>Pts</strong>: 3 si ganó, 0 si perdió. Los bonos E/R/M/O/S van con 1 (sí) o 0 (no).
       Las columnas <strong>Rch, MG y RLP se ignoran</strong> (se calculan solas) — puedes dejarlas en 0
@@ -292,6 +303,15 @@ const TIER_OPCIONES = [
   { val: "B+ Campeón", label: "B+ Campeón (1 Pts)" }
 ];
 
+function detectarFormatoPartida(p) {
+  if (p.formato) return p.formato;
+  const total = (p.jugadores || []).length;
+  if (total === 4) return "2v2";
+  if (total === 6) return "3v3";
+  if (total === 8) return "4v4";
+  return total > 0 ? `${Math.floor(total / 2)}v${Math.ceil(total / 2)}` : "Liga";
+}
+
 function actualizarContador() {
   document.getElementById("contador-partidas").textContent =
     `${DATOS.partidas.length} partida(s) en memoria`;
@@ -456,10 +476,13 @@ function procesarReporte() {
     DATOS.partidas = DATOS.partidas.filter(p => p.id !== idNuevo);
   }
 
+  const formato = detectarFormatoPartida({ jugadores });
   const nuevaPartida = {
     id: idNuevo,
     anio, mes, jornada, numeroPartida,
     duracionSeg,
+    formato,
+    puntuaLiga: true,
     jugadores
   };
 
@@ -471,7 +494,7 @@ function procesarReporte() {
   renderizarTablaAdminTiers();
 
   resultadoDiv.innerHTML = `
-    <p style="color:var(--win);">✔ Partida agregada: ${etiquetaPartida(nuevaPartida)} (${jugadores.length} jugadores).</p>
+    <p style="color:var(--win);">✔ Partida agregada: ${etiquetaPartida(nuevaPartida)} [${formato}] (${jugadores.length} jugadores — suma puntos en Liga).</p>
   `;
   document.getElementById("input-reporte").value = "";
 }
@@ -498,13 +521,11 @@ function poblarMesesPartidasFiltro() {
   const selMes = document.getElementById("filtro-partidas-mes");
   const valorMesPrevio = selMes.value;
 
-  // Lista fija de los 12 meses del año para que enero a mayo siempre aparezcan disponibles
   const mesesDelAnio = ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12"];
 
   selMes.innerHTML = mesesDelAnio.reverse().map(m => `<option value="${m}">${NOMBRES_MES[m] || m}</option>`).join("");
   selMes.value = mesesDelAnio.includes(valorMesPrevio) ? valorMesPrevio : mesesDelAnio[0];
   
-  // Llamamos a renderizar para que pinte las partidas del mes seleccionado
   renderizarListaPartidas();
 }
 
@@ -526,12 +547,15 @@ function renderizarListaPartidas() {
     return;
   }
 
-  cont.innerHTML = ordenadas.map(p => `
-    <div class="match-item">
-      <span>${etiquetaPartida(p)} — ${p.jugadores.map(j => j.nombre).join(", ")}</span>
-      <button class="btn secondary" style="padding:4px 10px; font-size:0.75rem;" onclick="eliminarPartida('${p.id}')">🗑 Eliminar</button>
-    </div>
-  `).join("");
+  cont.innerHTML = ordenadas.map(p => {
+    const fmt = detectarFormatoPartida(p);
+    return `
+      <div class="match-item">
+        <span><span class="badge-formato">${fmt}</span>${etiquetaPartida(p)} — ${p.jugadores.map(j => j.nombre).join(", ")}</span>
+        <button class="btn secondary" style="padding:4px 10px; font-size:0.75rem;" onclick="eliminarPartida('${p.id}')">🗑 Eliminar</button>
+      </div>
+    `;
+  }).join("");
 }
 
 function eliminarPartida(id) {
@@ -762,7 +786,6 @@ let listaJugadoresAdminTiers = [];
 function renderizarTablaAdminTiers() {
   const nombresSet = new Set();
   
-  // Extraer nombres de partidas aplicando la equivalencia oficial
   (DATOS.partidas || []).forEach(p => {
     (p.jugadores || []).forEach(j => {
       if (j.nombre) {
@@ -772,7 +795,6 @@ function renderizarTablaAdminTiers() {
     });
   });
 
-  // Agregar también los jugadores registrados en jugadoresInfo
   Object.keys(DATOS.jugadoresInfo || {}).forEach(n => nombresSet.add(n));
   
   listaJugadoresAdminTiers = [...nombresSet].sort();
