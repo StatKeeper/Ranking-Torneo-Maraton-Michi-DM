@@ -33914,6 +33914,137 @@
           "bonos": []
         }
       ]
+    },
+    {
+      "id": "2026-12-Fecha11-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 11",
+      "numeroPartida": 1,
+      "duracionSeg": 3050,
+      "formato": "2v2",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "P@K()",
+          "resultado": "victoria",
+          "civ": "Malíes",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 3410,
+          "edificiosArrasados": 108751,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "victoria",
+          "civ": "Polacos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 3127,
+          "edificiosArrasados": 91209,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "GJ Euphory",
+          "resultado": "derrota",
+          "civ": "Malíes",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 3028,
+          "edificiosArrasados": 89873,
+          "bonos": [
+            "R",
+            "O"
+          ]
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "derrota",
+          "civ": "Polacos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 2577,
+          "edificiosArrasados": 76012,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha11-P2",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 11",
+      "numeroPartida": 2,
+      "duracionSeg": 8671,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "victoria",
+          "civ": "Birmanos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 10416,
+          "edificiosArrasados": 295544,
+          "bonos": [
+            "E",
+            "S"
+          ]
+        },
+        {
+          "nombre": "ErikThaBarbaro",
+          "resultado": "victoria",
+          "civ": "Italianos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 10691,
+          "edificiosArrasados": 264649,
+          "bonos": [
+            "M"
+          ]
+        },
+        {
+          "nombre": "[cLm]diego.leal5",
+          "resultado": "victoria",
+          "civ": "Japoneses",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 6091,
+          "edificiosArrasados": 212795,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Astro23",
+          "resultado": "derrota",
+          "civ": "Birmanos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 10452,
+          "edificiosArrasados": 275605,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "derrota",
+          "civ": "Italianos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 6838,
+          "edificiosArrasados": 232587,
+          "bonos": []
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Japoneses",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 9109,
+          "edificiosArrasados": 219532,
+          "bonos": []
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
@@ -35868,6 +35999,14 @@
       "jornada": "Fecha 10",
       "evaluacion": "imagenes/candidatos_2026-12_fecha10.png",
       "galardon": "imagenes/galardon_2026-12_fecha10.png"
+    },
+    {
+      "id": "2026-12-Fecha11",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 11",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha11.png",
+      "galardon": "imagenes/galardon_2026-12_fecha11.png"
     }
   ],
   "cuadroHonor": [
@@ -37626,6 +37765,14 @@
       "jornada": "Fecha 10",
       "jugador": "Knar",
       "civ": "Magiares"
+    },
+    {
+      "id": "2026-12-Fecha11",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 11",
+      "jugador": "Papita Huayro",
+      "civ": "Birmanos"
     }
   ]
 }
