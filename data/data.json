@@ -34299,6 +34299,3607 @@
           "bonos": []
         }
       ]
+    },
+    {
+      "id": "2026-03-Fecha01-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 01",
+      "numeroPartida": 1,
+      "duracionSeg": 7020,
+      "formato": "2v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Diego Leal",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Ggindu",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Tlaxcoaque",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "RedMESC",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha01-P2",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 01",
+      "numeroPartida": 2,
+      "duracionSeg": 13140,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Juliano",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Tlaxcoaque",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "B. Rommel",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Ggindu",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "RedMESC",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha01-P3",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 01",
+      "numeroPartida": 3,
+      "duracionSeg": 7920,
+      "formato": "2v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Juliano",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M",
+            "O"
+          ]
+        },
+        {
+          "nombre": "RedMESC",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Ggindu",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "B. Rommel",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha02-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 02",
+      "numeroPartida": 1,
+      "duracionSeg": 5880,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Juliano",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M",
+            "O"
+          ]
+        },
+        {
+          "nombre": "Ggindu",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "RedMESC",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Tlaxcoaque",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Gerard",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Persie",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha02-P2",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 02",
+      "numeroPartida": 2,
+      "duracionSeg": 12060,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Ggindu",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "RedMESC",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Tlaxcoaque",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Gerard",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Persie",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Wag",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha03-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 03",
+      "numeroPartida": 1,
+      "duracionSeg": 11936,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Gerard",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Bio Tine",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "RedMESC",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Persie",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Tlaxcoaque",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha03-P2",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 03",
+      "numeroPartida": 2,
+      "duracionSeg": 5979,
+      "formato": "3v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Euphory",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "Juliano",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Gerard",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Bio Tine",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Persie",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Ggindu",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Wag",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha04-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 04",
+      "numeroPartida": 1,
+      "duracionSeg": 8040,
+      "formato": "3v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Ggindu",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Renjifo",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Erik Bárbaro",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Euphory",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "M",
+            "O"
+          ]
+        },
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Gerard",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Tlaxcoaque",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha04-P2",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 04",
+      "numeroPartida": 2,
+      "duracionSeg": 4560,
+      "formato": "2v2",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Gerard",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Renjifo",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M",
+            "O"
+          ]
+        },
+        {
+          "nombre": "Tlaxcoaque",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Persie",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha04-P3",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 04",
+      "numeroPartida": 3,
+      "duracionSeg": 6960,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Diego Leal",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Bio Tine",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Tlaxcoaque",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "RedMESC",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Gerard",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Renjifo",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "M",
+            "O"
+          ]
+        },
+        {
+          "nombre": "Persie",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha04-P4",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 04",
+      "numeroPartida": 4,
+      "duracionSeg": 16680,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Diego Leal",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Bio Tine",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Juliano",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "RedMESC",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "B. Rommel",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha05-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 05",
+      "numeroPartida": 1,
+      "duracionSeg": 4440,
+      "formato": "2v2",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "RedMESC",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "Renjifo",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Donald Trump",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha06-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 06",
+      "numeroPartida": 1,
+      "duracionSeg": 3720,
+      "formato": "2v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Ggindu",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Euphory",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Ecbert",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha06-P2",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 06",
+      "numeroPartida": 2,
+      "duracionSeg": 4560,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Ggindu",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Euphory",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "RedMESC",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Renjifo",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha07-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 07",
+      "numeroPartida": 1,
+      "duracionSeg": 11114,
+      "formato": "1v2",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Ggindu",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha08-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 08",
+      "numeroPartida": 1,
+      "duracionSeg": 7049,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Ggindu",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Renjifo",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Gerard",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha08-P2",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 08",
+      "numeroPartida": 2,
+      "duracionSeg": 8820,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Renjifo",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Gerard",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Falco Lombardi",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Ggindu",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "RedMESC",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha09-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 09",
+      "numeroPartida": 1,
+      "duracionSeg": 4513,
+      "formato": "2v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Gerard",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "Falco Lombardi",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "JB",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Renjifo",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "RedMESC",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha09-P2",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 09",
+      "numeroPartida": 2,
+      "duracionSeg": 5552,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Juliano",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Tlaxcoaque",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "JB",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "This is the way",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Ggindu",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Renjifo",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R",
+            "O"
+          ]
+        },
+        {
+          "nombre": "Gerard",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "RedMESC",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha10-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 10",
+      "numeroPartida": 1,
+      "duracionSeg": 3955,
+      "formato": "2v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Diego Leal",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Bio Tine",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "This is the way",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Erik Bárbaro",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha11-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 11",
+      "numeroPartida": 1,
+      "duracionSeg": 2289,
+      "formato": "2v2",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Juliano",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Gerard",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "Renjifo",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Falco Lombardi",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha12-P2",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 12",
+      "numeroPartida": 2,
+      "duracionSeg": 3757,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Diego Leal",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Euphory",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Erik Bárbaro",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha12-P3",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 12",
+      "numeroPartida": 3,
+      "duracionSeg": 1805,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Elraf",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Euphory",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Erik Bárbaro",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R",
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha12-P4",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 12",
+      "numeroPartida": 4,
+      "duracionSeg": 1797,
+      "formato": "1v1",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Euphory",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "O"
+          ]
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha13-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 13",
+      "numeroPartida": 1,
+      "duracionSeg": 2970,
+      "formato": "2v2",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Juliano",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M",
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Ggindu",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "JB",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha14-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 14",
+      "numeroPartida": 1,
+      "duracionSeg": 7808,
+      "formato": "2v2",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Juliano",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Ggindu",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "JB",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha14-P2",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 14",
+      "numeroPartida": 2,
+      "duracionSeg": 1674,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Diego Leal",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Bio Tine",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "JB",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Juliano",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R",
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Ggindu",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha15-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 15",
+      "numeroPartida": 1,
+      "duracionSeg": 4100,
+      "formato": "2v2",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Juliano",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Persie",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha15-P2",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 15",
+      "numeroPartida": 2,
+      "duracionSeg": 2427,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Euphory",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Gerard",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Persie",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Ggindu",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Bio Tine",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "JB",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha16-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 16",
+      "numeroPartida": 1,
+      "duracionSeg": 6629,
+      "formato": "2v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Bio Tine",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Juliano",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Persie",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha17-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 17",
+      "numeroPartida": 1,
+      "duracionSeg": 2091,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Bio Tine",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M",
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Erik Bárbaro",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Renjifo",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Hipoflash",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha17-P2",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 17",
+      "numeroPartida": 2,
+      "duracionSeg": 4143,
+      "formato": "2v2",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Bio Tine",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M",
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Erik Bárbaro",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha17-P3",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 17",
+      "numeroPartida": 3,
+      "duracionSeg": 3097,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Juliano",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Renjifo",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Euphory",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha17-P4",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 17",
+      "numeroPartida": 4,
+      "duracionSeg": 8673,
+      "formato": "2v2",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Juliano",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "Renjifo",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha18-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 18",
+      "numeroPartida": 1,
+      "duracionSeg": 2172,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Bio Tine",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "Renjifo",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Erik Bárbaro",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Persie",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "JB",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha18-P2",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 18",
+      "numeroPartida": 2,
+      "duracionSeg": 5091,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Euphory",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Bio Tine",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Erik Bárbaro",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "JB",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Persie",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha19-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 19",
+      "numeroPartida": 1,
+      "duracionSeg": 3040,
+      "formato": "2v2",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Wag",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Bio Tine",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Persie",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha19-P2",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 19",
+      "numeroPartida": 2,
+      "duracionSeg": 7848,
+      "formato": "2v2",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Gerard",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Ggindu",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R",
+            "M",
+            "O"
+          ]
+        },
+        {
+          "nombre": "JB",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha19-P3",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 19",
+      "numeroPartida": 3,
+      "duracionSeg": 5274,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Gerard",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "Persie",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "RedMESC",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Ggindu",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "JB",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha20-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 20",
+      "numeroPartida": 1,
+      "duracionSeg": 4198,
+      "formato": "2v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Diego Leal",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "JB",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Bio Tine",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Persie",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha20-P2",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 20",
+      "numeroPartida": 2,
+      "duracionSeg": 2608,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Bio Tine",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Ggindu",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "JB",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Gerard",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Persie",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "RedMESC",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha20-P3",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 20",
+      "numeroPartida": 3,
+      "duracionSeg": 1876,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Bio Tine",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M",
+            "O"
+          ]
+        },
+        {
+          "nombre": "Persie",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "JB",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "RedMESC",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Ggindu",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Gerard",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha21-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 21",
+      "numeroPartida": 1,
+      "duracionSeg": 11507,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Juliano",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Gerard",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Persie",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Renjifo",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "RedMESC",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha22-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 22",
+      "numeroPartida": 1,
+      "duracionSeg": 7218,
+      "formato": "2v2",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Renjifo",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Falco Lombardi",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Persie",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Erik Bárbaro",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha22-P2",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 22",
+      "numeroPartida": 2,
+      "duracionSeg": 3506,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Euphory",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M",
+            "S"
+          ]
+        },
+        {
+          "nombre": "RedMESC",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Falco Lombardi",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Renjifo",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Gerard",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Persie",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha22-P3",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 22",
+      "numeroPartida": 3,
+      "duracionSeg": 3482,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Juliano",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Gerard",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Renjifo",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Falco Lombardi",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha22-P4",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 22",
+      "numeroPartida": 4,
+      "duracionSeg": 3482,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Kficho",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Gerard",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Renjifo",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Falco Lombardi",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "RedMESC",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R",
+            "O"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha23-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 23",
+      "numeroPartida": 1,
+      "duracionSeg": 2950,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Juliano",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "Erik Bárbaro",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Gerard",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "JB",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha23-P2",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 23",
+      "numeroPartida": 2,
+      "duracionSeg": 3291,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Ggindu",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "JB",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Persie",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Erik Bárbaro",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Gerard",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Wag",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha24-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 24",
+      "numeroPartida": 1,
+      "duracionSeg": 7037,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Persie",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Wag",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "M"
+          ]
+        },
+        {
+          "nombre": "Komodo3000",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Juliano",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha25-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 25",
+      "numeroPartida": 1,
+      "duracionSeg": 5739,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Diego Leal",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Erik Bárbaro",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Persie",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Komodo3000",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
