@@ -118,12 +118,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     border: 1px solid var(--line);
     padding: 8px 10px;
     vertical-align: middle;
+    white-space: nowrap;
   }
   #seccion-grand-prix th {
     background: var(--panel-raised);
     color: var(--gold);
     font-weight: 600;
     font-size: 0.78rem;
+  }
+  .gp-acciones-descarga {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
   }
 </style>
 </head>
@@ -237,9 +243,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 
   <div class="panel" id="seccion-grand-prix" style="margin-top:20px;">
-    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+    <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:12px;">
       <h3 id="titulo-grand-prix" style="font-size:0.95rem; color:var(--gold); margin:0;">🏆 Grand Prix Anual</h3>
-      <button class="btn secondary" style="font-size:0.75rem; padding:4px 8px;" onclick="descargarGrandPrix()">📷 Descargar Imagen</button>
+      <div class="gp-acciones-descarga">
+        <button class="btn secondary" style="font-size:0.75rem; padding:4px 8px;" onclick="descargarGrandPrixRango(1, 30)">📷 Top 1–30</button>
+        <button class="btn secondary" style="font-size:0.75rem; padding:4px 8px;" onclick="descargarGrandPrixRango(31, 60)">📷 Top 31–60</button>
+      </div>
     </div>
     <div id="contenedor-grand-prix">
       <div class="empty-state">Cargando Grand Prix...</div>
@@ -497,7 +506,7 @@ function renderizarEstadisticasHonor() {
   `;
 }
 
-function renderizarGrandPrix() {
+function renderizarGrandPrix(listaOverride = null) {
   const anio = document.getElementById("filtro-anio").value;
   const cont = document.getElementById("contenedor-grand-prix");
   document.getElementById("titulo-grand-prix").textContent = `🏆 Grand Prix Ranking Maratón Michi DM ${anio}`;
@@ -506,6 +515,13 @@ function renderizarGrandPrix() {
 
   if (rankingGP.length === 0) {
     cont.innerHTML = `<div class="empty-state">No hay datos de Grand Prix para el año ${anio}.</div>`;
+    return;
+  }
+
+  const filasAMostrar = Array.isArray(listaOverride) ? listaOverride : rankingGP;
+
+  if (filasAMostrar.length === 0) {
+    cont.innerHTML = `<div class="empty-state">No hay jugadores en este rango de posiciones.</div>`;
     return;
   }
 
@@ -522,8 +538,8 @@ function renderizarGrandPrix() {
           </tr>
         </thead>
         <tbody>
-          ${rankingGP.map((item, idx) => {
-            const pos = idx + 1;
+          ${filasAMostrar.map((item) => {
+            const pos = item._posReal || (rankingGP.findIndex(x => x.nombre === item.nombre) + 1);
             let varStr = "0";
             if (item.variacion > 0) varStr = `<span style="color:var(--win);">+${item.variacion}</span>`;
             else if (item.variacion < 0) varStr = `<span style="color:var(--loss);">${item.variacion}</span>`;
@@ -743,8 +759,29 @@ function descargarCuadroHonor() {
 function descargarEstadisticasHonor() {
   capturarElementoSinRecorte(document.getElementById("seccion-ranking-galardones"), "ranking-galardones.png", "#f8f6f0");
 }
-function descargarGrandPrix() {
-  capturarElementoSinRecorte(document.getElementById("seccion-grand-prix"), "grand-prix.png", "#f8f6f0");
+async function descargarGrandPrixRango(inicio, fin) {
+  const anio = document.getElementById("filtro-anio").value;
+  const { rankingGP } = calcularGrandPrixAnual(PARTIDAS, EQUIVALENCIAS, anio);
+  const tituloOriginal = document.getElementById("titulo-grand-prix").textContent;
+  const seccion = document.getElementById("seccion-grand-prix");
+
+  const sublista = rankingGP
+    .map((item, idx) => ({ ...item, _posReal: idx + 1 }))
+    .filter(item => item._posReal >= inicio && item._posReal <= fin);
+
+  if (sublista.length === 0) {
+    alert(`No hay jugadores entre las posiciones ${inicio} y ${fin} para ${anio}.`);
+    return;
+  }
+
+  try {
+    document.getElementById("titulo-grand-prix").textContent = `${tituloOriginal} (Top ${inicio}–${fin})`;
+    renderizarGrandPrix(sublista);
+    await capturarElementoSinRecorte(seccion, `grand-prix-${anio}-top-${inicio}-${fin}.png`, "#f8f6f0");
+  } finally {
+    document.getElementById("titulo-grand-prix").textContent = tituloOriginal;
+    renderizarGrandPrix();
+  }
 }
 
 (async function init() {
