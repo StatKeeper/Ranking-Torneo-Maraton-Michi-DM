@@ -34045,6 +34045,260 @@
           "bonos": []
         }
       ]
+    },
+    {
+      "id": "2026-12-Fecha11-P3",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 11",
+      "numeroPartida": 3,
+      "duracionSeg": 7980,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "P@K()",
+          "resultado": "victoria",
+          "civ": "Coreanos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm]diego.leal5",
+          "resultado": "victoria",
+          "civ": "Bereberes",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "ErikThaBarbaro",
+          "resultado": "victoria",
+          "civ": "Aztecas",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "M v B",
+          "resultado": "derrota",
+          "civ": "Equipo 1",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "derrota",
+          "civ": "Chinos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Tailfeather28",
+          "resultado": "derrota",
+          "civ": "Aztecas",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "muendo",
+          "resultado": "derrota",
+          "civ": "Bereberes",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "SIBERIAN",
+          "resultado": "derrota",
+          "civ": "Coreanos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha12-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 12",
+      "numeroPartida": 1,
+      "duracionSeg": 6077,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "P@K()",
+          "resultado": "victoria",
+          "civ": "Teutones",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 6173,
+          "edificiosArrasados": 211067,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "victoria",
+          "civ": "Teutones",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 4613,
+          "edificiosArrasados": 171795,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "[cLm] Renjifo",
+          "resultado": "victoria",
+          "civ": "Teutones",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 3383,
+          "edificiosArrasados": 146844,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "BioTiNe",
+          "resultado": "derrota",
+          "civ": "Teutones",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 7084,
+          "edificiosArrasados": 210949,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Gato :3",
+          "resultado": "derrota",
+          "civ": "Teutones",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2798,
+          "edificiosArrasados": 89849,
+          "bonos": []
+        },
+        {
+          "nombre": "WAGNER",
+          "resultado": "derrota",
+          "civ": "Teutones",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2441,
+          "edificiosArrasados": 83629,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha12-P2",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 12",
+      "numeroPartida": 2,
+      "duracionSeg": 18932,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "BioTiNe",
+          "resultado": "victoria",
+          "civ": "Malíes",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 35662,
+          "edificiosArrasados": 797145,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "[cLm] Renjifo",
+          "resultado": "victoria",
+          "civ": "Coreanos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 14327,
+          "edificiosArrasados": 486707,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "WaG",
+          "resultado": "victoria",
+          "civ": "Portugueses",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 10161,
+          "edificiosArrasados": 325996,
+          "bonos": []
+        },
+        {
+          "nombre": "RiVeRGoD",
+          "resultado": "victoria",
+          "civ": "Godos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 8040,
+          "edificiosArrasados": 283044,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Knar",
+          "resultado": "derrota",
+          "civ": "Portugueses",
+          "equipo": "Equipo 4",
+          "unidadesAsesinadas": 13953,
+          "edificiosArrasados": 415158,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "ErikThaBarbaro",
+          "resultado": "derrota",
+          "civ": "Coreanos",
+          "equipo": "Equipo 4",
+          "unidadesAsesinadas": 14121,
+          "edificiosArrasados": 352723,
+          "bonos": []
+        },
+        {
+          "nombre": "Gato :3",
+          "resultado": "derrota",
+          "civ": "Malíes",
+          "equipo": "Equipo 4",
+          "unidadesAsesinadas": 13429,
+          "edificiosArrasados": 313990,
+          "bonos": []
+        },
+        {
+          "nombre": "Astro23",
+          "resultado": "derrota",
+          "civ": "Godos",
+          "equipo": "Equipo 4",
+          "unidadesAsesinadas": 9319,
+          "edificiosArrasados": 224607,
+          "bonos": []
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
@@ -36007,6 +36261,14 @@
       "jornada": "Fecha 11",
       "evaluacion": "imagenes/candidatos_2026-12_fecha11.png",
       "galardon": "imagenes/galardon_2026-12_fecha11.png"
+    },
+    {
+      "id": "2026-12-Fecha12",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 12",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha12.png",
+      "galardon": "imagenes/galardon_2026-12_fecha12.png"
     }
   ],
   "cuadroHonor": [
@@ -37773,6 +38035,14 @@
       "jornada": "Fecha 11",
       "jugador": "Papita Huayro",
       "civ": "Birmanos"
+    },
+    {
+      "id": "2026-12-Fecha12",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 12",
+      "jugador": "[cLm] Renjifo",
+      "civ": "Teutones"
     }
   ]
 }
