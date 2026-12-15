@@ -273,11 +273,13 @@ function renderizarTablaPosiciones() {
   const infoJor = document.getElementById("info-jornada");
 
   const { filas, jornadaMostrada, ultimaPartida } = calcularTablaClasificacion(PARTIDAS, EQUIVALENCIAS, anio, mes, jornada, partida);
+  const totalPartidasMes = PARTIDAS.filter(p => p.anio == anio && String(p.mes).padStart(2, "0") === mes).length;
+  const sufijoMes = ` &nbsp; | &nbsp; Partidas jugadas en el mes: ${totalPartidasMes}`;
 
   if (ultimaPartida) {
-    infoJor.textContent = `📅 ${ultimaPartida.jornada} · Partida ${ultimaPartida.numeroPartida} (${ultimaPartida.mapa || 'Mapa estándar'})`;
+    infoJor.innerHTML = `📅 ${ultimaPartida.jornada} · Partida ${ultimaPartida.numeroPartida} (${ultimaPartida.mapa || 'Mapa estándar'})${sufijoMes}`;
   } else {
-    infoJor.textContent = `📅 Período: ${NOMBRES_MES[mes] || ''} ${anio}`;
+    infoJor.innerHTML = `📅 Período: ${NOMBRES_MES[mes] || ''} ${anio}${sufijoMes}`;
   }
 
   const filasConVictoria = filas.filter(f => f.victorias > 0);
@@ -286,9 +288,6 @@ function renderizarTablaPosiciones() {
     tbody.innerHTML = `<tr><td colspan="16" class="empty-state">No hay registros con victoria para este período.</td></tr>`;
     return;
   }
-
-  const totalPartidasMes = PARTIDAS.filter(p => p.anio == anio && String(p.mes).padStart(2, "0") === mes).length;
-  document.getElementById("info-jornada").innerHTML += ` &nbsp; | &nbsp; Partidas jugadas en el mes: ${totalPartidasMes}`;
 
   tbody.innerHTML = filasConVictoria.map((f, idx) => {
     const pos = idx + 1;
@@ -560,8 +559,7 @@ function poblarFiltrosAnioMes() {
 
   const selAnio = document.getElementById("filtro-anio");
   selAnio.innerHTML = anios.map(a => `<option value="${a}">${a}</option>`).join("");
-  
-  // Seleccionar por defecto el año actual si existe, o el primero
+
   if (anios.includes(anioActual)) {
     selAnio.value = anioActual;
   }
@@ -589,7 +587,6 @@ function actualizarMeses() {
 
   selMes.innerHTML = mesesDelAnio.map(m => `<option value="${m}">${NOMBRES_MES[m] || m}</option>`).join("");
 
-  // Detectar automáticamente el mes actual en curso (ej. "11" para noviembre)
   const mesActualStr = String(new Date().getMonth() + 1).padStart(2, "0");
   const anioSeleccionado = document.getElementById("filtro-anio").value;
   const anioActual = String(new Date().getFullYear());
@@ -597,9 +594,9 @@ function actualizarMeses() {
   if (valorMesPrevio && mesesDelAnio.includes(valorMesPrevio)) {
     selMes.value = valorMesPrevio;
   } else if (anioSeleccionado === anioActual && mesesDelAnio.includes(mesActualStr)) {
-    selMes.value = mesActualStr; // Selecciona automáticamente el mes actual
+    selMes.value = mesActualStr;
   } else {
-    selMes.value = mesesDelAnio[mesesDelAnio.length - 1]; // Último mes como respaldo
+    selMes.value = mesesDelAnio[mesesDelAnio.length - 1];
   }
 
   actualizarJornadasYRenderizar();
@@ -654,7 +651,7 @@ function actualizarPartidas(jornadaValor) {
   const partidasJornada = PARTIDAS.filter(p => p.anio == anio && String(p.mes).padStart(2, "0") === mes && p.jornada === jornadaValor);
 
   const numerosPartida = [...new Set(partidasJornada.map(p => p.numeroPartida))].sort((a, b) => a - b);
-  
+
   if (numerosPartida.length > 1) {
     selPartida.style.display = "inline-block";
     selPartida.innerHTML = `<option value="">Toda la jornada</option>` +
@@ -665,17 +662,89 @@ function actualizarPartidas(jornadaValor) {
   }
 }
 
+async function capturarElementoSinRecorte(elemento, nombreArchivo, colorFondo = "#f8f6f0") {
+  if (!elemento) return;
+  if (typeof html2canvas === "undefined") {
+    alert("La librería de descarga de imagen no se pudo cargar.");
+    return;
+  }
+
+  const contenedoresScroll = [...elemento.querySelectorAll("div")].filter(div => {
+    const style = window.getComputedStyle(div);
+    return style.overflowX === "auto" || style.overflowX === "scroll" || div.querySelector("table");
+  });
+  const tablas = [...elemento.querySelectorAll("table")];
+
+  const estadosOriginales = [];
+  const guardarYExpandir = (el, extraProps = {}) => {
+    estadosOriginales.push({
+      el,
+      overflowX: el.style.overflowX,
+      overflow: el.style.overflow,
+      width: el.style.width,
+      minWidth: el.style.minWidth,
+      maxWidth: el.style.maxWidth
+    });
+    if (extraProps.overflowX !== undefined) el.style.overflowX = extraProps.overflowX;
+    if (extraProps.overflow !== undefined) el.style.overflow = extraProps.overflow;
+    if (extraProps.width !== undefined) el.style.width = extraProps.width;
+    if (extraProps.minWidth !== undefined) el.style.minWidth = extraProps.minWidth;
+    if (extraProps.maxWidth !== undefined) el.style.maxWidth = extraProps.maxWidth;
+  };
+
+  try {
+    guardarYExpandir(elemento, { overflowX: "visible", overflow: "visible" });
+    contenedoresScroll.forEach(div => {
+      guardarYExpandir(div, { overflowX: "visible", overflow: "visible", width: "max-content", maxWidth: "none" });
+    });
+    tablas.forEach(tbl => {
+      guardarYExpandir(tbl, { width: "max-content", minWidth: "100%" });
+    });
+
+    await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+
+    const anchoCompleto = Math.max(
+      elemento.scrollWidth,
+      ...tablas.map(t => t.scrollWidth),
+      elemento.offsetWidth
+    );
+
+    const canvas = await html2canvas(elemento, {
+      backgroundColor: colorFondo,
+      scale: 2,
+      useCORS: true,
+      width: anchoCompleto,
+      windowWidth: anchoCompleto + 100,
+      scrollX: 0,
+      scrollY: 0
+    });
+
+    const enlace = document.createElement("a");
+    enlace.download = nombreArchivo;
+    enlace.href = canvas.toDataURL("image/png");
+    enlace.click();
+  } finally {
+    estadosOriginales.forEach(({ el, overflowX, overflow, width, minWidth, maxWidth }) => {
+      el.style.overflowX = overflowX;
+      el.style.overflow = overflow;
+      el.style.width = width;
+      el.style.minWidth = minWidth;
+      el.style.maxWidth = maxWidth;
+    });
+  }
+}
+
 function descargarTablaPosiciones() {
-  descargarElementoComoImagen(document.getElementById("seccion-tabla-posiciones"), "tabla-posiciones.png", "#f8f6f0");
+  capturarElementoSinRecorte(document.getElementById("seccion-tabla-posiciones"), "tabla-posiciones.png", "#f8f6f0");
 }
 function descargarCuadroHonor() {
-  descargarElementoComoImagen(document.getElementById("seccion-cuadro-honor"), "cuadro-honor.png", "#f8f6f0");
+  capturarElementoSinRecorte(document.getElementById("seccion-cuadro-honor"), "cuadro-honor.png", "#f8f6f0");
 }
 function descargarEstadisticasHonor() {
-  descargarElementoComoImagen(document.getElementById("seccion-ranking-galardones"), "ranking-galardones.png", "#f8f6f0");
+  capturarElementoSinRecorte(document.getElementById("seccion-ranking-galardones"), "ranking-galardones.png", "#f8f6f0");
 }
 function descargarGrandPrix() {
-  descargarElementoComoImagen(document.getElementById("seccion-grand-prix"), "grand-prix.png", "#f8f6f0");
+  capturarElementoSinRecorte(document.getElementById("seccion-grand-prix"), "grand-prix.png", "#f8f6f0");
 }
 
 (async function init() {
