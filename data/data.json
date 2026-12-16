@@ -35972,61 +35972,6 @@
       ]
     },
     {
-      "id": "2026-03-Fecha13-P1",
-      "anio": 2026,
-      "mes": "03",
-      "jornada": "Fecha 13",
-      "numeroPartida": 1,
-      "duracionSeg": 2970,
-      "formato": "2v2",
-      "puntuaLiga": true,
-      "jugadores": [
-        {
-          "nombre": "Juliano",
-          "resultado": "victoria",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
-          "bonos": [
-            "E",
-            "M",
-            "O",
-            "S"
-          ]
-        },
-        {
-          "nombre": "Diego Leal",
-          "resultado": "victoria",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
-          "bonos": []
-        },
-        {
-          "nombre": "Ggindu",
-          "resultado": "derrota",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
-          "bonos": []
-        },
-        {
-          "nombre": "JB",
-          "resultado": "derrota",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
-          "bonos": [
-            "R"
-          ]
-        }
-      ]
-    },
-    {
       "id": "2026-03-Fecha14-P1",
       "anio": 2026,
       "mes": "03",
@@ -37898,6 +37843,284 @@
           "bonos": [
             "R"
           ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha13-P1",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 13",
+      "numeroPartida": 1,
+      "duracionSeg": 4261,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "SantiagoRC",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Erik Bárbaro",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "Gerard",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Ggindu",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Dirty_rat",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Levi",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha13-P2",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 13",
+      "numeroPartida": 2,
+      "duracionSeg": 2932,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Elraf",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Ggindu",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Kficho",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Dirty_rat",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Erik Bárbaro",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-03-Fecha13-P3",
+      "anio": 2026,
+      "mes": "03",
+      "jornada": "Fecha 13",
+      "numeroPartida": 3,
+      "duracionSeg": 3491,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Kficho",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Dirty_rat",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Erik Bárbaro",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Gerard",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
         }
       ]
     }
@@ -39870,6 +40093,14 @@
       "jornada": "Fecha 12",
       "evaluacion": "imagenes/candidatos_2026-12_fecha12.png",
       "galardon": "imagenes/galardon_2026-12_fecha12.png"
+    },
+    {
+      "id": "2026-12-Fecha13",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 13",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha13.png",
+      "galardon": "imagenes/galardon_2026-12_fecha13.png"
     }
   ],
   "cuadroHonor": [
@@ -41644,6 +41875,14 @@
       "jornada": "Fecha 12",
       "jugador": "[cLm] Renjifo",
       "civ": "Teutones"
+    },
+    {
+      "id": "2026-12-Fecha13",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 13",
+      "jugador": "Saul Goodman",
+      "civ": "Polacos"
     }
   ]
 }
