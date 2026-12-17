@@ -346,3 +346,34 @@ textarea { min-height: 140px; resize: vertical; }
   .mobile-nav a.active { color: var(--gold); }
   .mobile-nav .icon { font-size: 1.1rem; }
 }
+/* ---------- Colores mensuales Grand Prix ---------- */
+table td.gp-celda {
+  font-weight: 700;
+  text-align: center;
+  border-radius: 3px;
+}
+
+table td.gp-pts-100 {
+  background-color: #dcfce7;
+  color: #14532d;
+}
+
+table td.gp-pts-85 {
+  background-color: #e6f4ea;
+  color: #1e4620;
+}
+
+table td.gp-pts-75 {
+  background-color: #fef9c3;
+  color: #713f12;
+}
+
+table td.gp-pts-65 {
+  background-color: #ffedd5;
+  color: #7c2d12;
+}
+
+table td.gp-pts-45 {
+  background-color: #f1f5f9;
+  color: #334155;
+}
