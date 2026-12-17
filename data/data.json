@@ -37914,68 +37914,68 @@
         {
           "nombre": "Saul Goodman",
           "resultado": "victoria",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Polacos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2230,
+          "edificiosArrasados": 100679,
           "bonos": []
         },
         {
           "nombre": "SantiagoRC",
           "resultado": "victoria",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Italianos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 3600,
+          "edificiosArrasados": 108205,
           "bonos": []
         },
         {
-          "nombre": "Erik Bárbaro",
+          "nombre": "ErikThaBarbaro",
           "resultado": "victoria",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Indostanos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 4370,
+          "edificiosArrasados": 117409,
           "bonos": [
             "E"
           ]
         },
         {
-          "nombre": "Gerard",
+          "nombre": "[cLm] Gerard",
           "resultado": "victoria",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Turcos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2238,
+          "edificiosArrasados": 104567,
           "bonos": []
         },
         {
-          "nombre": "Diego Leal",
+          "nombre": "[cLm]diego.leal5",
           "resultado": "derrota",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Italianos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 2168,
+          "edificiosArrasados": 99946,
           "bonos": [
             "O"
           ]
         },
         {
-          "nombre": "Ggindu",
+          "nombre": "GGINDU",
           "resultado": "derrota",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Polacos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 2828,
+          "edificiosArrasados": 123761,
           "bonos": []
         },
         {
           "nombre": "Dirty_rat",
           "resultado": "derrota",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Indostanos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 5302,
+          "edificiosArrasados": 141096,
           "bonos": [
             "R",
             "M"
@@ -37984,10 +37984,10 @@
         {
           "nombre": "Levi",
           "resultado": "derrota",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Turcos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 2633,
+          "edificiosArrasados": 124370,
           "bonos": [
             "S"
           ]
@@ -38007,81 +38007,81 @@
         {
           "nombre": "Elraf",
           "resultado": "victoria",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Malayos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2425,
+          "edificiosArrasados": 85695,
           "bonos": []
         },
         {
           "nombre": "Saul Goodman",
           "resultado": "victoria",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Polacos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 1620,
+          "edificiosArrasados": 84093,
           "bonos": []
         },
         {
-          "nombre": "Ggindu",
+          "nombre": "GGINDU",
           "resultado": "victoria",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Francos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 1482,
+          "edificiosArrasados": 70743,
           "bonos": []
         },
         {
           "nombre": "P@K()",
           "resultado": "victoria",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Mongoles",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 3116,
+          "edificiosArrasados": 110951,
           "bonos": [
             "E",
             "M"
           ]
         },
         {
-          "nombre": "Kficho",
+          "nombre": "[cLm] KFICHO",
           "resultado": "derrota",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Mongoles",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 1903,
+          "edificiosArrasados": 58068,
           "bonos": []
         },
         {
           "nombre": "Dirty_rat",
           "resultado": "derrota",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Polacos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 1947,
+          "edificiosArrasados": 79933,
           "bonos": [
             "O",
             "S"
           ]
         },
         {
-          "nombre": "Erik Bárbaro",
+          "nombre": "ErikThaBarbaro",
           "resultado": "derrota",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Malayos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 2118,
+          "edificiosArrasados": 74814,
           "bonos": [
             "R"
           ]
         },
         {
-          "nombre": "Diego Leal",
+          "nombre": "[cLm]diego.leal5",
           "resultado": "derrota",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Francos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 1221,
+          "edificiosArrasados": 65514,
           "bonos": []
         }
       ]
@@ -38097,21 +38097,21 @@
       "puntuaLiga": true,
       "jugadores": [
         {
-          "nombre": "Kficho",
+          "nombre": "[cLm] KFICHO",
           "resultado": "victoria",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Bohemios",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 528,
+          "edificiosArrasados": 94987,
           "bonos": []
         },
         {
           "nombre": "Dirty_rat",
           "resultado": "victoria",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Etíopes",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 4493,
+          "edificiosArrasados": 149927,
           "bonos": [
             "E",
             "M"
@@ -38120,10 +38120,10 @@
         {
           "nombre": "Saul Goodman",
           "resultado": "victoria",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Aztecas",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 973,
+          "edificiosArrasados": 111213,
           "bonos": [
             "O"
           ]
@@ -38131,50 +38131,217 @@
         {
           "nombre": "Elraf",
           "resultado": "victoria",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Persas",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 2938,
+          "edificiosArrasados": 146019,
           "bonos": []
         },
         {
-          "nombre": "Diego Leal",
+          "nombre": "[cLm]diego.leal5",
           "resultado": "derrota",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Etíopes",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2549,
+          "edificiosArrasados": 103404,
           "bonos": []
         },
         {
           "nombre": "P@K()",
           "resultado": "derrota",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Bohemios",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 170,
+          "edificiosArrasados": 93331,
           "bonos": [
             "S"
           ]
         },
         {
-          "nombre": "Erik Bárbaro",
+          "nombre": "ErikThaBarbaro",
           "resultado": "derrota",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Persas",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2799,
+          "edificiosArrasados": 145788,
           "bonos": [
             "R"
           ]
         },
         {
-          "nombre": "Gerard",
+          "nombre": "[cLm] Gerard",
           "resultado": "derrota",
-          "civ": "",
-          "equipo": "",
-          "unidadesAsesinadas": 0,
-          "edificiosArrasados": 0,
+          "civ": "Aztecas",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 812,
+          "edificiosArrasados": 80427,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha14-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 14",
+      "numeroPartida": 1,
+      "duracionSeg": 6398,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "victoria",
+          "civ": "Magiares",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 6119,
+          "edificiosArrasados": 194462,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "Tailfeather28",
+          "resultado": "victoria",
+          "civ": "Gurjaras",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 3749,
+          "edificiosArrasados": 168562,
+          "bonos": [
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Gato :3",
+          "resultado": "victoria",
+          "civ": "Dravídicos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 5659,
+          "edificiosArrasados": 177539,
+          "bonos": []
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Magiares",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 5914,
+          "edificiosArrasados": 185639,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm]diego.leal5",
+          "resultado": "derrota",
+          "civ": "Gurjaras",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 3420,
+          "edificiosArrasados": 175568,
+          "bonos": []
+        },
+        {
+          "nombre": "Willie",
+          "resultado": "derrota",
+          "civ": "Dravídicos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 9602,
+          "edificiosArrasados": 252749,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha14-P2",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 14",
+      "numeroPartida": 2,
+      "duracionSeg": 12123,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "[cLm]diego.leal5",
+          "resultado": "victoria",
+          "civ": "Turcos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 11147,
+          "edificiosArrasados": 276878,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "[cLm] Renjifo",
+          "resultado": "victoria",
+          "civ": "Gurjaras",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 6327,
+          "edificiosArrasados": 232287,
+          "bonos": []
+        },
+        {
+          "nombre": "Dirty_rat",
+          "resultado": "victoria",
+          "civ": "Sicilianos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 17819,
+          "edificiosArrasados": 406883,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "yo",
+          "resultado": "victoria",
+          "civ": "Coreanos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 14158,
+          "edificiosArrasados": 372971,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm] KFICHO",
+          "resultado": "derrota",
+          "civ": "Gurjaras",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 9847,
+          "edificiosArrasados": 245097,
+          "bonos": []
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Turcos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 13382,
+          "edificiosArrasados": 325356,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "BioTiNe",
+          "resultado": "derrota",
+          "civ": "Coreanos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 11419,
+          "edificiosArrasados": 342844,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "GGINDU",
+          "resultado": "derrota",
+          "civ": "Sicilianos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 10354,
+          "edificiosArrasados": 267561,
           "bonos": []
         }
       ]
@@ -40156,6 +40323,14 @@
       "jornada": "Fecha 13",
       "evaluacion": "imagenes/candidatos_2026-12_fecha13.png",
       "galardon": "imagenes/galardon_2026-12_fecha13.png"
+    },
+    {
+      "id": "2026-12-Fecha14",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 14",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha14.png",
+      "galardon": "imagenes/galardon_2026-12_fecha14.png"
     }
   ],
   "cuadroHonor": [
@@ -41938,6 +42113,14 @@
       "jornada": "Fecha 13",
       "jugador": "Saul Goodman",
       "civ": "Polacos"
+    },
+    {
+      "id": "2026-12-Fecha14",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 14",
+      "jugador": "Dirty_rat",
+      "civ": "Sicilianos"
     }
   ]
 }
