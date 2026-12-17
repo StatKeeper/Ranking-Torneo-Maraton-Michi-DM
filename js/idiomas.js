@@ -90,8 +90,8 @@ function aplicarTraducciones() {
   const hGrandPrix = document.getElementById("titulo-grand-prix");
   if (hGrandPrix) hGrandPrix.textContent = t.titulo_grand_prix;
 
-  const hGalardones = document.querySelector("#contenedor-ranking-galardones")?.previousElementSibling;
-  if (hGalardones) hGalardones.textContent = t.ranking_galardones;
+  const hGalardones = document.getElementById("subtitulo-galardones");
+if (hGalardones) hGalardones.textContent = t.ranking_galardones;
 
   const hCivs = document.querySelector("#contenedor-civilizaciones-destacadas")?.previousElementSibling;
   if (hCivs) hCivs.textContent = t.civs_destacadas;
