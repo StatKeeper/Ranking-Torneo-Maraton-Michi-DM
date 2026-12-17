@@ -430,6 +430,29 @@ const CIERRES_MENSUALES_GP = {
       { nombre: "Persie", puntosGP: 10 },
       { nombre: "Diego leal", puntosGP: 10 },
       { nombre: "ErikThaBarbaro", puntosGP: 10 }
+    ],
+    "02": [
+      { nombre: "Bio Tine", puntosGP: 100 },
+      { nombre: "Kficho", puntosGP: 85 },
+      { nombre: "Elraf", puntosGP: 75 },
+      { nombre: "Gerard", puntosGP: 65 },
+      { nombre: "Renjifo", puntosGP: 55 },
+      { nombre: "Diego Leal", puntosGP: 45 },
+      { nombre: "Persie", puntosGP: 40 },
+      { nombre: "Euphory", puntosGP: 35 },
+      { nombre: "Juliano", puntosGP: 30 },
+      { nombre: "Ggindu", puntosGP: 25 },
+      { nombre: "B. Rommel", puntosGP: 10 },
+      { nombre: "RedMESC", puntosGP: 10 },
+      { nombre: "Saul Goodman", puntosGP: 10 },
+      { nombre: "JB", puntosGP: 10 },
+      { nombre: "Levi", puntosGP: 10 },
+      { nombre: "Falco Lombardi", puntosGP: 10 },
+      { nombre: "Erik Bárbaro", puntosGP: 10 },
+      { nombre: "Hipoflash", puntosGP: 10 },
+      { nombre: "Wag", puntosGP: 10 },
+      { nombre: "Mald. Futre", puntosGP: 10 },
+      { nombre: "Ecbert", puntosGP: 10 }
     ]
   }
 };
