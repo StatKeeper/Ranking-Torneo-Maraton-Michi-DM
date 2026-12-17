@@ -16,13 +16,37 @@ function esPartidaPuntuableLiga(partida) {
 }
 
 async function cargarDatos() {
+  const CLAVE_RESPALDO = "michi_dm_respaldo_datos_v1";
+  const vacio = {
+    equivalencias: [],
+    civEquivalencias: [],
+    partidas: [],
+    jugadoresInfo: [],
+    jornadasImagenes: [],
+    cuadroHonor: []
+  };
+
   try {
     const resp = await fetch(`data/data.json?t=${Date.now()}`, { cache: "no-store" });
-    if (!resp.ok) throw new Error("Error al cargar data.json");
-    return await resp.json();
+    if (!resp.ok) throw new Error(`Error al cargar data.json (HTTP ${resp.status})`);
+    const data = await resp.json();
+
+    if (data && (Array.isArray(data.partidas) || Array.isArray(data.cuadroHonor))) {
+      try {
+        localStorage.setItem(CLAVE_RESPALDO, JSON.stringify(data));
+      } catch (_) {}
+      return data;
+    }
+    throw new Error("Estructura de data.json incompleta");
   } catch (e) {
-    console.error(e);
-    return { equivalencias: [], civEquivalencias: [], partidas: [], jugadoresInfo: [], jornadasImagenes: [], cuadroHonor: [] };
+    console.warn("Fallo al cargar data.json, intentando respaldo local:", e);
+    try {
+      const respaldo = localStorage.getItem(CLAVE_RESPALDO);
+      if (respaldo) {
+        return JSON.parse(respaldo);
+      }
+    } catch (_) {}
+    return vacio;
   }
 }
 
