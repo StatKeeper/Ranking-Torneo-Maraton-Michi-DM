@@ -37852,6 +37852,61 @@
       "mes": "03",
       "jornada": "Fecha 13",
       "numeroPartida": 1,
+      "duracionSeg": 2970,
+      "formato": "2v2",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Juliano",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "E",
+            "M",
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Diego Leal",
+          "resultado": "victoria",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "Ggindu",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": []
+        },
+        {
+          "nombre": "JB",
+          "resultado": "derrota",
+          "civ": "",
+          "equipo": "",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 0,
+          "bonos": [
+            "R"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha13-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 13",
+      "numeroPartida": 1,
       "duracionSeg": 4261,
       "formato": "4v4",
       "puntuaLiga": true,
@@ -37940,9 +37995,9 @@
       ]
     },
     {
-      "id": "2026-03-Fecha13-P2",
+      "id": "2026-12-Fecha13-P2",
       "anio": 2026,
-      "mes": "03",
+      "mes": "12",
       "jornada": "Fecha 13",
       "numeroPartida": 2,
       "duracionSeg": 2932,
@@ -38032,9 +38087,9 @@
       ]
     },
     {
-      "id": "2026-03-Fecha13-P3",
+      "id": "2026-12-Fecha13-P3",
       "anio": 2026,
-      "mes": "03",
+      "mes": "12",
       "jornada": "Fecha 13",
       "numeroPartida": 3,
       "duracionSeg": 3491,
