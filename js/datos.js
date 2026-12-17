@@ -518,10 +518,7 @@ function calcularGrandPrixAnual(partidas, equivalencias, anio) {
 
   return { meses: mesesDelAnio, rankingGP };
 }
-
-  return { meses: mesesDelAnio, rankingGP };
-}
-
+ 
 function compararJugadores(nombres, partidas, equivalencias) {
   const statsG = calcularEstadisticasJugadores(partidas, equivalencias);
   return nombres.map(n => statsG[n] || {
