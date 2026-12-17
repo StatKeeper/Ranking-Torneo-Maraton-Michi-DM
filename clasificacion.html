@@ -779,11 +779,48 @@ function descargarTablaPosiciones() {
 function descargarCuadroHonor() {
   capturarElementoSinRecorte(document.getElementById("seccion-cuadro-honor"), "cuadro-honor.png", "#f8f6f0");
 }
-function descargarRankingGalardones() {
-  capturarElementoSinRecorte(document.getElementById("subpanel-galardones-jugadores"), "ranking-galardones-jugadores.png", "#f8f6f0");
+function obtenerTextoPeriodoHonor() {
+  const anioVal = document.getElementById("filtro-honor-anio")?.value;
+  const mesVal = document.getElementById("filtro-honor-mes")?.value;
+
+  if (!anioVal || anioVal === "todos") {
+    return "Período: Histórico (Todos los años)";
+  }
+  if (!mesVal || mesVal === "todos") {
+    return `Período: Todo el año ${anioVal} (Acumulado)`;
+  }
+  const nombreMes = NOMBRES_MES[mesVal] || mesVal;
+  return `Período: ${nombreMes} ${anioVal}`;
 }
+
+async function capturarSubpanelHonorConPeriodo(subpanelId, nombreArchivo) {
+  const subpanel = document.getElementById(subpanelId);
+  if (!subpanel) return;
+
+  const cabecera = subpanel.querySelector(".subpanel-cabecera");
+  const badgePeriodo = document.createElement("div");
+  badgePeriodo.className = "periodo-captura-temporal";
+  badgePeriodo.textContent = obtenerTextoPeriodoHonor();
+  badgePeriodo.style.cssText = "font-size:0.78rem; font-weight:600; color:var(--text-dim); margin-bottom:8px; padding:4px 8px; background:var(--panel-raised); border-left:3px solid var(--gold); border-radius:4px;";
+
+  try {
+    if (cabecera) {
+      cabecera.insertAdjacentElement("afterend", badgePeriodo);
+    } else {
+      subpanel.prepend(badgePeriodo);
+    }
+    await capturarElementoSinRecorte(subpanel, nombreArchivo, "#f8f6f0");
+  } finally {
+    badgePeriodo.remove();
+  }
+}
+
+function descargarRankingGalardones() {
+  capturarSubpanelHonorConPeriodo("subpanel-galardones-jugadores", "ranking-galardones-jugadores.png");
+}
+
 function descargarCivilizacionesDestacadas() {
-  capturarElementoSinRecorte(document.getElementById("subpanel-civilizaciones-destacadas"), "civilizaciones-destacadas.png", "#f8f6f0");
+  capturarSubpanelHonorConPeriodo("subpanel-civilizaciones-destacadas", "civilizaciones-destacadas.png");
 }
 function descargarEstadisticasHonor() {
   capturarElementoSinRecorte(document.getElementById("seccion-ranking-galardones"), "ranking-galardones.png", "#f8f6f0");
