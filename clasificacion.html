@@ -85,6 +85,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     border-radius: var(--radius);
     padding: 12px;
   }
+  .subpanel-cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
   .tabla-estadistica {
     width: 100%;
     border-collapse: collapse;
@@ -214,11 +221,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </div>
 
-  <!-- RANKING DE GALARDONES Y CIVILIZACIONES (Con opción anual, histórico y botón propio) -->
+  <!-- RANKING DE GALARDONES Y CIVILIZACIONES (Descargas independientes) -->
   <div class="panel" id="seccion-ranking-galardones" style="margin-top:20px;">
     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
       <h3 id="titulo-ranking-galardones" style="font-size:0.95rem; color:var(--gold); margin:0;">👑 Ranking de Galardones y Civilizaciones Destacadas</h3>
-      <button class="btn secondary" style="font-size:0.75rem; padding:4px 8px;" onclick="descargarEstadisticasHonor()">📷 Descargar Imagen</button>
     </div>
 
     <div class="filters" style="margin-bottom:12px;">
@@ -227,14 +233,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
 
     <div class="grid-estadisticas-honor" style="margin-top:0;">
-      <div class="subpanel-estadistica">
-        <h4 id="subtitulo-galardones" style="font-size:0.85rem; color:var(--gold); margin-bottom:8px;">👑 Ranking de Galardones (Jugadores)</h4>
+      <div class="subpanel-estadistica" id="subpanel-galardones-jugadores">
+        <div class="subpanel-cabecera">
+          <h4 id="subtitulo-galardones" style="font-size:0.85rem; color:var(--gold); margin:0;">👑 Ranking de Galardones (Jugadores)</h4>
+          <button type="button" class="btn secondary" style="font-size:0.72rem; padding:4px 8px; flex-shrink:0;" onclick="descargarRankingGalardones()">📷 Galardones</button>
+        </div>
         <div id="contenedor-ranking-galardones">
           <div class="empty-state" style="font-size:0.78rem;">Sin datos</div>
         </div>
       </div>
-      <div class="subpanel-estadistica">
-        <h4 id="subtitulo-civilizaciones" style="font-size:0.85rem; color:var(--gold); margin-bottom:8px;">🏛️ Civilizaciones más Destacadas</h4>
+
+      <div class="subpanel-estadistica" id="subpanel-civilizaciones-destacadas">
+        <div class="subpanel-cabecera">
+          <h4 id="subtitulo-civilizaciones" style="font-size:0.85rem; color:var(--gold); margin:0;">🏛️ Civilizaciones más Destacadas</h4>
+          <button type="button" class="btn secondary" style="font-size:0.72rem; padding:4px 8px; flex-shrink:0;" onclick="descargarCivilizacionesDestacadas()">📷 Civilizaciones</button>
+        </div>
         <div id="contenedor-civilizaciones-destacadas">
           <div class="empty-state" style="font-size:0.78rem;">Sin datos</div>
         </div>
@@ -397,12 +410,18 @@ function renderizarEstadisticasHonor() {
     delPeriodo = CUADRO_HONOR.filter(h => h.anio == anioVal && String(h.mes).padStart(2, "0") === mesVal);
   }
 
-  document.getElementById("subtitulo-galardones").textContent = `👑 Ranking de Galardones (Jugadores) — ${etiquetaPeriodo}`;
-  document.getElementById("subtitulo-civilizaciones").textContent = `🏛️ Civilizaciones más Destacadas — ${etiquetaPeriodo}`;
+  const elSubGalardones = document.getElementById("subtitulo-galardones");
+  if (elSubGalardones) elSubGalardones.textContent = `👑 Ranking de Galardones (Jugadores) — ${etiquetaPeriodo}`;
+
+  const elSubCivs = document.getElementById("subtitulo-civilizaciones");
+  if (elSubCivs) elSubCivs.textContent = `🏛️ Civilizaciones más Destacadas — ${etiquetaPeriodo}`;
+
+  const elContGalardones = document.getElementById("contenedor-ranking-galardones");
+  const elContCivs = document.getElementById("contenedor-civilizaciones-destacadas");
 
   if (delPeriodo.length === 0) {
-    document.getElementById("contenedor-ranking-galardones").innerHTML = `<div class="empty-state" style="font-size:0.78rem;">Sin datos para ${etiquetaPeriodo}</div>`;
-    document.getElementById("contenedor-civilizaciones-destacadas").innerHTML = `<div class="empty-state" style="font-size:0.78rem;">Sin datos para ${etiquetaPeriodo}</div>`;
+    if (elContGalardones) elContGalardones.innerHTML = `<div class="empty-state" style="font-size:0.78rem;">Sin datos para ${etiquetaPeriodo}</div>`;
+    if (elContCivs) elContCivs.innerHTML = `<div class="empty-state" style="font-size:0.78rem;">Sin datos para ${etiquetaPeriodo}</div>`;
     return;
   }
 
@@ -439,28 +458,30 @@ function renderizarEstadisticasHonor() {
     };
   });
 
-  document.getElementById("contenedor-ranking-galardones").innerHTML = `
-    <table class="tabla-estadistica">
-      <thead>
-        <tr>
-          <th style="width:50px; text-align:center;">#</th>
-          <th>Jugador</th>
-          <th style="width:80px; text-align:center;">Galardones</th>
-        </tr>
-      </thead>
-      <tbody>
-        ${filasGalardones.map(f => `
+  if (elContGalardones) {
+    elContGalardones.innerHTML = `
+      <table class="tabla-estadistica">
+        <thead>
           <tr>
-            <td style="text-align:center; font-weight:700; color:var(--text-dim); vertical-align:middle;">${f.posTexto}</td>
-            <td style="padding:4px 8px;">
-              ${f.elementos.map(el => `<div class="item-agrupado">${el}</div>`).join("")}
-            </td>
-            <td style="text-align:center; font-weight:700; color:var(--win); vertical-align:middle;">${f.total}</td>
+            <th style="width:50px; text-align:center;">#</th>
+            <th>Jugador</th>
+            <th style="width:80px; text-align:center;">Galardones</th>
           </tr>
-        `).join("")}
-      </tbody>
-    </table>
-  `;
+        </thead>
+        <tbody>
+          ${filasGalardones.map(f => `
+            <tr>
+              <td style="text-align:center; font-weight:700; color:var(--text-dim); vertical-align:middle;">${f.posTexto}</td>
+              <td style="padding:4px 8px;">
+                ${f.elementos.map(el => `<div class="item-agrupado">${el}</div>`).join("")}
+              </td>
+              <td style="text-align:center; font-weight:700; color:var(--win); vertical-align:middle;">${f.total}</td>
+            </tr>
+          `).join("")}
+        </tbody>
+      </table>
+    `;
+  }
 
   const civsPorPuntaje = {};
   Object.entries(conCivs).forEach(([civ, total]) => {
@@ -482,28 +503,30 @@ function renderizarEstadisticasHonor() {
     };
   });
 
-  document.getElementById("contenedor-civilizaciones-destacadas").innerHTML = `
-    <table class="tabla-estadistica">
-      <thead>
-        <tr>
-          <th style="width:50px; text-align:center;">#</th>
-          <th>Civilización</th>
-          <th style="width:80px; text-align:center;">Apariciones</th>
-        </tr>
-      </thead>
-      <tbody>
-        ${filasCivs.map(f => `
+  if (elContCivs) {
+    elContCivs.innerHTML = `
+      <table class="tabla-estadistica">
+        <thead>
           <tr>
-            <td style="text-align:center; font-weight:700; color:var(--text-dim); vertical-align:middle;">${f.posTexto}</td>
-            <td style="padding:4px 8px;">
-              ${f.elementos.map(el => `<div class="item-agrupado">${el}</div>`).join("")}
-            </td>
-            <td style="text-align:center; font-weight:700; color:var(--gold); vertical-align:middle;">${f.total}</td>
+            <th style="width:50px; text-align:center;">#</th>
+            <th>Civilización</th>
+            <th style="width:80px; text-align:center;">Apariciones</th>
           </tr>
-        `).join("")}
-      </tbody>
-    </table>
-  `;
+        </thead>
+        <tbody>
+          ${filasCivs.map(f => `
+            <tr>
+              <td style="text-align:center; font-weight:700; color:var(--text-dim); vertical-align:middle;">${f.posTexto}</td>
+              <td style="padding:4px 8px;">
+                ${f.elementos.map(el => `<div class="item-agrupado">${el}</div>`).join("")}
+              </td>
+              <td style="text-align:center; font-weight:700; color:var(--gold); vertical-align:middle;">${f.total}</td>
+            </tr>
+          `).join("")}
+        </tbody>
+      </table>
+    `;
+  }
 }
 
 function renderizarGrandPrix(listaOverride = null) {
@@ -755,6 +778,12 @@ function descargarTablaPosiciones() {
 }
 function descargarCuadroHonor() {
   capturarElementoSinRecorte(document.getElementById("seccion-cuadro-honor"), "cuadro-honor.png", "#f8f6f0");
+}
+function descargarRankingGalardones() {
+  capturarElementoSinRecorte(document.getElementById("subpanel-galardones-jugadores"), "ranking-galardones-jugadores.png", "#f8f6f0");
+}
+function descargarCivilizacionesDestacadas() {
+  capturarElementoSinRecorte(document.getElementById("subpanel-civilizaciones-destacadas"), "civilizaciones-destacadas.png", "#f8f6f0");
 }
 function descargarEstadisticasHonor() {
   capturarElementoSinRecorte(document.getElementById("seccion-ranking-galardones"), "ranking-galardones.png", "#f8f6f0");
