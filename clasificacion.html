@@ -85,13 +85,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     border-radius: var(--radius);
     padding: 12px;
   }
-  .subpanel-cabecera {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 8px;
-    margin-bottom: 8px;
-  }
   .tabla-estadistica {
     width: 100%;
     border-collapse: collapse;
@@ -221,10 +214,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </div>
 
-  <!-- RANKING DE GALARDONES Y CIVILIZACIONES (Descargas independientes) -->
+  <!-- RANKING DE GALARDONES Y CIVILIZACIONES (Con opción anual, histórico y botón propio) -->
   <div class="panel" id="seccion-ranking-galardones" style="margin-top:20px;">
     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
       <h3 id="titulo-ranking-galardones" style="font-size:0.95rem; color:var(--gold); margin:0;">👑 Ranking de Galardones y Civilizaciones Destacadas</h3>
+      <button class="btn secondary" style="font-size:0.75rem; padding:4px 8px;" onclick="descargarEstadisticasHonor()">📷 Descargar Imagen</button>
     </div>
 
     <div class="filters" style="margin-bottom:12px;">
@@ -233,20 +227,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
 
     <div class="grid-estadisticas-honor" style="margin-top:0;">
-      <div class="subpanel-estadistica" id="subpanel-galardones-jugadores">
-        <div class="subpanel-cabecera">
-          <h4 id="subtitulo-galardones" style="font-size:0.85rem; color:var(--gold); margin:0;">👑 Ranking de Galardones (Jugadores)</h4>
-          <button class="btn secondary" style="font-size:0.72rem; padding:4px 8px; flex-shrink:0;" onclick="descargarRankingGalardones()">📷 Galardones</button>
-        </div>
+      <div class="subpanel-estadistica">
+        <h4 id="subtitulo-galardones" style="font-size:0.85rem; color:var(--gold); margin-bottom:8px;">👑 Ranking de Galardones (Jugadores)</h4>
         <div id="contenedor-ranking-galardones">
           <div class="empty-state" style="font-size:0.78rem;">Sin datos</div>
         </div>
       </div>
-      <div class="subpanel-estadistica" id="subpanel-civilizaciones-destacadas">
-        <div class="subpanel-cabecera">
-          <h4 id="subtitulo-civilizaciones" style="font-size:0.85rem; color:var(--gold); margin:0;">🏛️ Civilizaciones más Destacadas</h4>
-          <button class="btn secondary" style="font-size:0.72rem; padding:4px 8px; flex-shrink:0;" onclick="descargarCivilizacionesDestacadas()">📷 Civilizaciones</button>
-        </div>
+      <div class="subpanel-estadistica">
+        <h4 id="subtitulo-civilizaciones" style="font-size:0.85rem; color:var(--gold); margin-bottom:8px;">🏛️ Civilizaciones más Destacadas</h4>
         <div id="contenedor-civilizaciones-destacadas">
           <div class="empty-state" style="font-size:0.78rem;">Sin datos</div>
         </div>
@@ -294,11 +282,13 @@ function renderizarTablaPosiciones() {
   const infoJor = document.getElementById("info-jornada");
 
   const { filas, jornadaMostrada, ultimaPartida } = calcularTablaClasificacion(PARTIDAS, EQUIVALENCIAS, anio, mes, jornada, partida);
+  const totalPartidasMes = PARTIDAS.filter(p => p.anio == anio && String(p.mes).padStart(2, "0") === mes).length;
+  const sufijoMes = ` &nbsp; | &nbsp; Partidas jugadas en el mes: ${totalPartidasMes}`;
 
   if (ultimaPartida) {
-    infoJor.textContent = `📅 ${ultimaPartida.jornada} · Partida ${ultimaPartida.numeroPartida} (${ultimaPartida.mapa || 'Mapa estándar'})`;
+    infoJor.innerHTML = `📅 ${ultimaPartida.jornada} · Partida ${ultimaPartida.numeroPartida} (${ultimaPartida.mapa || 'Mapa estándar'})${sufijoMes}`;
   } else {
-    infoJor.textContent = `📅 Período: ${NOMBRES_MES[mes] || ''} ${anio}`;
+    infoJor.innerHTML = `📅 Período: ${NOMBRES_MES[mes] || ''} ${anio}${sufijoMes}`;
   }
 
   const filasConVictoria = filas.filter(f => f.victorias > 0);
@@ -307,9 +297,6 @@ function renderizarTablaPosiciones() {
     tbody.innerHTML = `<tr><td colspan="16" class="empty-state">No hay registros con victoria para este período.</td></tr>`;
     return;
   }
-
-  const totalPartidasMes = PARTIDAS.filter(p => p.anio == anio && String(p.mes).padStart(2, "0") === mes).length;
-  document.getElementById("info-jornada").innerHTML += ` &nbsp; | &nbsp; Partidas jugadas en el mes: ${totalPartidasMes}`;
 
   tbody.innerHTML = filasConVictoria.map((f, idx) => {
     const pos = idx + 1;
@@ -410,18 +397,12 @@ function renderizarEstadisticasHonor() {
     delPeriodo = CUADRO_HONOR.filter(h => h.anio == anioVal && String(h.mes).padStart(2, "0") === mesVal);
   }
 
-  const elSubGalardones = document.getElementById("subtitulo-galardones");
-if (elSubGalardones) elSubGalardones.textContent = `👑 Ranking de Galardones (Jugadores) - ${etiquetaPeriodo}`;
-
-const elSubCivs = document.getElementById("subtitulo-civilizaciones");
-if (elSubCivs) elSubCivs.textContent = `🏛️ Civilizaciones más Destacadas - ${etiquetaPeriodo}`;
+  document.getElementById("subtitulo-galardones").textContent = `👑 Ranking de Galardones (Jugadores) — ${etiquetaPeriodo}`;
+  document.getElementById("subtitulo-civilizaciones").textContent = `🏛️ Civilizaciones más Destacadas — ${etiquetaPeriodo}`;
 
   if (delPeriodo.length === 0) {
-    const elContGalardones = document.getElementById("contenedor-ranking-galardones");
-if (elContGalardones) elContGalardones.innerHTML = `<div class="empty-state" style="font-size:0.78rem;">Sin datos para ${etiquetaPeriodo}</div>`;
-
-const elContCivs = document.getElementById("contenedor-civilizaciones-destacadas");
-if (elContCivs) elContCivs.innerHTML = `<div class="empty-state" style="font-size:0.78rem;">Sin datos para ${etiquetaPeriodo}</div>`;
+    document.getElementById("contenedor-ranking-galardones").innerHTML = `<div class="empty-state" style="font-size:0.78rem;">Sin datos para ${etiquetaPeriodo}</div>`;
+    document.getElementById("contenedor-civilizaciones-destacadas").innerHTML = `<div class="empty-state" style="font-size:0.78rem;">Sin datos para ${etiquetaPeriodo}</div>`;
     return;
   }
 
@@ -704,7 +685,6 @@ async function capturarElementoSinRecorte(elemento, nombreArchivo, colorFondo = 
     return;
   }
 
-  const botonesOcultar = [...elemento.querySelectorAll("button")];
   const contenedoresScroll = [...elemento.querySelectorAll("div")].filter(div => {
     const style = window.getComputedStyle(div);
     return style.overflowX === "auto" || style.overflowX === "scroll" || div.querySelector("table");
@@ -715,14 +695,12 @@ async function capturarElementoSinRecorte(elemento, nombreArchivo, colorFondo = 
   const guardarYExpandir = (el, extraProps = {}) => {
     estadosOriginales.push({
       el,
-      display: el.style.display,
       overflowX: el.style.overflowX,
       overflow: el.style.overflow,
       width: el.style.width,
       minWidth: el.style.minWidth,
       maxWidth: el.style.maxWidth
     });
-    if (extraProps.display !== undefined) el.style.display = extraProps.display;
     if (extraProps.overflowX !== undefined) el.style.overflowX = extraProps.overflowX;
     if (extraProps.overflow !== undefined) el.style.overflow = extraProps.overflow;
     if (extraProps.width !== undefined) el.style.width = extraProps.width;
@@ -731,7 +709,6 @@ async function capturarElementoSinRecorte(elemento, nombreArchivo, colorFondo = 
   };
 
   try {
-    botonesOcultar.forEach(btn => guardarYExpandir(btn, { display: "none" }));
     guardarYExpandir(elemento, { overflowX: "visible", overflow: "visible" });
     contenedoresScroll.forEach(div => {
       guardarYExpandir(div, { overflowX: "visible", overflow: "visible", width: "max-content", maxWidth: "none" });
@@ -763,8 +740,7 @@ async function capturarElementoSinRecorte(elemento, nombreArchivo, colorFondo = 
     enlace.href = canvas.toDataURL("image/png");
     enlace.click();
   } finally {
-    estadosOriginales.forEach(({ el, display, overflowX, overflow, width, minWidth, maxWidth }) => {
-      el.style.display = display;
+    estadosOriginales.forEach(({ el, overflowX, overflow, width, minWidth, maxWidth }) => {
       el.style.overflowX = overflowX;
       el.style.overflow = overflow;
       el.style.width = width;
@@ -780,11 +756,8 @@ function descargarTablaPosiciones() {
 function descargarCuadroHonor() {
   capturarElementoSinRecorte(document.getElementById("seccion-cuadro-honor"), "cuadro-honor.png", "#f8f6f0");
 }
-function descargarRankingGalardones() {
-  capturarElementoSinRecorte(document.getElementById("subpanel-galardones-jugadores"), "ranking-galardones-jugadores.png", "#f8f6f0");
-}
-function descargarCivilizacionesDestacadas() {
-  capturarElementoSinRecorte(document.getElementById("subpanel-civilizaciones-destacadas"), "civilizaciones-destacadas.png", "#f8f6f0");
+function descargarEstadisticasHonor() {
+  capturarElementoSinRecorte(document.getElementById("seccion-ranking-galardones"), "ranking-galardones.png", "#f8f6f0");
 }
 async function descargarGrandPrixRango(inicio, fin) {
   const anio = document.getElementById("filtro-anio").value;
