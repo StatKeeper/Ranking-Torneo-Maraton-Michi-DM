@@ -541,7 +541,15 @@ function calcularGrandPrixAnual(partidas, equivalencias, anio) {
 
   return { meses: mesesDelAnio, rankingGP };
 }
- 
+ function obtenerClaseCeldaGrandPrix(puntosMes) {
+  const pts = Number(puntosMes) || 0;
+  if (pts === 100) return "gp-celda gp-pts-100";
+  if (pts === 85)  return "gp-celda gp-pts-85";
+  if (pts === 75)  return "gp-celda gp-pts-75";
+  if (pts === 65 || pts === 55) return "gp-celda gp-pts-65";
+  if (pts >= 25 && pts <= 45) return "gp-celda gp-pts-45";
+  return "";
+}
 function compararJugadores(nombres, partidas, equivalencias) {
   const statsG = calcularEstadisticasJugadores(partidas, equivalencias);
   return nombres.map(n => statsG[n] || {
