@@ -411,11 +411,39 @@ function calcularTablaClasificacion(partidas, equivalencias, anio, mes, hastaJor
   return { filas, jornadaMostrada: ultimaPartida ? ultimaPartida.jornada : "", ultimaPartida };
 }
 
+const CIERRES_MENSUALES_GP = {
+  2026: {
+    "01": [
+      { nombre: "KFICHO", puntosGP: 100 },
+      { nombre: "Bio Tine", puntosGP: 85 },
+      { nombre: "Juliano", puntosGP: 75 },
+      { nombre: "Euphory", puntosGP: 65 },
+      { nombre: "Blitzkrieg Romm", puntosGP: 55 },
+      { nombre: "Gerard", puntosGP: 45 },
+      { nombre: "Ggindu", puntosGP: 40 },
+      { nombre: "RedMESC", puntosGP: 35 },
+      { nombre: "WaG", puntosGP: 30 },
+      { nombre: "Renjifo", puntosGP: 25 },
+      { nombre: "Elraf", puntosGP: 10 },
+      { nombre: "Ustukhuddus", puntosGP: 10 },
+      { nombre: "Ecbert", puntosGP: 10 },
+      { nombre: "Persie", puntosGP: 10 },
+      { nombre: "Diego leal", puntosGP: 10 },
+      { nombre: "ErikThaBarbaro", puntosGP: 10 }
+    ]
+  }
+};
+
 function calcularGrandPrixAnual(partidas, equivalencias, anio) {
   const partidasPuntuables = partidas.filter(esPartidaPuntuableLiga);
-  const mesesDelAnio = [...new Set(
-    partidasPuntuables.filter(p => p.anio == anio).map(p => String(p.mes).padStart(2, "0"))
-  )].sort();
+  const mesesDePartidas = partidasPuntuables
+    .filter(p => p.anio == anio)
+    .map(p => String(p.mes).padStart(2, "0"));
+
+  const cierresAnio = CIERRES_MENSUALES_GP[anio] || CIERRES_MENSUALES_GP[String(anio)] || {};
+  const mesesDeCierre = Object.keys(cierresAnio).map(m => String(m).padStart(2, "0"));
+
+  const mesesDelAnio = [...new Set([...mesesDePartidas, ...mesesDeCierre])].sort();
 
   if (mesesDelAnio.length === 0) return { meses: [], rankingGP: [] };
 
@@ -423,26 +451,57 @@ function calcularGrandPrixAnual(partidas, equivalencias, anio) {
   let rankingMesAnteriorMap = {};
 
   mesesDelAnio.forEach((m) => {
-    const { filas } = calcularTablaClasificacion(partidasPuntuables, equivalencias, anio, m, null, null);
     const rankingMesActualMap = {};
+    const cierreMes = cierresAnio[m] || cierresAnio[String(Number(m))];
 
-    filas.forEach((f, index) => {
-      const posFinal = index + 1;
-      const nombre = f.nombre;
-      rankingMesActualMap[nombre] = posFinal;
+    if (Array.isArray(cierreMes) && cierreMes.length > 0) {
+      cierreMes.forEach((entrada, index) => {
+        const nombre = resolverNombreOficial(entrada.nombre, equivalencias);
+        const ptsGP = Number(entrada.puntosGP) || 0;
+        rankingMesActualMap[nombre] = index + 1;
 
-      let ptsGP = 0;
-      if (f.partidas >= 1) {
-        ptsGP = PUNTOS_GP_TABLA[posFinal] || 10;
-      }
+        if (!datosJugadores[nombre]) {
+          datosJugadores[nombre] = {
+            nombre,
+            puntosPorMes: {},
+            total: 0,
+            posPrev: null,
+            posAct: null,
+            variacion: 0
+          };
+        }
 
-      if (!datosJugadores[nombre]) {
-        datosJugadores[nombre] = { nombre, puntosPorMes: {}, total: 0, posPrev: null, posAct: null, variacion: 0 };
-      }
+        datosJugadores[nombre].puntosPorMes[m] = (datosJugadores[nombre].puntosPorMes[m] || 0) + ptsGP;
+        datosJugadores[nombre].total += ptsGP;
+      });
+    } else {
+      const { filas } = calcularTablaClasificacion(partidasPuntuables, equivalencias, anio, m, null, null);
 
-      datosJugadores[nombre].puntosPorMes[m] = ptsGP;
-      datosJugadores[nombre].total += ptsGP;
-    });
+      filas.forEach((f, index) => {
+        const posFinal = index + 1;
+        const nombre = f.nombre;
+        rankingMesActualMap[nombre] = posFinal;
+
+        let ptsGP = 0;
+        if (f.partidas >= 1) {
+          ptsGP = PUNTOS_GP_TABLA[posFinal] || 10;
+        }
+
+        if (!datosJugadores[nombre]) {
+          datosJugadores[nombre] = {
+            nombre,
+            puntosPorMes: {},
+            total: 0,
+            posPrev: null,
+            posAct: null,
+            variacion: 0
+          };
+        }
+
+        datosJugadores[nombre].puntosPorMes[m] = ptsGP;
+        datosJugadores[nombre].total += ptsGP;
+      });
+    }
 
     rankingMesAnteriorMap = rankingMesActualMap;
   });
@@ -456,6 +515,9 @@ function calcularGrandPrixAnual(partidas, equivalencias, anio) {
     const posAnt = rankingMesAnteriorMap[item.nombre] || posActual;
     item.variacion = posAnt - posActual;
   });
+
+  return { meses: mesesDelAnio, rankingGP };
+}
 
   return { meses: mesesDelAnio, rankingGP };
 }
