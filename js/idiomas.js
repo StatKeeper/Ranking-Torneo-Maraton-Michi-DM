@@ -93,7 +93,7 @@ function aplicarTraducciones() {
   const hGalardones = document.getElementById("subtitulo-galardones");
 if (hGalardones) hGalardones.textContent = t.ranking_galardones;
 
-  const hCivs = document.querySelector("#contenedor-civilizaciones-destacadas")?.previousElementSibling;
+  const hCivs = document.getElementById("subtitulo-civilizaciones");
   if (hCivs) hCivs.textContent = t.civs_destacadas;
 
   // Traducir botones de descarga de imágenes
