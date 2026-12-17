@@ -572,7 +572,11 @@ function renderizarGrandPrix(listaOverride = null) {
                 <td class="num" style="font-weight:700; color:var(--gold);">${pos}</td>
                 <td class="num">${varStr}</td>
                 <td><a href="jugador.html?nombre=${encodeURIComponent(item.nombre)}">${item.nombre}</a></td>
-                ${meses.map(m => `<td class="num">${item.puntosPorMes[m] || 0}</td>`).join("")}
+               ${meses.map(m => {
+  const ptsMes = item.puntosPorMes[m] || 0;
+  const claseGP = obtenerClaseCeldaGrandPrix(ptsMes);
+  return `<td class="num ${claseGP}">${ptsMes}</td>`;
+}).join("")}
                 <td class="num" style="font-weight:700; color:var(--win);">${item.total}</td>
               </tr>
             `;
