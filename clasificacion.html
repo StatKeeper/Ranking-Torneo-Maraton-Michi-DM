@@ -417,8 +417,11 @@ const elSubCivs = document.getElementById("subtitulo-civilizaciones");
 if (elSubCivs) elSubCivs.textContent = `🏛️ Civilizaciones más Destacadas - ${etiquetaPeriodo}`;
 
   if (delPeriodo.length === 0) {
-    document.getElementById("contenedor-ranking-galardones").innerHTML = `<div class="empty-state" style="font-size:0.78rem;">Sin datos para ${etiquetaPeriodo}</div>`;
-    document.getElementById("contenedor-civilizaciones-destacadas").innerHTML = `<div class="empty-state" style="font-size:0.78rem;">Sin datos para ${etiquetaPeriodo}</div>`;
+    const elContGalardones = document.getElementById("contenedor-ranking-galardones");
+if (elContGalardones) elContGalardones.innerHTML = `<div class="empty-state" style="font-size:0.78rem;">Sin datos para ${etiquetaPeriodo}</div>`;
+
+const elContCivs = document.getElementById("contenedor-civilizaciones-destacadas");
+if (elContCivs) elContCivs.innerHTML = `<div class="empty-state" style="font-size:0.78rem;">Sin datos para ${etiquetaPeriodo}</div>`;
     return;
   }
 
