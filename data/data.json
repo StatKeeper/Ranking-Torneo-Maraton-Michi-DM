@@ -42073,6 +42073,229 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-12-Fecha16-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 16",
+      "numeroPartida": 1,
+      "duracionSeg": 2268,
+      "formato": "2v2",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Elraf",
+          "resultado": "victoria",
+          "civ": "Tártaros",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 810,
+          "edificiosArrasados": 54588,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "GGINDU",
+          "resultado": "victoria",
+          "civ": "Portugueses",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 682,
+          "edificiosArrasados": 53716,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Tártaros",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 1071,
+          "edificiosArrasados": 54796,
+          "bonos": [
+            "R",
+            "M",
+            "O"
+          ]
+        },
+        {
+          "nombre": "[cLm] Gerard",
+          "resultado": "derrota",
+          "civ": "Portugueses",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 400,
+          "edificiosArrasados": 54719,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha16-P2",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 16",
+      "numeroPartida": 2,
+      "duracionSeg": 1591,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "[cLm] Renjifo",
+          "resultado": "derrota",
+          "civ": "Italianos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 154,
+          "edificiosArrasados": 28498,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "derrota",
+          "civ": "Tártaros",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 165,
+          "edificiosArrasados": 41421,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "GGINDU",
+          "resultado": "derrota",
+          "civ": "Persas",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 269,
+          "edificiosArrasados": 37639,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm]diego.leal5",
+          "resultado": "victoria",
+          "civ": "Persas",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 645,
+          "edificiosArrasados": 51446,
+          "bonos": [
+            "E",
+            "M",
+            "O"
+          ]
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "victoria",
+          "civ": "Tártaros",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 183,
+          "edificiosArrasados": 38569,
+          "bonos": []
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "victoria",
+          "civ": "Italianos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 145,
+          "edificiosArrasados": 40101,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha16-P3",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 16",
+      "numeroPartida": 3,
+      "duracionSeg": 5028,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "[cLm] Renjifo",
+          "resultado": "victoria",
+          "civ": "Cumanos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 6119,
+          "edificiosArrasados": 187709,
+          "bonos": [
+            "M",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "victoria",
+          "civ": "Bengalíes",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 4514,
+          "edificiosArrasados": 182039,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "[cLm] Gerard",
+          "resultado": "victoria",
+          "civ": "Dravídicos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 3153,
+          "edificiosArrasados": 146179,
+          "bonos": []
+        },
+        {
+          "nombre": "Gato :3",
+          "resultado": "victoria",
+          "civ": "Hunos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2920,
+          "edificiosArrasados": 109194,
+          "bonos": []
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Cumanos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 4336,
+          "edificiosArrasados": 165801,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "derrota",
+          "civ": "Bengalíes",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 4901,
+          "edificiosArrasados": 196873,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "GGINDU",
+          "resultado": "derrota",
+          "civ": "Dravídicos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 1565,
+          "edificiosArrasados": 74513,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm]diego.leal5",
+          "resultado": "derrota",
+          "civ": "Hunos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 3710,
+          "edificiosArrasados": 124353,
+          "bonos": []
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
@@ -44067,6 +44290,14 @@
       "jornada": "Fecha 15",
       "evaluacion": "imagenes/candidatos_2026-12_fecha15.png",
       "galardon": "imagenes/galardon_2026-12_fecha15.png"
+    },
+    {
+      "id": "2026-12-Fecha16",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 16",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha16.png",
+      "galardon": "imagenes/galardon_2026-12_fecha16.png"
     }
   ],
   "cuadroHonor": [
@@ -45865,6 +46096,14 @@
       "jornada": "Fecha 15",
       "jugador": "[cLm]diego.leal5",
       "civ": "Bulgaros"
+    },
+    {
+      "id": "2026-12-Fecha16",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 16",
+      "jugador": "Elraf",
+      "civ": "Tártaros"
     }
   ]
 }
