@@ -41888,6 +41888,191 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-12-Fecha15-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 15",
+      "numeroPartida": 1,
+      "duracionSeg": 3960,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Búlgaros",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 3327,
+          "edificiosArrasados": 87826,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm] Renjifo",
+          "resultado": "derrota",
+          "civ": "Bengalíes",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 3986,
+          "edificiosArrasados": 98511,
+          "bonos": []
+        },
+        {
+          "nombre": "Ustukhuddus",
+          "resultado": "derrota",
+          "civ": "Incas",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 3543,
+          "edificiosArrasados": 131715,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "derrota",
+          "civ": "Bohemios",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 1519,
+          "edificiosArrasados": 86065,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "[cLm]diego.leal5",
+          "resultado": "victoria",
+          "civ": "Búlgaros",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 1940,
+          "edificiosArrasados": 111363,
+          "bonos": []
+        },
+        {
+          "nombre": "yo",
+          "resultado": "victoria",
+          "civ": "Bengalíes",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 6425,
+          "edificiosArrasados": 192076,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "[cLm] Gerard",
+          "resultado": "victoria",
+          "civ": "Incas",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2385,
+          "edificiosArrasados": 97486,
+          "bonos": []
+        },
+        {
+          "nombre": "kimchi",
+          "resultado": "victoria",
+          "civ": "Bohemios",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 8021,
+          "edificiosArrasados": 171849,
+          "bonos": [
+            "M",
+            "O"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha15-P2",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 15",
+      "numeroPartida": 2,
+      "duracionSeg": 8544,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "GJ Euphory",
+          "resultado": "victoria",
+          "civ": "Lituanos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 10644,
+          "edificiosArrasados": 270306,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm]diego.leal5",
+          "resultado": "victoria",
+          "civ": "Sicilianos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 5719,
+          "edificiosArrasados": 179059,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm] Renjifo",
+          "resultado": "victoria",
+          "civ": "Polacos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 5413,
+          "edificiosArrasados": 212538,
+          "bonos": []
+        },
+        {
+          "nombre": "BioTiNe",
+          "resultado": "victoria",
+          "civ": "Turcos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 10937,
+          "edificiosArrasados": 304535,
+          "bonos": [
+            "E",
+            "O"
+          ]
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Sicilianos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 6945,
+          "edificiosArrasados": 170689,
+          "bonos": []
+        },
+        {
+          "nombre": "Ustukhuddus",
+          "resultado": "derrota",
+          "civ": "Polacos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 2174,
+          "edificiosArrasados": 239492,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "[cLm] Gerard",
+          "resultado": "derrota",
+          "civ": "Turcos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 2893,
+          "edificiosArrasados": 133720,
+          "bonos": []
+        },
+        {
+          "nombre": "yo",
+          "resultado": "derrota",
+          "civ": "Lituanos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 16211,
+          "edificiosArrasados": 390444,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
@@ -43874,6 +44059,14 @@
       "jornada": "Fecha 14",
       "evaluacion": "imagenes/candidatos_2026-12_fecha14.png",
       "galardon": "imagenes/galardon_2026-12_fecha14.png"
+    },
+    {
+      "id": "2026-12-Fecha15",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 15",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha15.png",
+      "galardon": "imagenes/galardon_2026-12_fecha15.png"
     }
   ],
   "cuadroHonor": [
@@ -45664,6 +45857,14 @@
       "jornada": "Fecha 14",
       "jugador": "Dirty_rat",
       "civ": "Sicilianos"
+    },
+    {
+      "id": "2026-12-Fecha15",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 15",
+      "jugador": "[cLm]diego.leal5",
+      "civ": "Bulgaros"
     }
   ]
 }
