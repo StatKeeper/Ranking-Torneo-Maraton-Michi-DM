@@ -42296,6 +42296,190 @@
           "bonos": []
         }
       ]
+    },
+    {
+      "id": "2026-12-Fecha17-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 17",
+      "numeroPartida": 1,
+      "duracionSeg": 3000,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "[cLm] KFICHO",
+          "resultado": "victoria",
+          "civ": "Magiares",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 1344,
+          "edificiosArrasados": 70264,
+          "bonos": []
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "victoria",
+          "civ": "Mongoles",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 3549,
+          "edificiosArrasados": 110556,
+          "bonos": []
+        },
+        {
+          "nombre": "EisenMAGA",
+          "resultado": "victoria",
+          "civ": "Vikingos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 1361,
+          "edificiosArrasados": 94816,
+          "bonos": [
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Knar",
+          "resultado": "victoria",
+          "civ": "Eslavos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 3942,
+          "edificiosArrasados": 138845,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Gato :3",
+          "resultado": "derrota",
+          "civ": "Magiares",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 1228,
+          "edificiosArrasados": 46643,
+          "bonos": []
+        },
+        {
+          "nombre": "ErikThaBarbaro",
+          "resultado": "derrota",
+          "civ": "Mongoles",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 1354,
+          "edificiosArrasados": 53885,
+          "bonos": []
+        },
+        {
+          "nombre": "robincule",
+          "resultado": "derrota",
+          "civ": "Vikingos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 1645,
+          "edificiosArrasados": 69700,
+          "bonos": []
+        },
+        {
+          "nombre": "Monday OO7",
+          "resultado": "derrota",
+          "civ": "Eslavos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2469,
+          "edificiosArrasados": 97684,
+          "bonos": [
+            "R"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha17-P2",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 17",
+      "numeroPartida": 2,
+      "duracionSeg": 5641,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "[cLm] KFICHO",
+          "resultado": "derrota",
+          "civ": "Daneses",
+          "equipo": "Equipo 4",
+          "unidadesAsesinadas": 5768,
+          "edificiosArrasados": 160202,
+          "bonos": []
+        },
+        {
+          "nombre": "robincule",
+          "resultado": "derrota",
+          "civ": "Godos",
+          "equipo": "Equipo 4",
+          "unidadesAsesinadas": 3131,
+          "edificiosArrasados": 170140,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Sarracenos",
+          "equipo": "Equipo 4",
+          "unidadesAsesinadas": 7527,
+          "edificiosArrasados": 200908,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "[cLm] Gerard",
+          "resultado": "derrota",
+          "civ": "Jemeres",
+          "equipo": "Equipo 4",
+          "unidadesAsesinadas": 3216,
+          "edificiosArrasados": 131798,
+          "bonos": []
+        },
+        {
+          "nombre": "ErikThaBarbaro",
+          "resultado": "victoria",
+          "civ": "Sarracenos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 4749,
+          "edificiosArrasados": 135441,
+          "bonos": []
+        },
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "victoria",
+          "civ": "Godos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2468,
+          "edificiosArrasados": 135925,
+          "bonos": []
+        },
+        {
+          "nombre": "Gato :3",
+          "resultado": "victoria",
+          "civ": "Jemeres",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 3208,
+          "edificiosArrasados": 133659,
+          "bonos": []
+        },
+        {
+          "nombre": "Knar",
+          "resultado": "victoria",
+          "civ": "Daneses",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 10183,
+          "edificiosArrasados": 268275,
+          "bonos": [
+            "E",
+            "M",
+            "O"
+          ]
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
@@ -44298,6 +44482,14 @@
       "jornada": "Fecha 16",
       "evaluacion": "imagenes/candidatos_2026-12_fecha16.png",
       "galardon": "imagenes/galardon_2026-12_fecha16.png"
+    },
+    {
+      "id": "2026-12-Fecha17",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 17",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha17.png",
+      "galardon": "imagenes/galardon_2026-12_fecha17.png"
     }
   ],
   "cuadroHonor": [
@@ -46104,6 +46296,14 @@
       "jornada": "Fecha 16",
       "jugador": "Elraf",
       "civ": "Tártaros"
+    },
+    {
+      "id": "2026-12-Fecha17",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 17",
+      "jugador": "Knar",
+      "civ": "Eslavos"
     }
   ]
 }
