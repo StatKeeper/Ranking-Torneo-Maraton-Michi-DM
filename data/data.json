@@ -42480,6 +42480,174 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-12-Fecha18-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 18",
+      "numeroPartida": 1,
+      "duracionSeg": 8936,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "GJ Euphory",
+          "resultado": "victoria",
+          "civ": "Yurchen",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 10582,
+          "edificiosArrasados": 287191,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "victoria",
+          "civ": "Godos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 8483,
+          "edificiosArrasados": 235557,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "[cLm]diego.leal5",
+          "resultado": "victoria",
+          "civ": "Malayos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 5061,
+          "edificiosArrasados": 148905,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "ErikThaBarbaro",
+          "resultado": "derrota",
+          "civ": "Godos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 4494,
+          "edificiosArrasados": 130074,
+          "bonos": []
+        },
+        {
+          "nombre": "BioTiNe",
+          "resultado": "derrota",
+          "civ": "Malayos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 14487,
+          "edificiosArrasados": 360595,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Koffeskin",
+          "resultado": "derrota",
+          "civ": "Yurchen",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 7210,
+          "edificiosArrasados": 184542,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha18-P2",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 18",
+      "numeroPartida": 2,
+      "duracionSeg": 7480,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "[cLm] KFICHO",
+          "resultado": "victoria",
+          "civ": "Teutones",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 9322,
+          "edificiosArrasados": 272447,
+          "bonos": []
+        },
+        {
+          "nombre": "GJ Euphory",
+          "resultado": "victoria",
+          "civ": "Etíopes",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 9296,
+          "edificiosArrasados": 266786,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "Astro23",
+          "resultado": "victoria",
+          "civ": "Portugueses",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 6093,
+          "edificiosArrasados": 193490,
+          "bonos": []
+        },
+        {
+          "nombre": "Knar",
+          "resultado": "victoria",
+          "civ": "Wu",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 5717,
+          "edificiosArrasados": 175712,
+          "bonos": []
+        },
+        {
+          "nombre": "BioTiNe",
+          "resultado": "derrota",
+          "civ": "Portugueses",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 5990,
+          "edificiosArrasados": 234504,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Teutones",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 11636,
+          "edificiosArrasados": 324012,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "derrota",
+          "civ": "Etíopes",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 8680,
+          "edificiosArrasados": 233182,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm]diego.leal5",
+          "resultado": "derrota",
+          "civ": "Wu",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 1331,
+          "edificiosArrasados": 138448,
+          "bonos": [
+            "S"
+          ]
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
@@ -44490,6 +44658,14 @@
       "jornada": "Fecha 17",
       "evaluacion": "imagenes/candidatos_2026-12_fecha17.png",
       "galardon": "imagenes/galardon_2026-12_fecha17.png"
+    },
+    {
+      "id": "2026-12-Fecha18",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 18",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha18.png",
+      "galardon": "imagenes/galardon_2026-12_fecha18.png"
     }
   ],
   "cuadroHonor": [
@@ -46304,6 +46480,14 @@
       "jornada": "Fecha 17",
       "jugador": "Knar",
       "civ": "Eslavos"
+    },
+    {
+      "id": "2026-12-Fecha18",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 18",
+      "jugador": "GJ Euphory",
+      "civ": "Yurchen"
     }
   ]
 }
