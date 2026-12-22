@@ -728,10 +728,10 @@ const CONFIG_TIERS_IMC = {
   umbralSPlusPartidas: 10,
   umbralSPlusRivales: 5,
   umbralesTier: [
-    { tier: "S+ Leitis", minImc: 1240, minPartidas: 10, minRivales: 5 },
-    { tier: "S Boyardo", minImc: 1170, minPartidas: 6, minRivales: 3 },
-    { tier: "A+ Paladin", minImc: 1105, minPartidas: 4, minRivales: 2 },
-    { tier: "A Centurión", minImc: 1045, minPartidas: 2, minRivales: 1 },
+    { tier: "S+ Leitis", minImc: 1210, minPartidas: 10, minRivales: 5 },
+    { tier: "S Boyardo", minImc: 1185, minPartidas: 6, minRivales: 3 },
+    { tier: "A+ Paladín", minImc: 1155, minPartidas: 4, minRivales: 2 },
+    { tier: "A Centurión", minImc: 1110, minPartidas: 2, minRivales: 1 },
     { tier: "B+ Campeón", minImc: -Infinity, minPartidas: 0, minRivales: 0 }
   ]
 };
