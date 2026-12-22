@@ -450,7 +450,7 @@ function renderizarCuadroTiers() {
         <div class="tier-lista-vertical">
           ${lista.map(j => `
             <div class="tier-fila-item">
-              <span><strong>${j.nombre}</strong> <small style="color:var(--text-dim);">(${j.elo} ELO · ${j.partidas} PJ)</small></span>
+             <span><strong>${j.nombre}</strong> <small style="color:var(--text-dim);">(${j.partidas} PJ)</small></span>
               ${j.esManual ? `<span class="badge-manual" title="${j.notaManual || "Ajuste manual"}">Manual</span>` : ""}
             </div>
           `).join("")}
