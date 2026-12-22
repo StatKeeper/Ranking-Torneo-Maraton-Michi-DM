@@ -42663,9 +42663,9 @@
       "tierManual": "B+ Campeón"
     },
     "[cLm] Gerard": {
+      "categoria": 1,
       "pais": "PE",
-      "civFavorita": "Teuton",
-      "tierManual": "B+ Campeón"
+      "civFavorita": "Teuton"
     },
     "[cLm] KFICHO": {
       "pais": "PE",
@@ -42683,9 +42683,9 @@
       "tierManual": "B+ Campeón"
     },
     "[cLm] Renjifo": {
+      "categoria": 1,
       "pais": "BO",
-      "civFavorita": "Teuton",
-      "tierManual": "A+ Paladín"
+      "civFavorita": "Teuton"
     },
     "[cLm]diego.leal5": {
       "pais": "MX",
@@ -42755,9 +42755,9 @@
       "tierManual": "B+ Campeón"
     },
     "BioTiNe": {
+      "categoria": 1,
       "pais": "MX",
-      "civFavorita": "",
-      "tierManual": "S Boyardo"
+      "civFavorita": ""
     },
     "BlackHorse": {
       "categoria": 3,
@@ -42888,9 +42888,9 @@
       "tierManual": "B+ Campeón"
     },
     "GGINDU": {
+      "categoria": 1,
       "pais": "AR",
-      "civFavorita": "",
-      "tierManual": "B+ Campeón"
+      "civFavorita": ""
     },
     "GJ Euphory": {
       "pais": "PE",
@@ -43042,9 +43042,9 @@
       "tierManual": "B+ Campeón"
     },
     "P@K()": {
+      "categoria": 1,
       "pais": "MX",
-      "civFavorita": "",
-      "tierManual": "S Boyardo"
+      "civFavorita": ""
     },
     "Papita Huayro": {
       "pais": "PE",
