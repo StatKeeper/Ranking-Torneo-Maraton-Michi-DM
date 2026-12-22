@@ -524,7 +524,74 @@ function actualizarH2H() {
     </div>
   `;
 }
+function renderizarTop30() {
+  const cont = document.getElementById("top30-contenedor");
+  if (!cont) return;
 
+  const lista = Array.isArray(RESULTADO_ELO_REF?.ranking)
+    ? [...RESULTADO_ELO_REF.ranking]
+    : [];
+
+  if (!lista.length) {
+    cont.innerHTML = `<p class="hint">Sin datos de ranking disponibles.</p>`;
+    return;
+  }
+
+  lista.sort((a, b) => {
+    const eloA = Number(a.elo ?? 1200);
+    const eloB = Number(b.elo ?? 1200);
+    if (eloB !== eloA) return eloB - eloA;
+    const pjA = Number(a.partidasJugadas ?? a.pj ?? 0);
+    const pjB = Number(b.partidasJugadas ?? b.pj ?? 0);
+    if (pjB !== pjA) return pjB - pjA;
+    return String(a.nombre || "").localeCompare(String(b.nombre || ""), "es");
+  });
+
+  const top30 = lista.slice(0, 30);
+
+  const colorFranja = (pos) => {
+    if (pos <= 5) return "#16a34a";   // verde: 1-5
+    if (pos <= 10) return "#ca8a04";  // amarillo: 6-10
+    if (pos <= 15) return "#ea580c";  // naranja: 11-15
+    return "#6b7280";                 // gris: 16-30
+  };
+
+  const filas = top30.map((j, idx) => {
+    const pos = idx + 1;
+    const nombre = j.nombre || "Jugador";
+    const tier = j.tierFinal || j.tier || "B+ Campeón";
+    const elo = Number(j.elo ?? 1200).toFixed(1);
+    const pj = Number(j.partidasJugadas ?? j.pj ?? 0);
+    const dot = `<span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:${colorFranja(pos)};margin-right:6px;"></span>`;
+
+    return `
+      <tr>
+        <td style="padding:6px 8px;white-space:nowrap;">${dot}<strong>#${pos}</strong></td>
+        <td style="padding:6px 8px;">${nombre}</td>
+        <td style="padding:6px 8px;white-space:nowrap;">${tier}</td>
+        <td style="padding:6px 8px;text-align:right;white-space:nowrap;"><strong>${elo}</strong></td>
+        <td style="padding:6px 8px;text-align:right;white-space:nowrap;">${pj} PJ</td>
+      </tr>
+    `;
+  }).join("");
+
+  cont.innerHTML = `
+    <div style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:0.92rem;">
+        <thead>
+          <tr style="border-bottom:1px solid rgba(0,0,0,0.15);text-align:left;">
+            <th style="padding:6px 8px;">Pos</th>
+            <th style="padding:6px 8px;">Jugador</th>
+            <th style="padding:6px 8px;">Tier</th>
+            <th style="padding:6px 8px;text-align:right;">ELO</th>
+            <th style="padding:6px 8px;text-align:right;">PJ</th>
+          </tr>
+        </thead>
+        <tbody>${filas}</tbody>
+      </table>
+    </div>
+  `;
+}
 function cambiarSeleccionJugador(checkbox) {
   if (checkbox.checked) jugadoresSeleccionadosSet.add(checkbox.value);
   else jugadoresSeleccionadosSet.delete(checkbox.value);
