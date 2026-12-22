@@ -580,7 +580,10 @@ const pjPorJugador = new Map();
     const nombre = j.nombre || "Jugador";
     const tier = j.tierFinal || j.tier || "B+ Campeón";
     const elo = Number(j.elo ?? 1200).toFixed(1);
-    const pj = Number(j.partidasJugadas ?? j.pj ?? 0);
+    const pjCalculado = pjPorJugador.get(nombre);
+    const pj = pjCalculado !== undefined
+      ? pjCalculado
+      : Number(j.partidasJugadas ?? j.pj ?? j.partidas ?? 0);
     const dot = `<span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:${colorFranja(pos)};margin-right:6px;"></span>`;
 
     return `
