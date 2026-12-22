@@ -536,7 +536,44 @@ function renderizarTop30() {
     cont.innerHTML = `<p class="hint">Sin datos de ranking disponibles.</p>`;
     return;
   }
+const miembrosComunidad = new Set();
+  const fuentesComunidad = [
+    DATOS_GLOBALES?.miembrosComunidad,
+    DATOS_GLOBALES?.miembros_comunidad,
+    DATOS_GLOBALES?.categorias?.comunidad,
+    DATOS_GLOBALES?.categorias?.miembrosComunidad,
+    DATOS_GLOBALES?.jugadoresComunidad
+  ];
 
+  fuentesComunidad.forEach((fuente) => {
+    if (!Array.isArray(fuente)) return;
+    fuente.forEach((item) => {
+      const raw = typeof item === "string"
+        ? item
+        : (item?.nombre || item?.jugador || item?.oficial || "");
+      const oficial = typeof resolverNombreOficial === "function"
+        ? resolverNombreOficial(raw, EQUIVALENCIAS_REF)
+        : raw;
+      if (oficial) miembrosComunidad.add(oficial);
+    });
+  });
+
+  const esMiembroComunidad = (j) => {
+    const oficial = typeof resolverNombreOficial === "function"
+      ? resolverNombreOficial(j?.nombre || "", EQUIVALENCIAS_REF)
+      : (j?.nombre || "");
+    if (miembrosComunidad.size > 0) {
+      return miembrosComunidad.has(oficial) || miembrosComunidad.has(j?.nombre);
+    }
+    const cat = String(j?.categoria || j?.grupo || j?.tipo || "").toLowerCase();
+    return cat.includes("comunidad");
+  };
+
+  const listaFiltrada = lista.filter(esMiembroComunidad);
+  if (!listaFiltrada.length) {
+    cont.innerHTML = `<p class="hint">Sin miembros de la comunidad en el ranking.</p>`;
+    return;
+  }
   lista.sort((a, b) => {
     const eloA = Number(a.elo ?? 1200);
     const eloB = Number(b.elo ?? 1200);
