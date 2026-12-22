@@ -714,111 +714,188 @@ function obtenerTierPorElo(elo, partidasJugadas = 0) {
   return CONFIG_TIERS_ELO.tierBase;
 }
 
-function calcularEloYTiers(partidas, equivalencias = [], ajustesManuales = {}, config = CONFIG_TIERS_ELO) {
-  const eloMap = {};
+const CONFIG_TIERS_IMC = {
+  baseImc: 1000,
+  tierBase: "B+ Campeón",
+  priorSuavizado: 0.5,
+  pesoPrior: 3,
+  pesoVolumen: 120,
+  factorVolumen: 6,
+  pesoDiversidad: 25,
+  topeDiversidad: 8,
+  pesoInactividad: 0.35,
+  topeInactividad: 60,
+  umbralSPlusPartidas: 10,
+  umbralSPlusRivales: 5,
+  umbralesTier: [
+    { tier: "S+ Leitis", minImc: 1240, minPartidas: 10, minRivales: 5 },
+    { tier: "S Boyardo", minImc: 1170, minPartidas: 6, minRivales: 3 },
+    { tier: "A+ Paladin", minImc: 1105, minPartidas: 4, minRivales: 2 },
+    { tier: "A Centurión", minImc: 1045, minPartidas: 2, minRivales: 1 },
+    { tier: "B+ Campeón", minImc: -Infinity, minPartidas: 0, minRivales: 0 }
+  ]
+};
+
+function parsearFechaPartidaMs(partida) {
+  if (!partida) return 0;
+  const raw = partida.fecha || partida.fechaHora || partida.timestamp || "";
+  const parsed = Date.parse(raw);
+  if (!Number.isNaN(parsed)) return parsed;
+  const anio = Number(partida.anio) || 0;
+  const mes = Math.max(0, (Number(partida.mes) || 1) - 1);
+  const dia = Number(partida.dia) || 1;
+  return Date.UTC(anio, mes, dia);
+}
+
+function obtenerTierPorImc(imc, partidas = 0, rivalesUnicos = 0) {
+  const valor = Number(imc) || 0;
+  const totalPartidas = Number(partidas) || 0;
+  const totalRivales = Number(rivalesUnicos) || 0;
+
+  for (const regla of CONFIG_TIERS_IMC.umbralesTier) {
+    if (
+      valor >= regla.minImc &&
+      totalPartidas >= regla.minPartidas &&
+      totalRivales >= regla.minRivales
+    ) {
+      return regla.tier;
+    }
+  }
+  return CONFIG_TIERS_IMC.tierBase;
+}
+
+function obtenerTierPorElo(valor, partidas = 0, rivalesUnicos = 0) {
+  return obtenerTierPorImc(valor, partidas, rivalesUnicos);
+}
+
+function calcularEloYTiers(partidas, equivalencias = [], ajustesManuales = {}, config = CONFIG_TIERS_IMC) {
+  const cfg = { ...CONFIG_TIERS_IMC, ...(config || {}) };
+  const statsMap = {};
+  const ultimaFechaGlobalMs = (partidas || []).reduce((maxMs, p) => {
+    const ms = parsearFechaPartidaMs(p);
+    return ms > maxMs ? ms : maxMs;
+  }, 0);
+
   const partidasValidas = (partidas || [])
     .filter(esPartidaValidaParaTiers)
     .sort((a, b) => claveOrden(a) - claveOrden(b));
 
   const asegurarJugador = (nombre) => {
-    if (!eloMap[nombre]) {
+    if (!statsMap[nombre]) {
       const ajusteBase = Number(ajustesManuales?.[nombre]?.ajusteElo) || 0;
-      const eloInicialJugador = config.eloInicial + ajusteBase;
-      eloMap[nombre] = {
+      const baseInicial = cfg.baseImc + ajusteBase;
+      statsMap[nombre] = {
         nombre,
-        elo: eloInicialJugador,
-        eloPico: eloInicialJugador,
+        imc: baseInicial,
+        elo: baseInicial,
+        eloPico: baseInicial,
         partidas: 0,
         partidas1v1: 0,
         victorias: 0,
         derrotas: 0,
-        tier: config.tierBase
+        rivalesSet: new Set(),
+        rivalesUnicos: 0,
+        ultimaPartidaMs: 0,
+        tier: cfg.tierBase
       };
     }
-    return eloMap[nombre];
+    return statsMap[nombre];
   };
 
-  partidasValidas.forEach(p => {
+  partidasValidas.forEach((p) => {
     const esDuelo1v1 = esPartida1v1(p);
     const jugadores = (p.jugadores || [])
-      .map(j => ({
+      .map((j) => ({
         nombre: resolverNombreOficial(j.nombre, equivalencias),
         equipo: String(j.equipo ?? "sin_equipo"),
         gano: j.resultado === "victoria"
       }))
-      .filter(j => j.nombre);
+      .filter((j) => j.nombre);
 
     if (jugadores.length < 2) return;
 
-    const equipos = {};
-    jugadores.forEach(j => {
-      asegurarJugador(j.nombre);
-      if (!equipos[j.equipo]) equipos[j.equipo] = [];
-      equipos[j.equipo].push(j);
-    });
+    const fechaMs = parsearFechaPartidaMs(p);
 
-    const idsEquipos = Object.keys(equipos);
-    if (idsEquipos.length < 2) return;
-
-    const promedioEquipo = (eqId) => {
-      const miembros = equipos[eqId];
-      const suma = miembros.reduce((acc, m) => acc + eloMap[m.nombre].elo, 0);
-      return suma / miembros.length;
-    };
-
-    const deltas = {};
-    jugadores.forEach(j => { deltas[j.nombre] = 0; });
-
-    idsEquipos.forEach(eqA => {
-      const miembrosA = equipos[eqA];
-      const eloA = promedioEquipo(eqA);
-      const ganoA = miembrosA.some(m => m.gano);
-
-      idsEquipos.forEach(eqB => {
-        if (eqA === eqB) return;
-        const miembrosB = equipos[eqB];
-        const eloB = promedioEquipo(eqB);
-        const ganoB = miembrosB.some(m => m.gano);
-
-        if (ganoA === ganoB) return;
-
-        const esperadoA = 1 / (1 + Math.pow(10, (eloB - eloA) / 400));
-        const resultadoRealA = ganoA ? 1 : 0;
-        const kActual = esDuelo1v1 ? config.kFactor1v1 : config.kFactor;
-        const cambio = (kActual / Math.max(1, idsEquipos.length - 1)) * (resultadoRealA - esperadoA);
-
-        miembrosA.forEach(m => {
-          deltas[m.nombre] += cambio;
-        });
-      });
-    });
-
-    jugadores.forEach(j => {
-      const st = eloMap[j.nombre];
-      st.elo = Math.round((st.elo + deltas[j.nombre]) * 10) / 10;
+    jugadores.forEach((j) => {
+      const st = asegurarJugador(j.nombre);
       st.partidas += 1;
       if (esDuelo1v1) st.partidas1v1 += 1;
       if (j.gano) st.victorias += 1;
       else st.derrotas += 1;
-      if (st.elo > st.eloPico) st.eloPico = st.elo;
+      if (fechaMs > st.ultimaPartidaMs) st.ultimaPartidaMs = fechaMs;
+
+      jugadores.forEach((otro) => {
+        if (otro.nombre !== j.nombre && otro.equipo !== j.equipo) {
+          st.rivalesSet.add(otro.nombre);
+        }
+      });
     });
   });
 
-  const rankingBase = Object.values(eloMap).map(st => {
+  const rankingBase = Object.values(statsMap).map((st) => {
+    const rivalesUnicos = st.rivalesSet.size;
     const winrate = st.partidas > 0 ? Math.round((st.victorias / st.partidas) * 100) : 0;
+
+    // Winrate suavizado bayesiano (minimiza inflación con pocas partidas)
+    const winrateBayes =
+      (st.victorias + cfg.priorSuavizado * cfg.pesoPrior) /
+      (st.partidas + cfg.pesoPrior);
+
+    // Volumen con rendimiento decreciente
+    const bonoVolumen =
+      cfg.pesoVolumen * (1 - Math.exp(-st.partidas / cfg.factorVolumen));
+
+    // Diversidad de rivales únicos
+    const ratioDiversidad = Math.min(1, rivalesUnicos / cfg.topeDiversidad);
+    const bonoDiversidad = cfg.pesoDiversidad * ratioDiversidad;
+
+    // Penalización suave por inactividad respecto a la última fecha registrada
+    let penalizacionInactividad = 0;
+    if (ultimaFechaGlobalMs > 0 && st.ultimaPartidaMs > 0) {
+      const diasInactivo = Math.max(
+        0,
+        (ultimaFechaGlobalMs - st.ultimaPartidaMs) / (1000 * 60 * 60 * 24)
+      );
+      penalizacionInactividad = Math.min(
+        cfg.topeInactividad,
+        diasInactivo * cfg.pesoInactividad
+      );
+    }
+
+    const ajusteManual = Number(ajustesManuales?.[st.nombre]?.ajusteElo) || 0;
+    const imcCalculado = Math.round(
+      (cfg.baseImc +
+        ajusteManual +
+        (winrateBayes - 0.5) * 400 +
+        bonoVolumen +
+        bonoDiversidad -
+        penalizacionInactividad) *
+        10
+    ) / 10;
+
+    st.imc = imcCalculado;
+    st.elo = imcCalculado;
+    st.eloPico = Math.max(st.eloPico, imcCalculado);
+    st.rivalesUnicos = rivalesUnicos;
+
+    const { rivalesSet, ...limpio } = st;
     return {
-      ...st,
+      ...limpio,
       winrate,
-      tier: obtenerTierPorElo(st.elo, st.partidas)
+      tier: obtenerTierPorImc(imcCalculado, st.partidas, rivalesUnicos)
     };
   });
 
+  const mapaElo = {};
+  rankingBase.forEach((jug) => {
+    mapaElo[jug.nombre] = jug;
+  });
+
   return aplicarAjustesManualesTiers(
-    { ranking: rankingBase, porTier: {}, mapaElo: eloMap },
+    { ranking: rankingBase, porTier: {}, mapaElo },
     ajustesManuales
   );
 }
-
 function aplicarAjustesManualesTiers(resultadoElo, ajustesManuales = {}) {
   const rankingAjustado = (resultadoElo.ranking || []).map(jug => {
     const cfg = ajustesManuales?.[jug.nombre] || {};
