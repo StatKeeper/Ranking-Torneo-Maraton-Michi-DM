@@ -467,7 +467,34 @@ function poblarSelectoresH2H() {
   selB.innerHTML = opciones;
   if (jugadoresDisponibles.length > 1) selB.selectedIndex = 1;
 }
+function filtrarSelectorH2H(lado) {
+  const esA = lado === "a";
+  const input = document.getElementById(esA ? "h2h-buscar-a" : "h2h-buscar-b");
+  const select = document.getElementById(esA ? "h2h-jugador-a" : "h2h-jugador-b");
+  if (!input || !select) return;
 
+  const filtro = input.value.trim().toLowerCase();
+  const prevValor = select.value;
+  const candidatos = filtro
+    ? jugadoresDisponibles.filter(n => n.toLowerCase().includes(filtro))
+    : jugadoresDisponibles;
+
+  if (!candidatos.length) {
+    select.innerHTML = `<option value="">Sin coincidencias</option>`;
+    return;
+  }
+
+  select.innerHTML = candidatos
+    .map(n => `<option value="${n}">${n}</option>`)
+    .join("");
+
+  if (candidatos.includes(prevValor)) {
+    select.value = prevValor;
+  } else {
+    select.selectedIndex = 0;
+  }
+  actualizarH2H();
+}
 function actualizarH2H() {
   const selA = document.getElementById("h2h-jugador-a");
   const selB = document.getElementById("h2h-jugador-b");
