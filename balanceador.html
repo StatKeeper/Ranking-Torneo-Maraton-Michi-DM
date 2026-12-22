@@ -548,7 +548,26 @@ function renderizarTop30() {
   });
 
   const top30 = lista.slice(0, 30);
+const pjPorJugador = new Map();
+  const partidas = Array.isArray(DATOS_GLOBALES?.partidas)
+    ? DATOS_GLOBALES.partidas
+    : [];
 
+  const sumarParticipantes = (grupo) => {
+    if (!Array.isArray(grupo)) return;
+    grupo.forEach((raw) => {
+      const oficial = typeof resolverNombreOficial === "function"
+        ? resolverNombreOficial(raw, EQUIVALENCIAS_REF)
+        : raw;
+      if (!oficial) return;
+      pjPorJugador.set(oficial, (pjPorJugador.get(oficial) || 0) + 1);
+    });
+  };
+
+  partidas.forEach((p) => {
+    sumarParticipantes(p?.equipo1 || p?.ganadores || p?.jugadoresA);
+    sumarParticipantes(p?.equipo2 || p?.perdedores || p?.jugadoresB);
+  });
   const colorFranja = (pos) => {
     if (pos <= 5) return "#16a34a";   // verde: 1-5
     if (pos <= 10) return "#ca8a04";  // amarillo: 6-10
