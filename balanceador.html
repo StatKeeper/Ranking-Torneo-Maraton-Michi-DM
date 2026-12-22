@@ -295,8 +295,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <h3 style="color:var(--gold); font-size:0.95rem; margin-bottom:4px;">🤝 Cara a Cara (Equipos + 1v1)</h3>
     <p class="hint" style="margin-bottom:12px;">Compara el historial directo entre dos jugadores (con desglose de duelos 1v1).</p>
     <div class="h2h-controles">
-      <select id="h2h-jugador-a" class="search-box" style="margin-bottom:0;" onchange="actualizarH2H()"></select>
-      <select id="h2h-jugador-b" class="search-box" style="margin-bottom:0;" onchange="actualizarH2H()"></select>
+      <div>
+        <input type="text" id="h2h-buscar-a" class="search-box" style="margin-bottom:6px;" placeholder="Filtrar Jugador A (ej. Bio, Renjifo)..." oninput="filtrarSelectorH2H('a')">
+        <select id="h2h-jugador-a" class="search-box" style="margin-bottom:0;" onchange="actualizarH2H()"></select>
+      </div>
+      <div>
+        <input type="text" id="h2h-buscar-b" class="search-box" style="margin-bottom:6px;" placeholder="Filtrar Jugador B (ej. Knar, Euphory)..." oninput="filtrarSelectorH2H('b')">
+        <select id="h2h-jugador-b" class="search-box" style="margin-bottom:0;" onchange="actualizarH2H()"></select>
+      </div>
     </div>
     <div id="h2h-resultado" class="h2h-resumen">Cargando comparador...</div>
   </div>
