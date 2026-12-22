@@ -426,7 +426,7 @@ function renderizarListaJugadores(nombres) {
     return `
       <label class="jugador-checkbox">
         <input type="checkbox" value="${nombre}" ${estaCheck} onchange="cambiarSeleccionJugador(this)">
-        <span>${nombre} <span style="font-size:0.72rem; color:var(--text-dim);">(${info.tier} · ${info.elo})</span></span>
+       <span>${nombre} <span style="font-size:0.72rem; color:var(--text-dim);">(${info.tier})</span></span>
       </label>
     `;
   }).join("");
