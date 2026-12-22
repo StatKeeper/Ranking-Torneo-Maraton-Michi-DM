@@ -23,7 +23,8 @@ async function cargarDatos() {
     partidas: [],
     jugadoresInfo: [],
     jornadasImagenes: [],
-    cuadroHonor: []
+    cuadroHonor: [],
+    ajustesManualesTiers: {}
   };
 
   try {
@@ -35,7 +36,11 @@ async function cargarDatos() {
       try {
         localStorage.setItem(CLAVE_RESPALDO, JSON.stringify(data));
       } catch (_) {}
-      return data;
+      return {
+        ...vacio,
+        ...data,
+        ajustesManualesTiers: data.ajustesManualesTiers || {}
+      };
     }
     throw new Error("Estructura de data.json incompleta");
   } catch (e) {
@@ -43,7 +48,12 @@ async function cargarDatos() {
     try {
       const respaldo = localStorage.getItem(CLAVE_RESPALDO);
       if (respaldo) {
-        return JSON.parse(respaldo);
+        const parsed = JSON.parse(respaldo);
+        return {
+          ...vacio,
+          ...parsed,
+          ajustesManualesTiers: parsed.ajustesManualesTiers || {}
+        };
       }
     } catch (_) {}
     return vacio;
@@ -68,7 +78,6 @@ function resolverCivOficial(civ, civEquivalencias = []) {
   if (match) return match.oficial;
 
   // 2. Si no está en el panel de administración, aplicar formato estándar automático:
-  // Aquí aseguramos que la primera letra siempre sea mayúscula:
   return civTrim.charAt(0).toUpperCase() + civTrim.slice(1);
 }
 
@@ -541,7 +550,8 @@ function calcularGrandPrixAnual(partidas, equivalencias, anio) {
 
   return { meses: mesesDelAnio, rankingGP };
 }
- function obtenerClaseCeldaGrandPrix(puntosMes) {
+
+function obtenerClaseCeldaGrandPrix(puntosMes) {
   const pts = Number(puntosMes) || 0;
   if (pts === 100) return "gp-celda gp-pts-100";
   if (pts === 85)  return "gp-celda gp-pts-85";
@@ -550,6 +560,7 @@ function calcularGrandPrixAnual(partidas, equivalencias, anio) {
   if (pts >= 25 && pts <= 45) return "gp-celda gp-pts-45";
   return "";
 }
+
 function compararJugadores(nombres, partidas, equivalencias) {
   const statsG = calcularEstadisticasJugadores(partidas, equivalencias);
   return nombres.map(n => statsG[n] || {
@@ -665,4 +676,253 @@ function descargarElementoComoImagen(elemento, nombreArchivo = "captura.png", co
 
 function claveHonor(anio, mes, jornada) {
   return `${anio}-${String(mes).padStart(2, "0")}-${(jornada || "").replace(/\s+/g, "").toLowerCase()}`;
+}
+
+/* ---------- Opción 3: ELO por equipos + 1v1 en Tiers, Overrides y Cara a Cara ---------- */
+
+const CONFIG_TIERS_ELO = {
+  eloInicial: 1200,
+  kFactor: 24,      // Peso para partidas de equipos (Liga, 2v2, 3v3, 4v4)
+  kFactor1v1: 32,   // Peso mayor para duelos directos 1v1 (solo Tiers y H2H)
+  umbrales: [
+    { tier: "S+ Leitis",   minElo: 1600, minPartidas: 10 },
+    { tier: "S Boyardo",   minElo: 1480, minPartidas: 6 },
+    { tier: "A+ Paladín",  minElo: 1360, minPartidas: 4 },
+    { tier: "A Centurión", minElo: 1250, minPartidas: 1 }
+  ],
+  tierBase: "B+ Campeón"
+};
+
+function esPartida1v1(partida) {
+  if (!partida) return false;
+  const formato = String(
+    partida.formato || partida.modalidad || partida.tipo || partida.categoria || ""
+  ).toLowerCase().trim();
+  return formato === "1v1" || formato === "uno vs uno" || formato.includes("1v1");
+}
+
+function esPartidaValidaParaTiers(partida) {
+  return Boolean(partida && Array.isArray(partida.jugadores) && partida.jugadores.length >= 2);
+}
+
+function obtenerTierPorElo(elo, partidasJugadas = 0) {
+  for (const regla of CONFIG_TIERS_ELO.umbrales) {
+    if (elo >= regla.minElo && partidasJugadas >= regla.minPartidas) {
+      return regla.tier;
+    }
+  }
+  return CONFIG_TIERS_ELO.tierBase;
+}
+
+function calcularEloYTiers(partidas, equivalencias = [], ajustesManuales = {}, config = CONFIG_TIERS_ELO) {
+  const eloMap = {};
+  const partidasValidas = (partidas || [])
+    .filter(esPartidaValidaParaTiers)
+    .sort((a, b) => claveOrden(a) - claveOrden(b));
+
+  const asegurarJugador = (nombre) => {
+    if (!eloMap[nombre]) {
+      const ajusteBase = Number(ajustesManuales?.[nombre]?.ajusteElo) || 0;
+      const eloInicialJugador = config.eloInicial + ajusteBase;
+      eloMap[nombre] = {
+        nombre,
+        elo: eloInicialJugador,
+        eloPico: eloInicialJugador,
+        partidas: 0,
+        partidas1v1: 0,
+        victorias: 0,
+        derrotas: 0,
+        tier: config.tierBase
+      };
+    }
+    return eloMap[nombre];
+  };
+
+  partidasValidas.forEach(p => {
+    const esDuelo1v1 = esPartida1v1(p);
+    const jugadores = (p.jugadores || [])
+      .map(j => ({
+        nombre: resolverNombreOficial(j.nombre, equivalencias),
+        equipo: String(j.equipo ?? "sin_equipo"),
+        gano: j.resultado === "victoria"
+      }))
+      .filter(j => j.nombre);
+
+    if (jugadores.length < 2) return;
+
+    const equipos = {};
+    jugadores.forEach(j => {
+      asegurarJugador(j.nombre);
+      if (!equipos[j.equipo]) equipos[j.equipo] = [];
+      equipos[j.equipo].push(j);
+    });
+
+    const idsEquipos = Object.keys(equipos);
+    if (idsEquipos.length < 2) return;
+
+    const promedioEquipo = (eqId) => {
+      const miembros = equipos[eqId];
+      const suma = miembros.reduce((acc, m) => acc + eloMap[m.nombre].elo, 0);
+      return suma / miembros.length;
+    };
+
+    const deltas = {};
+    jugadores.forEach(j => { deltas[j.nombre] = 0; });
+
+    idsEquipos.forEach(eqA => {
+      const miembrosA = equipos[eqA];
+      const eloA = promedioEquipo(eqA);
+      const ganoA = miembrosA.some(m => m.gano);
+
+      idsEquipos.forEach(eqB => {
+        if (eqA === eqB) return;
+        const miembrosB = equipos[eqB];
+        const eloB = promedioEquipo(eqB);
+        const ganoB = miembrosB.some(m => m.gano);
+
+        if (ganoA === ganoB) return;
+
+        const esperadoA = 1 / (1 + Math.pow(10, (eloB - eloA) / 400));
+        const resultadoRealA = ganoA ? 1 : 0;
+        const kActual = esDuelo1v1 ? config.kFactor1v1 : config.kFactor;
+        const cambio = (kActual / Math.max(1, idsEquipos.length - 1)) * (resultadoRealA - esperadoA);
+
+        miembrosA.forEach(m => {
+          deltas[m.nombre] += cambio;
+        });
+      });
+    });
+
+    jugadores.forEach(j => {
+      const st = eloMap[j.nombre];
+      st.elo = Math.round((st.elo + deltas[j.nombre]) * 10) / 10;
+      st.partidas += 1;
+      if (esDuelo1v1) st.partidas1v1 += 1;
+      if (j.gano) st.victorias += 1;
+      else st.derrotas += 1;
+      if (st.elo > st.eloPico) st.eloPico = st.elo;
+    });
+  });
+
+  const rankingBase = Object.values(eloMap).map(st => {
+    const winrate = st.partidas > 0 ? Math.round((st.victorias / st.partidas) * 100) : 0;
+    return {
+      ...st,
+      winrate,
+      tier: obtenerTierPorElo(st.elo, st.partidas)
+    };
+  });
+
+  return aplicarAjustesManualesTiers(
+    { ranking: rankingBase, porTier: {}, mapaElo: eloMap },
+    ajustesManuales
+  );
+}
+
+function aplicarAjustesManualesTiers(resultadoElo, ajustesManuales = {}) {
+  const rankingAjustado = (resultadoElo.ranking || []).map(jug => {
+    const cfg = ajustesManuales?.[jug.nombre] || {};
+    const eloFinal = jug.elo;
+    const tierAuto = jug.tier;
+    const tierFinal = cfg.tierForzado || obtenerTierPorElo(eloFinal, jug.partidas);
+
+    return {
+      ...jug,
+      eloAuto: jug.elo,
+      elo: eloFinal,
+      tierAuto,
+      tier: tierFinal,
+      esManual: Boolean(cfg.tierForzado || Number(cfg.ajusteElo) !== 0),
+      notaManual: cfg.nota || ""
+    };
+  }).sort((a, b) => b.elo - a.elo || b.victorias - a.victorias);
+
+  const porTier = {
+    "S+ Leitis": [],
+    "S Boyardo": [],
+    "A+ Paladín": [],
+    "A Centurión": [],
+    "B+ Campeón": []
+  };
+
+  rankingAjustado.forEach(jug => {
+    if (!porTier[jug.tier]) porTier[jug.tier] = [];
+    porTier[jug.tier].push(jug);
+  });
+
+  return { ...resultadoElo, ranking: rankingAjustado, porTier };
+}
+
+function compararCaraACaraDirecto(jugadorA, jugadorB, partidas, equivalencias = []) {
+  const nombreA = resolverNombreOficial(jugadorA, equivalencias);
+  const nombreB = resolverNombreOficial(jugadorB, equivalencias);
+
+  const resumen = {
+    jugadorA: nombreA,
+    jugadorB: nombreB,
+    enfrentamientos: 0,
+    victoriasA: 0,
+    victoriasB: 0,
+    empates: 0,
+    winrateA: 0,
+    mismoEquipo: 0,
+    victoriasMismoEquipo: 0,
+    duelos1v1: { total: 0, victoriasA: 0, victoriasB: 0 },
+    historial: []
+  };
+
+  const partidasValidas = (partidas || [])
+    .filter(esPartidaValidaParaTiers)
+    .sort((a, b) => claveOrden(a) - claveOrden(b));
+
+  partidasValidas.forEach(p => {
+    const esDuelo1v1 = esPartida1v1(p);
+    const jugadores = (p.jugadores || []).map(j => ({
+      nombre: resolverNombreOficial(j.nombre, equivalencias),
+      equipo: String(j.equipo ?? ""),
+      gano: j.resultado === "victoria",
+      civ: j.civ || ""
+    }));
+
+    const regA = jugadores.find(j => j.nombre === nombreA);
+    const regB = jugadores.find(j => j.nombre === nombreB);
+    if (!regA || !regB) return;
+
+    if (!esDuelo1v1 && regA.equipo && regB.equipo && regA.equipo === regB.equipo) {
+      resumen.mismoEquipo += 1;
+      if (regA.gano) resumen.victoriasMismoEquipo += 1;
+      return;
+    }
+
+    resumen.enfrentamientos += 1;
+    let ganador = "empate";
+    if (regA.gano && !regB.gano) {
+      resumen.victoriasA += 1;
+      ganador = nombreA;
+      if (esDuelo1v1) resumen.duelos1v1.victoriasA += 1;
+    } else if (regB.gano && !regA.gano) {
+      resumen.victoriasB += 1;
+      ganador = nombreB;
+      if (esDuelo1v1) resumen.duelos1v1.victoriasB += 1;
+    } else {
+      resumen.empates += 1;
+    }
+    if (esDuelo1v1) resumen.duelos1v1.total += 1;
+
+    resumen.historial.push({
+      id: p.id,
+      etiqueta: etiquetaPartida(p),
+      fecha: `${p.anio}-${String(p.mes).padStart(2, "0")}`,
+      es1v1: esDuelo1v1,
+      civA: regA.civ,
+      civB: regB.civ,
+      ganador
+    });
+  });
+
+  resumen.winrateA = resumen.enfrentamientos > 0
+    ? Math.round((resumen.victoriasA / resumen.enfrentamientos) * 100)
+    : 0;
+
+  return resumen;
 }
