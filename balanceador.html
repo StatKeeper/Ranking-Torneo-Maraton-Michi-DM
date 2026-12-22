@@ -584,7 +584,7 @@ const miembrosComunidad = new Set();
     return String(a.nombre || "").localeCompare(String(b.nombre || ""), "es");
   });
 
-  const top30 = lista.slice(0, 30);
+  const top30 = listaFiltrada.slice(0, 30);
 const pjPorJugador = new Map();
   const partidas = Array.isArray(DATOS_GLOBALES?.partidas)
     ? DATOS_GLOBALES.partidas
