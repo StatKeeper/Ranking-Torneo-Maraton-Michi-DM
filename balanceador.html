@@ -106,7 +106,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     opacity: 1;
     color: var(--loss);
   }
-  /* Estilos para la tabla de Tiers con filas verticales */
   .grid-tiers {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -135,10 +134,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     font-size: 0.84rem;
   }
   .tier-fila-item {
-    padding: 3px 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 7px;
     border-radius: 4px;
     background: var(--panel-raised);
     border: 1px solid var(--line);
+  }
+  .badge-manual {
+    font-size: 0.7rem;
+    padding: 1px 6px;
+    border-radius: 999px;
+    background: #f4ecd8;
+    color: #4a3d1a;
+    border: 1px solid #dcd2bc;
+    font-weight: 600;
+    white-space: nowrap;
   }
   .equipos-resultado {
     display: grid;
@@ -196,6 +209,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     border-color: var(--gold);
     color: var(--gold);
   }
+  .h2h-controles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .h2h-resumen {
+    background: var(--panel-raised);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 12px;
+    font-size: 0.88rem;
+  }
 </style>
 </head>
 <body>
@@ -222,7 +248,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <main class="balance-container">
   <div class="panel">
     <h3 style="text-align:center; color:var(--gold); margin-bottom:6px;">🏆 Balanceador y Tiers — Maratón Michi DM</h3>
-    <p class="hint" style="text-align:center; margin-bottom:14px;">Selecciona los jugadores presentes y genera equipos equilibrados según sus niveles configurados.</p>
+    <p class="hint" style="text-align:center; margin-bottom:14px;">Selecciona los jugadores presentes y genera equipos equilibrados según su Tier (ELO automático + ajustes manuales).</p>
 
     <input type="text" id="buscador-jugadores" class="search-box" placeholder="Buscar jugador para marcar..." oninput="filtrarJugadoresLista()">
 
@@ -231,14 +257,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <span style="font-size:0.78rem; color:var(--text-dim); font-style:italic;">Ningún jugador seleccionado todavía.</span>
     </div>
 
-    <div style="display:flex; gap:10px; margin-bottom:16px;">
+    <div style="display:flex; gap:10px; margin-bottom:16px; flex-wrap:wrap;">
       <button class="btn" style="flex:1;" onclick="balancearEquipos()">⚖️ Balancear Equipos</button>
       <button class="btn secondary" onclick="rebalancearEquipos()">🔄 Rebalancear</button>
-    <button type="button" class="btn secondary" onclick="limpiarSeleccionYEquipos()">🧹 Limpiar</button>
+      <button type="button" class="btn secondary" onclick="limpiarSeleccionYEquipos()">🧹 Limpiar</button>
     </div>
-<div id="resultado-equipos"></div>
+
+    <div id="resultado-equipos"></div>
+
     <div class="tabla-valores">
-      <strong>📊 Puntuación y Tiers (Manuales desde Administración):</strong>
+      <strong>📊 Puntuación y Tiers (Motor ELO 1200 base / 1600+ S+ + Ajustes Manuales):</strong>
       <div style="display:flex; gap:16px; flex-wrap:wrap; margin-top:6px; font-size:0.78rem;">
         <span style="color:var(--win);"><strong>S+ Leitis:</strong> 5 Pts</span>
         <span style="color:#2ecc71;"><strong>S Boyardo:</strong> 4 Pts</span>
@@ -247,7 +275,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <span style="color:var(--text-dim);"><strong>B+ Campeón:</strong> 1 Pts</span>
       </div>
     </div>
-    
+
     <div id="lista-checkboxes-jugadores" class="lista-jugadores-grid">
       <div class="empty-state">Cargando jugadores...</div>
     </div>
@@ -256,12 +284,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- SECCIÓN: CUADRO DE CLASIFICACIÓN POR TIERS -->
   <div class="panel" style="margin-top:20px;">
     <h3 style="color:var(--gold); font-size:0.95rem; margin-bottom:4px;">📜 Clasificación de Jugadores por Tiers</h3>
-    <p class="hint" style="margin-bottom:12px;">Niveles oficiales asignados desde el panel de administración.</p>
+    <p class="hint" style="margin-bottom:12px;">Cálculo automático por ELO (equipos + 1v1) respetando ajustes manuales de Administración.</p>
     <div id="grid-cuadro-tiers" class="grid-tiers">
       <div class="empty-state">Cargando categorías...</div>
     </div>
   </div>
 
+  <!-- SECCIÓN: CARA A CARA (H2H) -->
+  <div class="panel" style="margin-top:20px;">
+    <h3 style="color:var(--gold); font-size:0.95rem; margin-bottom:4px;">🤝 Cara a Cara (Equipos + 1v1)</h3>
+    <p class="hint" style="margin-bottom:12px;">Compara el historial directo entre dos jugadores (con desglose de duelos 1v1).</p>
+    <div class="h2h-controles">
+      <select id="h2h-jugador-a" class="search-box" style="margin-bottom:0;" onchange="actualizarH2H()"></select>
+      <select id="h2h-jugador-b" class="search-box" style="margin-bottom:0;" onchange="actualizarH2H()"></select>
+    </div>
+    <div id="h2h-resultado" class="h2h-resumen">Cargando comparador...</div>
+  </div>
 </main>
 
 <nav class="mobile-nav">
@@ -277,30 +315,68 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <script>
 let DATOS_GLOBALES = {};
 let EQUIVALENCIAS_REF = [];
+let AJUSTES_MANUALES_REF = {};
+let RESULTADO_ELO_REF = { ranking: [], porTier: {}, mapaElo: {} };
 let jugadoresDisponibles = [];
 const jugadoresSeleccionadosSet = new Set();
 
-function obtenerTierYPuntaje(nombre) {
-  const info = DATOS_GLOBALES.jugadoresInfo?.[nombre] || {};
-  const tier = info.tierManual || "A Centurión";
-  let puntos = 2;
+const PUNTOS_POR_TIER = {
+  "S+ Leitis": 5,
+  "S Boyardo": 4,
+  "A+ Paladín": 3,
+  "A Centurión": 2,
+  "B+ Campeón": 1
+};
 
-  if (tier === "S+ Leitis") puntos = 5;
-  else if (tier === "S Boyardo") puntos = 4;
-  else if (tier === "A+ Paladín") puntos = 3;
-  else if (tier === "A Centurión") puntos = 2;
-  else if (tier === "B+ Campeón") puntos = 1;
+function obtenerAjustesManualesCombinados(datos) {
+  const desdeJson = (datos && datos.ajustesManualesTiers && typeof datos.ajustesManualesTiers === "object")
+    ? datos.ajustesManualesTiers
+    : {};
+  let desdeLocal = {};
+  try {
+    const raw = localStorage.getItem("michi_dm_ajustes_manuales_tiers_v1");
+    if (raw) desdeLocal = JSON.parse(raw) || {};
+  } catch (_) {}
+  return { ...desdeJson, ...desdeLocal };
+}
 
-  return { tier, puntos };
+function obtenerInfoJugadorTier(nombreOficial) {
+  const st = RESULTADO_ELO_REF.mapaElo?.[nombreOficial];
+  if (st) {
+    return {
+      tier: st.tier || "B+ Campeón",
+      puntos: PUNTOS_POR_TIER[st.tier] || 1,
+      elo: st.elo ?? 1200,
+      partidas: st.partidas ?? 0,
+      esManual: Boolean(st.esManual),
+      notaManual: st.notaManual || ""
+    };
+  }
+  const manual = AJUSTES_MANUALES_REF[nombreOficial];
+  const tier = manual?.tierForzado || "B+ Campeón";
+  return {
+    tier,
+    puntos: PUNTOS_POR_TIER[tier] || 1,
+    elo: 1200,
+    partidas: 0,
+    esManual: Boolean(manual?.tierForzado),
+    notaManual: manual?.nota || ""
+  };
 }
 
 async function inicializarBalanceador() {
   try {
     DATOS_GLOBALES = await cargarDatos();
-    EQUIVALENCIAS_REF = DATOS_GLOBALES.equivalencias || DATOS_GLOBALES;
+    EQUIVALENCIAS_REF = Array.isArray(DATOS_GLOBALES.equivalencias) ? DATOS_GLOBALES.equivalencias : [];
+    AJUSTES_MANUALES_REF = obtenerAjustesManualesCombinados(DATOS_GLOBALES);
+
+    RESULTADO_ELO_REF = calcularEloYTiers(
+      DATOS_GLOBALES.partidas || [],
+      EQUIVALENCIAS_REF,
+      AJUSTES_MANUALES_REF
+    );
+
     const nombresSet = new Set();
-    
-    // Unificación automática aplicando resolverNombreOficial con las equivalencias
     (DATOS_GLOBALES.partidas || []).forEach(p => {
       (p.jugadores || []).forEach(j => {
         if (j.nombre) {
@@ -309,15 +385,17 @@ async function inicializarBalanceador() {
         }
       });
     });
-    Object.keys(DATOS_GLOBALES.jugadoresInfo || {}).forEach(n => {
+    Object.keys(RESULTADO_ELO_REF.mapaElo || {}).forEach(n => {
       const oficial = resolverNombreOficial(n, EQUIVALENCIAS_REF);
       if (oficial) nombresSet.add(oficial);
     });
 
-    jugadoresDisponibles = [...nombresSet].sort();
-    
+    jugadoresDisponibles = [...nombresSet].sort((a, b) => a.localeCompare(b, "es"));
+
     renderizarListaJugadores(jugadoresDisponibles);
-    renderizarCuadroTiers(jugadoresDisponibles);
+    renderizarCuadroTiers();
+    poblarSelectoresH2H();
+    actualizarH2H();
   } catch (e) {
     console.error("Error cargando datos para el balanceador:", e);
   }
@@ -325,65 +403,92 @@ async function inicializarBalanceador() {
 
 function renderizarListaJugadores(nombres) {
   const cont = document.getElementById("lista-checkboxes-jugadores");
-  if (nombres.length === 0) {
+  if (!nombres.length) {
     cont.innerHTML = `<div class="empty-state">No se encontraron jugadores.</div>`;
     return;
   }
 
   cont.innerHTML = nombres.map(nombre => {
-    const infoTier = obtenerTierYPuntaje(nombre);
-    const estaCheck = jugadoresSeleccionadosSet.has(nombre) ? 'checked' : '';
+    const info = obtenerInfoJugadorTier(nombre);
+    const estaCheck = jugadoresSeleccionadosSet.has(nombre) ? "checked" : "";
     return `
       <label class="jugador-checkbox">
         <input type="checkbox" value="${nombre}" ${estaCheck} onchange="cambiarSeleccionJugador(this)">
-        <span>${nombre} <span style="font-size:0.72rem; color:var(--text-dim);">(${infoTier.tier})</span></span>
+        <span>${nombre} <span style="font-size:0.72rem; color:var(--text-dim);">(${info.tier} · ${info.elo})</span></span>
       </label>
     `;
   }).join("");
-  
+
   actualizarPanelSeleccionados();
 }
 
-function renderizarCuadroTiers(nombres) {
+function renderizarCuadroTiers() {
   const contenedorTiers = document.getElementById("grid-cuadro-tiers");
-  
-  const agrupacion = {
-    "S+ Leitis": [],
-    "S Boyardo": [],
-    "A+ Paladín": [],
-    "A Centurión": [],
-    "B+ Campeón": []
-  };
-
-  nombres.forEach(nombre => {
-    const infoTier = obtenerTierYPuntaje(nombre);
-    if (agrupacion[infoTier.tier]) {
-      agrupacion[infoTier.tier].push(nombre);
-    }
-  });
-
   const ordenTiers = ["S+ Leitis", "S Boyardo", "A+ Paladín", "A Centurión", "B+ Campeón"];
 
   contenedorTiers.innerHTML = ordenTiers.map(tier => {
-    const lista = agrupacion[tier].sort();
-    if (lista.length === 0) return "";
+    const lista = (RESULTADO_ELO_REF.porTier?.[tier] || [])
+      .slice()
+      .sort((a, b) => b.elo - a.elo || a.nombre.localeCompare(b.nombre, "es"));
+
+    if (!lista.length) return "";
     return `
       <div class="tier-card">
         <h4>👑 ${tier} (${lista.length})</h4>
         <div class="tier-lista-vertical">
-          ${lista.map(nombre => `<div class="tier-fila-item">${nombre}</div>`).join("")}
+          ${lista.map(j => `
+            <div class="tier-fila-item">
+              <span><strong>${j.nombre}</strong> <small style="color:var(--text-dim);">(${j.elo} ELO · ${j.partidas} PJ)</small></span>
+              ${j.esManual ? `<span class="badge-manual" title="${j.notaManual || "Ajuste manual"}">Manual</span>` : ""}
+            </div>
+          `).join("")}
         </div>
       </div>
     `;
   }).join("");
 }
 
+function poblarSelectoresH2H() {
+  const selA = document.getElementById("h2h-jugador-a");
+  const selB = document.getElementById("h2h-jugador-b");
+  if (!selA || !selB) return;
+
+  const opciones = jugadoresDisponibles
+    .map(n => `<option value="${n}">${n}</option>`)
+    .join("");
+
+  selA.innerHTML = opciones;
+  selB.innerHTML = opciones;
+  if (jugadoresDisponibles.length > 1) selB.selectedIndex = 1;
+}
+
+function actualizarH2H() {
+  const selA = document.getElementById("h2h-jugador-a");
+  const selB = document.getElementById("h2h-jugador-b");
+  const out = document.getElementById("h2h-resultado");
+  if (!selA || !selB || !out) return;
+
+  const h2h = compararCaraACaraDirecto(
+    selA.value,
+    selB.value,
+    DATOS_GLOBALES.partidas || [],
+    EQUIVALENCIAS_REF
+  );
+
+  out.innerHTML = `
+    <div style="font-size:1rem; margin-bottom:4px;">
+      <strong>${h2h.jugadorA}</strong> ${h2h.victoriasA} – ${h2h.victoriasB} <strong>${h2h.jugadorB}</strong>
+      <span style="color:var(--text-dim);">(${h2h.winrateA}% para ${h2h.jugadorA} en ${h2h.enfrentamientos} cruces)</span>
+    </div>
+    <div class="hint">
+      Duelos 1v1: ${h2h.duelos1v1.victoriasA} – ${h2h.duelos1v1.victoriasB} (en ${h2h.duelos1v1.total} partidas) · Mismo equipo: ${h2h.mismoEquipo}
+    </div>
+  `;
+}
+
 function cambiarSeleccionJugador(checkbox) {
-  if (checkbox.checked) {
-    jugadoresSeleccionadosSet.add(checkbox.value);
-  } else {
-    jugadoresSeleccionadosSet.delete(checkbox.value);
-  }
+  if (checkbox.checked) jugadoresSeleccionadosSet.add(checkbox.value);
+  else jugadoresSeleccionadosSet.delete(checkbox.value);
   actualizarPanelSeleccionados();
 }
 
@@ -394,14 +499,14 @@ function removerJugadorChip(nombre) {
 
 function actualizarPanelSeleccionados() {
   document.getElementById("contador-seleccionados").textContent = `Jugadores seleccionados (${jugadoresSeleccionadosSet.size})`;
-  
+
   const contenedorChips = document.getElementById("contenedor-chips");
   if (jugadoresSeleccionadosSet.size === 0) {
     contenedorChips.innerHTML = `<span style="font-size:0.78rem; color:var(--text-dim); font-style:italic;">Ningún jugador seleccionado todavía.</span>`;
     return;
   }
 
-  const arraySeleccionados = Array.from(jugadoresSeleccionadosSet).sort();
+  const arraySeleccionados = Array.from(jugadoresSeleccionadosSet).sort((a, b) => a.localeCompare(b, "es"));
   contenedorChips.innerHTML = arraySeleccionados.map(nombre => `
     <span class="chip-jugador">
       ${nombre}
@@ -418,37 +523,39 @@ function filtrarJugadoresLista() {
 
 function obtenerListaSeleccionadosArray() {
   return Array.from(jugadoresSeleccionadosSet).map(nombre => {
-    const infoTier = obtenerTierYPuntaje(nombre);
+    const info = obtenerInfoJugadorTier(nombre);
     return {
       nombre,
-      puntos: infoTier.puntos,
-      tier: infoTier.tier
+      puntos: info.puntos,
+      tier: info.tier,
+      elo: info.elo
     };
   });
 }
 
 function balancearEquipos() {
   const seleccionados = obtenerListaSeleccionadosArray();
-
   if (seleccionados.length < 2) {
     alert("Selecciona al menos 2 jugadores para poder balancear los equipos.");
     return;
   }
 
-  seleccionados.sort((a, b) => b.puntos - a.puntos);
+  seleccionados.sort((a, b) => b.puntos - a.puntos || b.elo - a.elo);
 
   const equipo1 = [];
   const equipo2 = [];
-  let suma1 = 0;
-  let suma2 = 0;
+  let suma1 = 0, suma2 = 0, elo1 = 0, elo2 = 0;
 
   seleccionados.forEach(jugador => {
-    if (suma1 <= suma2) {
+    const elegirEq1 = suma1 < suma2 || (suma1 === suma2 && elo1 <= elo2);
+    if (elegirEq1) {
       equipo1.push(jugador);
       suma1 += jugador.puntos;
+      elo1 += jugador.elo;
     } else {
       equipo2.push(jugador);
       suma2 += jugador.puntos;
+      elo2 += jugador.elo;
     }
   });
 
@@ -457,28 +564,30 @@ function balancearEquipos() {
 
 function rebalancearEquipos() {
   const seleccionados = obtenerListaSeleccionadosArray();
-
   if (seleccionados.length < 2) {
     alert("Selecciona al menos 2 jugadores.");
     return;
   }
 
   seleccionados.sort(() => Math.random() - 0.5);
-  seleccionados.sort((a, b) => b.puntos - a.puntos);
+  seleccionados.sort((a, b) => b.puntos - a.puntos || b.elo - a.elo);
 
   const equipo1 = [];
   const equipo2 = [];
-  let suma1 = 0;
-  let suma2 = 0;
+  let suma1 = 0, suma2 = 0, elo1 = 0, elo2 = 0;
 
   seleccionados.forEach(jugador => {
-    const elegirEquipo1 = suma1 === suma2 ? (Math.random() > 0.5) : (suma1 < suma2);
-    if (elegirEquipo1) {
+    const elegirEq1 = suma1 === suma2
+      ? (elo1 === elo2 ? Math.random() > 0.5 : elo1 < elo2)
+      : (suma1 < suma2);
+    if (elegirEq1) {
       equipo1.push(jugador);
       suma1 += jugador.puntos;
+      elo1 += jugador.elo;
     } else {
       equipo2.push(jugador);
       suma2 += jugador.puntos;
+      elo2 += jugador.elo;
     }
   });
 
@@ -497,13 +606,13 @@ function mostrarResultadoEquipos(eq1, eq2, suma1, suma2) {
         <div class="equipo-card">
           <h4>⚔️ Equipo 1 <span style="font-size:0.8rem; color:var(--gold);">Puntos: ${suma1}</span></h4>
           <ul style="padding-left:18px; font-size:0.88rem; line-height:1.6;">
-            ${eq1.map(j => `<li><strong>${j.nombre}</strong> <span style="font-size:0.75rem; color:var(--text-dim);">(${j.tier})</span></li>`).join("")}
+            ${eq1.map(j => `<li><strong>${j.nombre}</strong> <span style="font-size:0.75rem; color:var(--text-dim);">(${j.tier} · ${j.elo})</span></li>`).join("")}
           </ul>
         </div>
         <div class="equipo-card">
           <h4>🛡️ Equipo 2 <span style="font-size:0.8rem; color:var(--gold);">Puntos: ${suma2}</span></h4>
           <ul style="padding-left:18px; font-size:0.88rem; line-height:1.6;">
-            ${eq2.map(j => `<li><strong>${j.nombre}</strong> <span style="font-size:0.75rem; color:var(--text-dim);">(${j.tier})</span></li>`).join("")}
+            ${eq2.map(j => `<li><strong>${j.nombre}</strong> <span style="font-size:0.75rem; color:var(--text-dim);">(${j.tier} · ${j.elo})</span></li>`).join("")}
           </ul>
         </div>
       </div>
@@ -521,10 +630,7 @@ async function descargarImagenEquipos() {
   if (btn) btn.style.visibility = "hidden";
 
   try {
-    const canvas = await html2canvas(objetivo, {
-      backgroundColor: "#14181f",
-      scale: 2
-    });
+    const canvas = await html2canvas(objetivo, { backgroundColor: "#14181f", scale: 2 });
     const enlace = document.createElement("a");
     enlace.download = "equipos-maraton-michi.png";
     enlace.href = canvas.toDataURL("image/png");
@@ -538,28 +644,15 @@ async function descargarImagenEquipos() {
 }
 
 function limpiarSeleccionYEquipos() {
-  if (typeof jugadoresSeleccionadosSet !== "undefined" && jugadoresSeleccionadosSet) {
-    jugadoresSeleccionadosSet.clear();
-  }
-
+  jugadoresSeleccionadosSet.clear();
   const buscador = document.getElementById("buscador-jugadores");
-  if (buscador) {
-    buscador.value = "";
-  }
-
-  const checkboxes = document.querySelectorAll('#lista-checkboxes-jugadores input[type="checkbox"]');
-  checkboxes.forEach((chk) => {
+  if (buscador) buscador.value = "";
+  document.querySelectorAll('#lista-checkboxes-jugadores input[type="checkbox"]').forEach(chk => {
     chk.checked = false;
   });
-
-  if (typeof actualizarPanelSeleccionados === "function") {
-    actualizarPanelSeleccionados();
-  }
-
+  actualizarPanelSeleccionados();
   const resultado = document.getElementById("resultado-equipos");
-  if (resultado) {
-    resultado.innerHTML = "";
-  }
+  if (resultado) resultado.innerHTML = "";
 }
 
 document.addEventListener("DOMContentLoaded", () => {
