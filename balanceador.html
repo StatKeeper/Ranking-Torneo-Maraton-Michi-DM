@@ -574,7 +574,7 @@ const miembrosComunidad = new Set();
     cont.innerHTML = `<p class="hint">Sin miembros de la comunidad en el ranking.</p>`;
     return;
   }
-  lista.sort((a, b) => {
+  listaFiltrada.sort((a, b) => {
     const eloA = Number(a.elo ?? 1200);
     const eloB = Number(b.elo ?? 1200);
     if (eloB !== eloA) return eloB - eloA;
