@@ -42833,6 +42833,173 @@
           "bonos": []
         }
       ]
+    },
+    {
+      "id": "2026-12-Fecha20-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 20",
+      "numeroPartida": 1,
+      "duracionSeg": 3337,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Bohemios",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 2831,
+          "edificiosArrasados": 99994,
+          "bonos": []
+        },
+        {
+          "nombre": "Astro23",
+          "resultado": "derrota",
+          "civ": "Francos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 1899,
+          "edificiosArrasados": 77828,
+          "bonos": []
+        },
+        {
+          "nombre": "ForebodingDoom",
+          "resultado": "derrota",
+          "civ": "Japoneses",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 3124,
+          "edificiosArrasados": 102187,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        },
+        {
+          "nombre": "ErikThaBarbaro",
+          "resultado": "victoria",
+          "civ": "Bohemios",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2200,
+          "edificiosArrasados": 84695,
+          "bonos": []
+        },
+        {
+          "nombre": "Dirty_rat",
+          "resultado": "victoria",
+          "civ": "Francos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 3104,
+          "edificiosArrasados": 104678,
+          "bonos": [
+            "E",
+            "S"
+          ]
+        },
+        {
+          "nombre": "BioTiNe",
+          "resultado": "victoria",
+          "civ": "Japoneses",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2925,
+          "edificiosArrasados": 97137,
+          "bonos": [
+            "O"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha20-P2",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 20",
+      "numeroPartida": 2,
+      "duracionSeg": 7758,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Dirty_rat",
+          "resultado": "victoria",
+          "civ": "Lituanos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 10624,
+          "edificiosArrasados": 277607,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "ErikThaBarbaro",
+          "resultado": "victoria",
+          "civ": "Borgoñeses",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 6229,
+          "edificiosArrasados": 193380,
+          "bonos": []
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "victoria",
+          "civ": "Sarracenos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 9860,
+          "edificiosArrasados": 264181,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "BioTiNe",
+          "resultado": "victoria",
+          "civ": "Mongoles",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 8917,
+          "edificiosArrasados": 226580,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "ForebodingDoom",
+          "resultado": "derrota",
+          "civ": "Borgoñeses",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 9412,
+          "edificiosArrasados": 253992,
+          "bonos": []
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Lituanos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 7061,
+          "edificiosArrasados": 212138,
+          "bonos": []
+        },
+        {
+          "nombre": "Astro23",
+          "resultado": "derrota",
+          "civ": "Sarracenos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 9146,
+          "edificiosArrasados": 237784,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "[cLm] Renjifo",
+          "resultado": "derrota",
+          "civ": "Mongoles",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 6645,
+          "edificiosArrasados": 190602,
+          "bonos": []
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
@@ -44859,6 +45026,14 @@
       "jornada": "Fecha 19",
       "evaluacion": "imagenes/candidatos_2026-12_fecha19.png",
       "galardon": "imagenes/galardon_2026-12_fecha19.png"
+    },
+    {
+      "id": "2026-12-Fecha20",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 20",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha20.png",
+      "galardon": "imagenes/galardon_2026-12_fecha20.png"
     }
   ],
   "cuadroHonor": [
@@ -46689,6 +46864,14 @@
       "jornada": "Fecha 19",
       "jugador": "[cLm] KFICHO",
       "civ": "Persas"
+    },
+    {
+      "id": "2026-12-Fecha20",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 20",
+      "jugador": "Dirty_rat",
+      "civ": "Francos"
     }
   ]
 }
