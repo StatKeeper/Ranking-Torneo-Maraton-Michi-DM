@@ -43000,6 +43000,247 @@
           "bonos": []
         }
       ]
+    },
+    {
+      "id": "2026-12-Fecha21-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 21",
+      "numeroPartida": 1,
+      "duracionSeg": 1620,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "victoria",
+          "civ": "Vietnamitas",
+          "equipo": "Equipo 4",
+          "unidadesAsesinadas": 296,
+          "edificiosArrasados": 44740,
+          "bonos": []
+        },
+        {
+          "nombre": "Dirty_rat",
+          "resultado": "victoria",
+          "civ": "Magiares",
+          "equipo": "Equipo 4",
+          "unidadesAsesinadas": 161,
+          "edificiosArrasados": 41716,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "[cLm]diego.leal5",
+          "resultado": "victoria",
+          "civ": "Dravídicos",
+          "equipo": "Equipo 4",
+          "unidadesAsesinadas": 185,
+          "edificiosArrasados": 37774,
+          "bonos": []
+        },
+        {
+          "nombre": "robincule",
+          "resultado": "victoria",
+          "civ": "Chinos",
+          "equipo": "Equipo 4",
+          "unidadesAsesinadas": 344,
+          "edificiosArrasados": 47099,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "Knar",
+          "resultado": "derrota",
+          "civ": "Magiares",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 377,
+          "edificiosArrasados": 55023,
+          "bonos": [
+            "R",
+            "M",
+            "O"
+          ]
+        },
+        {
+          "nombre": "Koffeskin",
+          "resultado": "derrota",
+          "civ": "Dravídicos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 230,
+          "edificiosArrasados": 25720,
+          "bonos": []
+        },
+        {
+          "nombre": "WAGNER",
+          "resultado": "derrota",
+          "civ": "Chinos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 0,
+          "edificiosArrasados": 25279,
+          "bonos": []
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "derrota",
+          "civ": "Vietnamitas",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 168,
+          "edificiosArrasados": 31766,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha21-P2",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 21",
+      "numeroPartida": 2,
+      "duracionSeg": 4562,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Dirty_rat",
+          "resultado": "victoria",
+          "civ": "Polacos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 4546,
+          "edificiosArrasados": 156883,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm]diego.leal5",
+          "resultado": "victoria",
+          "civ": "Francos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 3717,
+          "edificiosArrasados": 119712,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "Knar",
+          "resultado": "victoria",
+          "civ": "Bengalíes",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 6874,
+          "edificiosArrasados": 246143,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "derrota",
+          "civ": "Francos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 5224,
+          "edificiosArrasados": 131156,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Polacos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 4959,
+          "edificiosArrasados": 153814,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "derrota",
+          "civ": "Bengalíes",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 2789,
+          "edificiosArrasados": 108496,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha21-P3",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 21",
+      "numeroPartida": 3,
+      "duracionSeg": 3863,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Saul Goodman",
+          "resultado": "derrota",
+          "civ": "Vietnamitas",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 3921,
+          "edificiosArrasados": 139764,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Portugueses",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 1241,
+          "edificiosArrasados": 96457,
+          "bonos": [
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Elraf",
+          "resultado": "derrota",
+          "civ": "Sicilianos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2783,
+          "edificiosArrasados": 88402,
+          "bonos": []
+        },
+        {
+          "nombre": "Knar",
+          "resultado": "victoria",
+          "civ": "Portugueses",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 4696,
+          "edificiosArrasados": 156268,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "[cLm]diego.leal5",
+          "resultado": "victoria",
+          "civ": "Vietnamitas",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 1982,
+          "edificiosArrasados": 105448,
+          "bonos": []
+        },
+        {
+          "nombre": "Dirty_rat",
+          "resultado": "victoria",
+          "civ": "Sicilianos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 3012,
+          "edificiosArrasados": 124231,
+          "bonos": []
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
@@ -45034,6 +45275,14 @@
       "jornada": "Fecha 20",
       "evaluacion": "imagenes/candidatos_2026-12_fecha20.png",
       "galardon": "imagenes/galardon_2026-12_fecha20.png"
+    },
+    {
+      "id": "2026-12-Fecha21",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 21",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha21.png",
+      "galardon": "imagenes/galardon_2026-12_fecha21.png"
     }
   ],
   "cuadroHonor": [
@@ -46872,6 +47121,14 @@
       "jornada": "Fecha 20",
       "jugador": "Dirty_rat",
       "civ": "Francos"
+    },
+    {
+      "id": "2026-12-Fecha21",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 21",
+      "jugador": "[cLm]diego.leal5 / Dirty_rat",
+      "civ": "Francos/Magiares"
     }
   ]
 }
