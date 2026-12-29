@@ -43241,6 +43241,98 @@
           "bonos": []
         }
       ]
+    },
+    {
+      "id": "2026-12-Fecha22-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 22",
+      "numeroPartida": 1,
+      "duracionSeg": 6654,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "[cLm] KFICHO",
+          "resultado": "victoria",
+          "civ": "Muisca",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 6089,
+          "edificiosArrasados": 186455,
+          "bonos": []
+        },
+        {
+          "nombre": "Knar",
+          "resultado": "victoria",
+          "civ": "Magiares",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 8618,
+          "edificiosArrasados": 235357,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "[cLm]diego.leal5",
+          "resultado": "victoria",
+          "civ": "Eslavos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 5328,
+          "edificiosArrasados": 172269,
+          "bonos": []
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "victoria",
+          "civ": "Tártaros",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 8131,
+          "edificiosArrasados": 224187,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm] Gerard",
+          "resultado": "derrota",
+          "civ": "Tártaros",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 5295,
+          "edificiosArrasados": 152580,
+          "bonos": []
+        },
+        {
+          "nombre": "BioTiNe",
+          "resultado": "derrota",
+          "civ": "Magiares",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 9503,
+          "edificiosArrasados": 270322,
+          "bonos": [
+            "R",
+            "M",
+            "O"
+          ]
+        },
+        {
+          "nombre": "La_Gloire",
+          "resultado": "derrota",
+          "civ": "Eslavos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 5119,
+          "edificiosArrasados": 180588,
+          "bonos": []
+        },
+        {
+          "nombre": "GJ Euphory",
+          "resultado": "derrota",
+          "civ": "Muisca",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 6939,
+          "edificiosArrasados": 182246,
+          "bonos": [
+            "S"
+          ]
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
@@ -45283,6 +45375,14 @@
       "jornada": "Fecha 21",
       "evaluacion": "imagenes/candidatos_2026-12_fecha21.png",
       "galardon": "imagenes/galardon_2026-12_fecha21.png"
+    },
+    {
+      "id": "2026-12-Fecha22",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 22",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha22.png",
+      "galardon": "imagenes/galardon_2026-12_fecha22.png"
     }
   ],
   "cuadroHonor": [
@@ -47129,6 +47229,14 @@
       "jornada": "Fecha 21",
       "jugador": "[cLm]diego.leal5",
       "civ": "Francos"
+    },
+    {
+      "id": "2026-12-Fecha22",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 22",
+      "jugador": "Knar",
+      "civ": "Magiares"
     }
   ]
 }
