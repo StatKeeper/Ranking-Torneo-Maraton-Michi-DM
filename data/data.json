@@ -43333,6 +43333,99 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-12-Fecha23-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 23",
+      "numeroPartida": 1,
+      "duracionSeg": 2389,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Elraf",
+          "resultado": "victoria",
+          "civ": "Etíopes",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 859,
+          "edificiosArrasados": 68919,
+          "bonos": []
+        },
+        {
+          "nombre": "Mr.Magic",
+          "resultado": "victoria",
+          "civ": "Gurjaras",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 905,
+          "edificiosArrasados": 59857,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "mamamia",
+          "resultado": "victoria",
+          "civ": "Woses",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 1057,
+          "edificiosArrasados": 52348,
+          "bonos": []
+        },
+        {
+          "nombre": "shooting stars",
+          "resultado": "victoria",
+          "civ": "Persas",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2077,
+          "edificiosArrasados": 105235,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "GJ Euphory",
+          "resultado": "derrota",
+          "civ": "Woses",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 466,
+          "edificiosArrasados": 66862,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "derrota",
+          "civ": "Etíopes",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 2482,
+          "edificiosArrasados": 99400,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        },
+        {
+          "nombre": "[cLm] Gerard",
+          "resultado": "derrota",
+          "civ": "Gurjaras",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 914,
+          "edificiosArrasados": 55456,
+          "bonos": []
+        },
+        {
+          "nombre": "Cobra",
+          "resultado": "derrota",
+          "civ": "Persas",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 793,
+          "edificiosArrasados": 56330,
+          "bonos": []
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
@@ -45383,6 +45476,14 @@
       "jornada": "Fecha 22",
       "evaluacion": "imagenes/candidatos_2026-12_fecha22.png",
       "galardon": "imagenes/galardon_2026-12_fecha22.png"
+    },
+    {
+      "id": "2026-12-Fecha23",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 23",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha23.png",
+      "galardon": "imagenes/galardon_2026-12_fecha23.png"
     }
   ],
   "cuadroHonor": [
@@ -47237,6 +47338,14 @@
       "jornada": "Fecha 22",
       "jugador": "Knar",
       "civ": "Magiares"
+    },
+    {
+      "id": "2026-12-Fecha23",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 23",
+      "jugador": "shooting stars",
+      "civ": "Persas"
     }
   ]
 }
