@@ -43426,6 +43426,173 @@
           "bonos": []
         }
       ]
+    },
+    {
+      "id": "2026-12-Fecha24-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 24",
+      "numeroPartida": 1,
+      "duracionSeg": 3192,
+      "formato": "3v3",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "[cLm] Renjifo",
+          "resultado": "derrota",
+          "civ": "Bohemios",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 21,
+          "edificiosArrasados": 59705,
+          "bonos": []
+        },
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "derrota",
+          "civ": "Persas",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 2263,
+          "edificiosArrasados": 148190,
+          "bonos": [
+            "R",
+            "M"
+          ]
+        },
+        {
+          "nombre": "[cLm] Gerard",
+          "resultado": "derrota",
+          "civ": "Magiares",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 1488,
+          "edificiosArrasados": 87375,
+          "bonos": []
+        },
+        {
+          "nombre": "ErikThaBarbaro",
+          "resultado": "victoria",
+          "civ": "Persas",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 2014,
+          "edificiosArrasados": 118934,
+          "bonos": [
+            "E"
+          ]
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "victoria",
+          "civ": "Bohemios",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 194,
+          "edificiosArrasados": 92237,
+          "bonos": [
+            "O",
+            "S"
+          ]
+        },
+        {
+          "nombre": "Dirty_rat",
+          "resultado": "victoria",
+          "civ": "Magiares",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 1539,
+          "edificiosArrasados": 97785,
+          "bonos": []
+        }
+      ]
+    },
+    {
+      "id": "2026-12-Fecha24-P2",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 24",
+      "numeroPartida": 2,
+      "duracionSeg": 9981,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "Dirty_rat",
+          "resultado": "victoria",
+          "civ": "Búlgaros",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 20638,
+          "edificiosArrasados": 349901,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "[cLm] Renjifo",
+          "resultado": "victoria",
+          "civ": "Coreanos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 9616,
+          "edificiosArrasados": 183117,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "[cLm] Gerard",
+          "resultado": "victoria",
+          "civ": "Muisca",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 9518,
+          "edificiosArrasados": 236389,
+          "bonos": []
+        },
+        {
+          "nombre": "P@K()",
+          "resultado": "victoria",
+          "civ": "Mayas",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 8580,
+          "edificiosArrasados": 225934,
+          "bonos": []
+        },
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "derrota",
+          "civ": "Búlgaros",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 12214,
+          "edificiosArrasados": 293326,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "ErikThaBarbaro",
+          "resultado": "derrota",
+          "civ": "Mayas",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 10951,
+          "edificiosArrasados": 178472,
+          "bonos": []
+        },
+        {
+          "nombre": "GJ Euphory",
+          "resultado": "derrota",
+          "civ": "Coreanos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 14801,
+          "edificiosArrasados": 252848,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm] KFICHO",
+          "resultado": "derrota",
+          "civ": "Muisca",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 11695,
+          "edificiosArrasados": 218304,
+          "bonos": [
+            "S"
+          ]
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
@@ -45484,6 +45651,14 @@
       "jornada": "Fecha 23",
       "evaluacion": "imagenes/candidatos_2026-12_fecha23.png",
       "galardon": "imagenes/galardon_2026-12_fecha23.png"
+    },
+    {
+      "id": "2026-12-Fecha24",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 24",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha24.png",
+      "galardon": "imagenes/galardon_2026-12_fecha24.png"
     }
   ],
   "cuadroHonor": [
@@ -47346,6 +47521,14 @@
       "jornada": "Fecha 23",
       "jugador": "shooting stars",
       "civ": "Persas"
+    },
+    {
+      "id": "2026-12-Fecha24",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 24",
+      "jugador": "Dirty_rat",
+      "civ": "Bulgaros"
     }
   ]
 }
