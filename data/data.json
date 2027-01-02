@@ -43593,6 +43593,99 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-12-Fecha25-P1",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 25",
+      "numeroPartida": 1,
+      "duracionSeg": 6706,
+      "formato": "4v4",
+      "puntuaLiga": true,
+      "jugadores": [
+        {
+          "nombre": "P@K()",
+          "resultado": "victoria",
+          "civ": "Portugueses",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 6821,
+          "edificiosArrasados": 200340,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm] Renjifo",
+          "resultado": "victoria",
+          "civ": "Hunos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 4945,
+          "edificiosArrasados": 153631,
+          "bonos": [
+            "O"
+          ]
+        },
+        {
+          "nombre": "Papita Huayro",
+          "resultado": "victoria",
+          "civ": "Británicos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 9962,
+          "edificiosArrasados": 276108,
+          "bonos": [
+            "E",
+            "M"
+          ]
+        },
+        {
+          "nombre": "dp1855",
+          "resultado": "victoria",
+          "civ": "Godos",
+          "equipo": "Equipo 2",
+          "unidadesAsesinadas": 6643,
+          "edificiosArrasados": 182253,
+          "bonos": []
+        },
+        {
+          "nombre": "[cLm]diego.leal5",
+          "resultado": "derrota",
+          "civ": "Godos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 5245,
+          "edificiosArrasados": 141506,
+          "bonos": []
+        },
+        {
+          "nombre": "GJ Euphory",
+          "resultado": "derrota",
+          "civ": "Portugueses",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 6793,
+          "edificiosArrasados": 184273,
+          "bonos": [
+            "R"
+          ]
+        },
+        {
+          "nombre": "ErikThaBarbaro",
+          "resultado": "derrota",
+          "civ": "Hunos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 7199,
+          "edificiosArrasados": 148715,
+          "bonos": [
+            "S"
+          ]
+        },
+        {
+          "nombre": "[B] AZAR300",
+          "resultado": "derrota",
+          "civ": "Británicos",
+          "equipo": "Equipo 1",
+          "unidadesAsesinadas": 5472,
+          "edificiosArrasados": 152246,
+          "bonos": []
+        }
+      ]
     }
   ],
   "jugadoresInfo": {
@@ -45659,6 +45752,14 @@
       "jornada": "Fecha 24",
       "evaluacion": "imagenes/candidatos_2026-12_fecha24.png",
       "galardon": "imagenes/galardon_2026-12_fecha24.png"
+    },
+    {
+      "id": "2026-12-Fecha25",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 25",
+      "evaluacion": "imagenes/candidatos_2026-12_fecha25.png",
+      "galardon": "imagenes/galardon_2026-12_fecha25.png"
     }
   ],
   "cuadroHonor": [
@@ -47529,6 +47630,14 @@
       "jornada": "Fecha 24",
       "jugador": "Dirty_rat",
       "civ": "Bulgaros"
+    },
+    {
+      "id": "2026-12-Fecha25",
+      "anio": 2026,
+      "mes": "12",
+      "jornada": "Fecha 25",
+      "jugador": "Papita Huayro",
+      "civ": "Britanicos"
     }
   ]
 }
